@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:36:43Z",
+  "generated_at": "2026-11-30T05:31:25Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -987,7 +987,7 @@
       "municipio": "Teresópolis",
       "uf": "RJ",
       "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
+      "nivel": "Alto",
       "data_alerta": "29/11/2026",
       "codibge": "3305802",
       "lat": null,
@@ -1090,8 +1090,8 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-11-29T04:54:10Z",
-      "next_collection_at": "2026-11-30T04:54:10Z",
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-12-01T05:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
@@ -1204,8 +1204,8 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-11-29T04:54:10Z",
-      "next_collection_at": "2026-11-30T04:54:10Z",
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-12-01T05:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
@@ -1227,71 +1227,141 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 2,
-      "n_videos": 1,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
+      "n_comments": 47,
+      "n_videos": 6,
+      "unlabeled": 4,
+      "unlabeled_pct": 8.5,
       "date_range": [
         "2026-11-29",
-        "2026-11-29"
+        "2026-11-30"
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 1,
-          "pct": 50.0
+          "count": 18,
+          "pct": 38.3
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
+          "count": 9,
+          "pct": 19.1
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
-          "count": 1,
-          "pct": 50.0
+          "count": 6,
+          "pct": 12.8
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 1,
-          "pct": 50.0
+          "count": 4,
+          "pct": 8.5
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 1,
-          "pct": 50.0
+          "count": 11,
+          "pct": 23.4
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 2.1
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
-          "count": 1,
-          "pct": 50.0
+          "count": 4,
+          "pct": 8.5
         },
         {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
+          "count": 5,
+          "pct": 10.6
         }
       ],
       "timeline": [
         {
           "date": "29/11/26",
-          "count": 2
+          "count": 41
+        },
+        {
+          "date": "30/11/26",
+          "count": 6
         }
       ],
       "videos": [
+        {
+          "video_id": "DpfA0KfUxAo",
+          "n_comments": 30,
+          "total_likes": 46,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 15
+            },
+            {
+              "label": "Ajuda",
+              "count": 6
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 5
+            }
+          ],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "bzeaWcBxdqE",
+          "n_comments": 9,
+          "total_likes": 9,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Ajuda",
+              "count": 3
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 3
+            },
+            {
+              "label": "Responsabilização",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
+        },
+        {
+          "video_id": "soRQyttHZgw",
+          "n_comments": 3,
+          "total_likes": 0,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 1
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 1
+            },
+            {
+              "label": "Alerta",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
         {
           "video_id": "6Ii4hizm_fY",
           "n_comments": 2,
@@ -1313,20 +1383,266 @@
           ],
           "municipal_evidence": "titulo+descricao",
           "formato": "short"
+        },
+        {
+          "video_id": "GGZf-CDuMew",
+          "n_comments": 2,
+          "total_likes": 1,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "gp18tiVBuyE",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Clima/chuva",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "short"
         }
       ],
       "all_samples": {
         "solidariedade_oracao_luto": [
+          {
+            "text": "Quem intercede por nós é só JESUS 🙏",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Tudo de bom para vocês, que Deus os abençoem sempre.",
+            "likes": 5,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Meu Deus abençoe a todos nós 🙌🙏",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Nossa que coisa, meu Deus!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Muito triste 😔",
+            "likes": 0,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Nossa Senhora, rogai a Seu Filho Jesus por todos e tenha misericórdia 🙏🙏",
+            "likes": 1,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Misericórdia Senhor Jesus Cristo Cristo",
+            "likes": 1,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Que o bom Deus entre com providência e socorre vocês , Deus abençoe voces",
+            "likes": 3,
+            "score": 0.985,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Qual é a graça 🙄",
+            "likes": 1,
+            "score": 0.984,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "😮😮😮😮😮😮😮😢😢😢😢",
+            "likes": 0,
+            "score": 0.974,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "👀",
+            "likes": 0,
+            "score": 0.974,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "😢😢😢😢😢😢😢😢😢",
+            "likes": 0,
+            "score": 0.974,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "😢😢😢",
+            "likes": 0,
+            "score": 0.974,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Já Quase Morro dentro do carro numa Enchente e sei como é triste isso. Deus Proteja a todos nós.",
+            "likes": 0,
+            "score": 0.973,
+            "date": "2026-11-30",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Tem rios nessa cidade? Deus tenha misericórdia de todos nós 🙏🏼 ele tem poder sobre a natureza, vamos orar 🤚🏼🤚🏼🙏🏼",
+            "likes": 8,
+            "score": 0.971,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
           {
             "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
             "likes": 0,
             "score": 0.948,
             "date": "2026-11-29",
             "video_id": "6Ii4hizm_fY"
+          },
+          {
+            "text": "🚨 BAIRRO LINHARES — JUIZ DE FORA-MG! Até quando nossa cidade continuará enfrentando tantos problemas durante o período chuvoso? 📍 Qual é a situação no seu bairro? O que o poder público precisa fazer para prevenir novas enchentes? 🙏 Que o SENHOR proteja todas as famílias atingidas!",
+            "likes": 0,
+            "score": 0.944,
+            "date": "2026-11-29",
+            "video_id": "soRQyttHZgw"
+          },
+          {
+            "text": "Muito importante !!",
+            "likes": 1,
+            "score": 0.922,
+            "date": "2026-11-30",
+            "video_id": "GGZf-CDuMew"
           }
         ],
-        "ajuda_resgate_doacoes": [],
+        "ajuda_resgate_doacoes": [
+          {
+            "text": "Que o bom Deus entre com providência e socorre vocês , Deus abençoe voces",
+            "likes": 3,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 2,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Só nós sabemos o que passamos nesta madrugada, estou sem dormir desde às 2:20 quando veio o alerta da defesa civil, a cidade de Matias Barbosa está precisando muito de ajuda neste momento.😢😢😢😢😢😢😢😢",
+            "likes": 14,
+            "score": 0.989,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.939,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "MATIAS BARBOSA É UMA CIDADE TÃO BONITA😮",
+            "likes": 1,
+            "score": 0.766,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Super El Nino",
+            "likes": 2,
+            "score": 0.743,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "CONTINUEM SE REPRODUZINDO 😍",
+            "likes": 0,
+            "score": 0.69,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "@usuario mano isso é sério",
+            "likes": 1,
+            "score": 0.543,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          }
+        ],
         "responsabilizacao_governanca": [
+          {
+            "text": "A prefeitura não consegue dar jeito nessa situação vergonha",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Normal! Desde a chuva de fevereiro a prefeita não fez nenhuma obra de melhoria, a tendência é ser pior. PT Sendo PT!",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "O fascista já não é mais Presidente. Está em prisão domiciliar. Deveria estar na Papuda mesmo!!!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Ainda não resolveu a de fevereiro quem dirá a dessa madrugada, um biscoito para adivinhar o partido da administração municipal.",
+            "likes": 0,
+            "score": 0.993,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
           {
             "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
             "likes": 0,
@@ -1337,6 +1653,27 @@
         ],
         "infraestrutura_ocupacao_risco": [
           {
+            "text": "Problema é manutenção do município! Manutenção e Infraestrutura. Bueiros intupidos, por exemplo, corregos e o Rio não sendo dada a devida manutenção, crescimento desordenado em encostas e por aí vai!",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Sim, Rio Paraibuna.",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Já Quase Morro dentro do carro numa Enchente e sei como é triste isso. Deus Proteja a todos nós.",
+            "likes": 0,
+            "score": 0.987,
+            "date": "2026-11-30",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
             "text": "Joga Lixo n ruas motilidade",
             "likes": 0,
             "score": 0.972,
@@ -1346,6 +1683,76 @@
         ],
         "clima_chuva_meio_ambiente": [
           {
+            "text": "Todos os dias tem enchente em algum lugar desse país. E muitos acharam que a história de EL NINHO era bobagem. É a natureza respondendo a agressão que sofre",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "O desastre ecológico que a mineradora Autraliana bancada pelo filho de Trump esta fazendo aí no Sul de MG é um absurdo. Cadê o meio ambiente? Deve ser bolsonarista.",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "117 mm de chuva em apenas 3 horas é muita coisa, a média mensal recorde pode influenciar na questão que o solo já estava encharcado. Se preparem pq infelizmente vai chover muito mais.",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Poços de Caldas registrou 125 mm de chuvas em apenas 45 minutos, foi muito mais drástico que os lugares por vcs mencionados.",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "O povo dormindo e a as águas subindo E o carro indo embora nas enchentes.",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "gp18tiVBuyE"
+          },
+          {
+            "text": "Tem rios nessa cidade? Deus tenha misericórdia de todos nós 🙏🏼 ele tem poder sobre a natureza, vamos orar 🤚🏼🤚🏼🙏🏼",
+            "likes": 8,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Normal! Desde a chuva de fevereiro a prefeita não fez nenhuma obra de melhoria, a tendência é ser pior. PT Sendo PT!",
+            "likes": 2,
+            "score": 0.989,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Já Quase Morro dentro do carro numa Enchente e sei como é triste isso. Deus Proteja a todos nós.",
+            "likes": 0,
+            "score": 0.988,
+            "date": "2026-11-30",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.987,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "🚨 BAIRRO LINHARES — JUIZ DE FORA-MG! Até quando nossa cidade continuará enfrentando tantos problemas durante o período chuvoso? 📍 Qual é a situação no seu bairro? O que o poder público precisa fazer para prevenir novas enchentes? 🙏 Que o SENHOR proteja todas as famílias atingidas!",
+            "likes": 0,
+            "score": 0.983,
+            "date": "2026-11-29",
+            "video_id": "soRQyttHZgw"
+          },
+          {
             "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
             "likes": 0,
             "score": 0.969,
@@ -1353,7 +1760,15 @@
             "video_id": "6Ii4hizm_fY"
           }
         ],
-        "experiencia_pessoal_local": [],
+        "experiencia_pessoal_local": [
+          {
+            "text": "Moro perto , mais minha rua e subida . Tenso mesmo ..😢",
+            "likes": 2,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          }
+        ],
         "alerta_prevencao_cobranca": [
           {
             "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
@@ -1361,9 +1776,66 @@
             "score": 0.998,
             "date": "2026-11-29",
             "video_id": "6Ii4hizm_fY"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.998,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "🚨 BAIRRO LINHARES — JUIZ DE FORA-MG! Até quando nossa cidade continuará enfrentando tantos problemas durante o período chuvoso? 📍 Qual é a situação no seu bairro? O que o poder público precisa fazer para prevenir novas enchentes? 🙏 Que o SENHOR proteja todas as famílias atingidas!",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "soRQyttHZgw"
+          },
+          {
+            "text": "Só nós sabemos o que passamos nesta madrugada, estou sem dormir desde às 2:20 quando veio o alerta da defesa civil, a cidade de Matias Barbosa está precisando muito de ajuda neste momento.😢😢😢😢😢😢😢😢",
+            "likes": 14,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
           }
         ],
-        "critica_midia_informacao": []
+        "critica_midia_informacao": [
+          {
+            "text": "Pra quem ignora e diz que isso coisa da esquerda tá aí a pura verdade.!",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "A principal graça é você entrar aquilo e ler esta bobajada​@usuario",
+            "likes": 0,
+            "score": 0.981,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "@usuario mano isso é sério",
+            "likes": 1,
+            "score": 0.967,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só olhar para o q é de fato.",
+            "likes": 0,
+            "score": 0.918,
+            "date": "2026-11-29",
+            "video_id": "soRQyttHZgw"
+          },
+          {
+            "text": "Isso é sério não tem motivos de graça",
+            "likes": 1,
+            "score": 0.881,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          }
+        ]
       },
       "academic_studies": [],
       "observation_status": "active",
@@ -1380,9 +1852,14 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 2,
+      "n_comments_valid": 43,
       "videos_with_valid_comments": [
-        "6Ii4hizm_fY"
+        "6Ii4hizm_fY",
+        "DpfA0KfUxAo",
+        "GGZf-CDuMew",
+        "bzeaWcBxdqE",
+        "gp18tiVBuyE",
+        "soRQyttHZgw"
       ],
       "alert_opened_at": "2026-11-29T02:08:53Z",
       "alert_closed_at": null,
@@ -1393,19 +1870,25 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-11-29T14:51:53Z",
-      "next_collection_at": "2026-11-30T02:51:53Z",
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-11-30T17:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
-        "short": 1
+        "short": 5,
+        "longo": 1
       },
-      "n_videos_municipais": 1,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 2,
-      "n_comments_valid_municipal": 2,
+      "n_videos_municipais": 6,
+      "n_videos_verificados": 6,
+      "n_comments_municipais": 47,
+      "n_comments_valid_municipal": 43,
       "videos_with_valid_comments_municipal": [
-        "6Ii4hizm_fY"
+        "6Ii4hizm_fY",
+        "DpfA0KfUxAo",
+        "GGZf-CDuMew",
+        "bzeaWcBxdqE",
+        "gp18tiVBuyE",
+        "soRQyttHZgw"
       ],
       "flag_reassessment": null
     },
@@ -1420,120 +1903,146 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 14,
+      "n_comments": 64,
       "n_videos": 7,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
+      "unlabeled": 7,
+      "unlabeled_pct": 10.9,
       "date_range": [
         "2026-11-29",
-        "2026-11-29"
+        "2026-11-30"
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 12,
-          "pct": 85.7
+          "count": 30,
+          "pct": 46.9
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 2,
-          "pct": 14.3
+          "count": 11,
+          "pct": 17.2
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
-          "count": 4,
-          "pct": 28.6
+          "count": 10,
+          "pct": 15.6
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 3,
-          "pct": 21.4
+          "count": 4,
+          "pct": 6.2
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 5,
-          "pct": 35.7
+          "count": 14,
+          "pct": 21.9
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 2,
-          "pct": 14.3
+          "count": 3,
+          "pct": 4.7
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
           "count": 2,
-          "pct": 14.3
+          "pct": 3.1
         },
         {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
+          "count": 5,
+          "pct": 7.8
         }
       ],
       "timeline": [
         {
           "date": "29/11/26",
-          "count": 14
+          "count": 51
+        },
+        {
+          "date": "30/11/26",
+          "count": 13
         }
       ],
       "videos": [
         {
-          "video_id": "wHJLBL0blYI",
-          "n_comments": 8,
-          "total_likes": 10,
+          "video_id": "DpfA0KfUxAo",
+          "n_comments": 30,
+          "total_likes": 46,
           "first_comment": "29/11/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
-              "count": 7
+              "count": 15
             },
             {
               "label": "Ajuda",
-              "count": 2
+              "count": 6
             },
             {
-              "label": "Responsabilização",
-              "count": 2
+              "label": "Clima/chuva",
+              "count": 5
             }
           ],
           "municipal_evidence": "titulo+descricao",
           "formato": "short"
         },
         {
-          "video_id": "xAl8J5kfv0k",
-          "n_comments": 3,
-          "total_likes": 1,
+          "video_id": "wHJLBL0blYI",
+          "n_comments": 16,
+          "total_likes": 22,
           "first_comment": "29/11/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
+              "count": 11
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 5
+            },
+            {
+              "label": "Responsabilização",
+              "count": 3
+            }
+          ],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "bzeaWcBxdqE",
+          "n_comments": 9,
+          "total_likes": 9,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Ajuda",
+              "count": 3
+            },
+            {
+              "label": "Clima/chuva",
               "count": 3
             },
             {
               "label": "Responsabilização",
               "count": 1
-            },
-            {
-              "label": "Infraestrutura",
-              "count": 1
             }
           ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
+          "municipal_evidence": "descricao",
+          "formato": "longo"
         },
         {
-          "video_id": "6Ii4hizm_fY",
-          "n_comments": 2,
-          "total_likes": 0,
-          "first_comment": "29/11/2026",
+          "video_id": "-sQQir6zGGw",
+          "n_comments": 4,
+          "total_likes": 3,
+          "first_comment": "30/11/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
@@ -1541,24 +2050,6 @@
             },
             {
               "label": "Responsabilização",
-              "count": 1
-            },
-            {
-              "label": "Infraestrutura",
-              "count": 1
-            }
-          ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        },
-        {
-          "video_id": "cW-_jD9GaQ8",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "29/11/2026",
-          "top_categories": [
-            {
-              "label": "Solidariedade",
               "count": 1
             },
             {
@@ -1566,29 +2057,39 @@
               "count": 1
             }
           ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        },
-        {
-          "video_id": "-sQQir6zGGw",
-          "n_comments": 0,
-          "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
           "municipal_evidence": "titulo",
           "formato": "short"
         },
         {
           "video_id": "7Kg-TZsC0xQ",
-          "n_comments": 0,
+          "n_comments": 4,
           "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 3
+            }
+          ],
           "municipal_evidence": "titulo",
           "formato": "short"
         },
         {
-          "video_id": "fwmBmjZYCJg",
+          "video_id": "pMTAA_qKzHI",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "30/11/2026",
+          "top_categories": [
+            {
+              "label": "Responsabilização",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "titulo",
+          "formato": "short"
+        },
+        {
+          "video_id": "bP2v5Ro4OBQ",
           "n_comments": 0,
           "total_likes": 0,
           "first_comment": "",
@@ -1600,18 +2101,67 @@
       "all_samples": {
         "solidariedade_oracao_luto": [
           {
+            "text": "Senhor Jesus livra o Brasil disso😢",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
             "text": "MEU DEUS TEM MISERICÓRDIA MISERICÓRDIA AMEM",
-            "likes": 4,
+            "likes": 5,
             "score": 0.996,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "Mds Que Triste 😢😢😢😢😢😢",
+            "text": "Deus abençoe vocês família sempre comentários",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-30",
+            "video_id": "7Kg-TZsC0xQ"
+          },
+          {
+            "text": "Quem intercede por nós é só JESUS 🙏",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Em Deus depositamos a nossa confiança e o nosso respeito, assim seja,",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Tudo de bom para vocês, que Deus os abençoem sempre.",
+            "likes": 5,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Meu Deus abençoe a todos nós 🙌🙏",
             "likes": 0,
             "score": 0.995,
             "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Mds Que Triste 😢😢😢😢😢😢",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Nossa que coisa, meu Deus!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
           },
           {
             "text": "Tristeza 😢",
@@ -1621,170 +2171,352 @@
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "Só Deus pra ter misericórdia de nós todos",
-            "likes": 1,
-            "score": 0.995,
+            "text": "Muito triste 😔",
+            "likes": 0,
+            "score": 0.994,
             "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
+            "video_id": "DpfA0KfUxAo"
           },
           {
             "text": "Meu Deus tem misericórdia dos seus filhos Senhor amém",
-            "likes": 0,
+            "likes": 2,
             "score": 0.994,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
+            "text": "Nossa Senhora, rogai a Seu Filho Jesus por todos e tenha misericórdia 🙏🙏",
+            "likes": 1,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Misericórdia Senhor Jesus Cristo Cristo",
+            "likes": 1,
+            "score": 0.994,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Jesus Cristo!😮",
+            "likes": 0,
+            "score": 0.993,
+            "date": "2026-11-29",
+            "video_id": "7Kg-TZsC0xQ"
+          },
+          {
             "text": "MISERICORDIA SENHOR😢😢😢",
-            "likes": 2,
+            "likes": 3,
             "score": 0.993,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "🚨 ATENÇÃO, MORADORES DE JUIZ DE FORA! Como está a situação das chuvas no seu bairro? 📍 Informe o nome do bairro e relate a situação nos comentários, sem se colocar em risco. Vamos utilizar este espaço também para compartilhar informações úteis à população. 🙏 Que Deus proteja todas as famílias!",
+            "text": "COMO T Ú ÉS TREMENDO SENHOR DEUS PAI TODO PODEROSO!!! 🎉🎉🎉🎉🎉🎉!! MANDE TUDO MESMO PAPAI CELESTIAL ! DERRAME DOS TEUS JUÍZOS SOBRE ESSE PLANETA CHAMADO 🌏🌏🌏🌏E PRINCIPALMENTE NESSE PAÍS CHAMADO 🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷!! USE ÀS FORÇAS DA NATUREZA DAQUELE JEITO!! FAÇA UMA LIMPEZA GERAL NESSA NAÇÃO DO OIAPOQUE AO CHUÍ!! PRINCIPALMENTE NA VIDA DAQUELES QUÊ NUNCA QUISERAM NADA CONTIGO!! DAQUELES QUÊ NUNCA QUISERAM REC",
             "likes": 0,
-            "score": 0.973,
-            "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
+            "score": 0.99,
+            "date": "2026-11-30",
+            "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! Registro das câmeras da Igreja Evangélica Preparatória, na Avenida Brasil, às 3h57 deste domingo. 📍 Qual bairro de Juiz de Fora você está acompanhando? Como está a situação das chuvas? 🙏 Que o SENHOR proteja todas as famílias da nossa cidade!",
-            "likes": 0,
-            "score": 0.951,
+            "text": "Que o bom Deus entre com providência e socorre vocês , Deus abençoe voces",
+            "likes": 3,
+            "score": 0.985,
             "date": "2026-11-29",
-            "video_id": "cW-_jD9GaQ8"
+            "video_id": "DpfA0KfUxAo"
           },
           {
-            "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
+            "text": "Qual é a graça 🙄",
             "likes": 1,
-            "score": 0.95,
+            "score": 0.984,
             "date": "2026-11-29",
-            "video_id": "wHJLBL0blYI"
+            "video_id": "DpfA0KfUxAo"
           },
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
+            "text": "😮😮😮😮😮😮😮😢😢😢😢",
             "likes": 0,
-            "score": 0.948,
+            "score": 0.974,
             "date": "2026-11-29",
-            "video_id": "6Ii4hizm_fY"
-          },
-          {
-            "text": "Só Deus não NAO SOU PT NEM PL MORADORES JOGAM LIXO NAS RUAS MOVEIS I ENTULHO TUDO DA BEIRAS E ATE MESMO BOEIROS JUIZ DE FORA PRESCISA FISCALIZAÇÃO DIA TODO GUARDA E AGENTES TRANSITO E PM VER QUEM JOGA LIXO Ate MESMO CADADORES DE LIXO MORADORES de rua estão fazendo zona rasgam lixo e ninguém faz nada então fodasse aí culpado e orefeita e vereador não a sociedade omitem fazer certo",
-            "likes": 0,
-            "score": 0.905,
-            "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
-          },
-          {
-            "text": "Paaaai amado 😢😢",
-            "likes": 0,
-            "score": 0.874,
-            "date": "2026-11-29",
-            "video_id": "wHJLBL0blYI"
+            "video_id": "DpfA0KfUxAo"
           }
         ],
         "ajuda_resgate_doacoes": [
           {
-            "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
+            "text": "Que o bom Deus entre com providência e socorre vocês , Deus abençoe voces",
+            "likes": 3,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
             "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 2,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Só nós sabemos o que passamos nesta madrugada, estou sem dormir desde às 2:20 quando veio o alerta da defesa civil, a cidade de Matias Barbosa está precisando muito de ajuda neste momento.😢😢😢😢😢😢😢😢",
+            "likes": 14,
+            "score": 0.989,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
+            "likes": 2,
             "score": 0.977,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
             "text": "É a Natureza, Mas Vamos em Frente, Melhoras. Aqui na Cidade de Recife, Agora Mesmo, Domingo de Manhã o Calor Está Grande, é, Estão Destruindo as Matas, Eu Gosto de Minas Gerais, Grande Estado e Belo Horizonte é Uma Cidade Bonita de Pessoas Inteligentes, Obrigado por Vocês Ter Ajudado a Eleger Lula, Aqui em Recife Lula Foi 68% por Cento e o Flávio Frouxonaro 21% por Cento, Kksksksksss. (FODA-SE OS ",
-            "likes": 2,
+            "likes": 3,
             "score": 0.975,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.939,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "MATIAS BARBOSA É UMA CIDADE TÃO BONITA😮",
+            "likes": 1,
+            "score": 0.766,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Super El Nino",
+            "likes": 2,
+            "score": 0.743,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "CONTINUEM SE REPRODUZINDO 😍",
+            "likes": 0,
+            "score": 0.69,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "@usuario mano isso é sério",
+            "likes": 1,
+            "score": 0.543,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
           }
         ],
         "responsabilizacao_governanca": [
           {
-            "text": "Só Deus não NAO SOU PT NEM PL MORADORES JOGAM LIXO NAS RUAS MOVEIS I ENTULHO TUDO DA BEIRAS E ATE MESMO BOEIROS JUIZ DE FORA PRESCISA FISCALIZAÇÃO DIA TODO GUARDA E AGENTES TRANSITO E PM VER QUEM JOGA LIXO Ate MESMO CADADORES DE LIXO MORADORES de rua estão fazendo zona rasgam lixo e ninguém faz nada então fodasse aí culpado e orefeita e vereador não a sociedade omitem fazer certo",
-            "likes": 0,
-            "score": 0.998,
+            "text": "A prefeitura não consegue dar jeito nessa situação vergonha",
+            "likes": 1,
+            "score": 0.997,
             "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Deixa não o dinheiro do governo federal acabou com esse problema Sta Luzia quer o diga",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-11-30",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Normal! Desde a chuva de fevereiro a prefeita não fez nenhuma obra de melhoria, a tendência é ser pior. PT Sendo PT!",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "O fascista já não é mais Presidente. Está em prisão domiciliar. Deveria estar na Papuda mesmo!!!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Ainda não resolveu a de fevereiro quem dirá a dessa madrugada, um biscoito para adivinhar o partido da administração municipal.",
+            "likes": 0,
+            "score": 0.993,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
           },
           {
             "text": "É a Natureza, Mas Vamos em Frente, Melhoras. Aqui na Cidade de Recife, Agora Mesmo, Domingo de Manhã o Calor Está Grande, é, Estão Destruindo as Matas, Eu Gosto de Minas Gerais, Grande Estado e Belo Horizonte é Uma Cidade Bonita de Pessoas Inteligentes, Obrigado por Vocês Ter Ajudado a Eleger Lula, Aqui em Recife Lula Foi 68% por Cento e o Flávio Frouxonaro 21% por Cento, Kksksksksss. (FODA-SE OS ",
-            "likes": 2,
+            "likes": 3,
             "score": 0.992,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
+            "text": "É BEM CAPAZ DE CHEGAR UMA MULTA POR DÁ RÉ NA CONTRA MAO",
             "likes": 1,
+            "score": 0.985,
+            "date": "2026-11-30",
+            "video_id": "-sQQir6zGGw"
+          },
+          {
+            "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
+            "likes": 2,
             "score": 0.958,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
+            "text": "Puta merda😮😮😮 ,pode piorar?!!",
             "likes": 0,
-            "score": 0.869,
-            "date": "2026-11-29",
-            "video_id": "6Ii4hizm_fY"
+            "score": 0.696,
+            "date": "2026-11-30",
+            "video_id": "pMTAA_qKzHI"
           }
         ],
         "infraestrutura_ocupacao_risco": [
           {
+            "text": "Problema é manutenção do município! Manutenção e Infraestrutura. Bueiros intupidos, por exemplo, corregos e o Rio não sendo dada a devida manutenção, crescimento desordenado em encostas e por aí vai!",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Sim, Rio Paraibuna.",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
             "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
-            "likes": 1,
+            "likes": 2,
             "score": 0.995,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "Só Deus não NAO SOU PT NEM PL MORADORES JOGAM LIXO NAS RUAS MOVEIS I ENTULHO TUDO DA BEIRAS E ATE MESMO BOEIROS JUIZ DE FORA PRESCISA FISCALIZAÇÃO DIA TODO GUARDA E AGENTES TRANSITO E PM VER QUEM JOGA LIXO Ate MESMO CADADORES DE LIXO MORADORES de rua estão fazendo zona rasgam lixo e ninguém faz nada então fodasse aí culpado e orefeita e vereador não a sociedade omitem fazer certo",
+            "text": "Já Quase Morro dentro do carro numa Enchente e sei como é triste isso. Deus Proteja a todos nós.",
             "likes": 0,
-            "score": 0.994,
-            "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
-          },
-          {
-            "text": "Joga Lixo n ruas motilidade",
-            "likes": 0,
-            "score": 0.972,
-            "date": "2026-11-29",
-            "video_id": "6Ii4hizm_fY"
+            "score": 0.987,
+            "date": "2026-11-30",
+            "video_id": "DpfA0KfUxAo"
           }
         ],
         "clima_chuva_meio_ambiente": [
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! Registro das câmeras da Igreja Evangélica Preparatória, na Avenida Brasil, às 3h57 deste domingo. 📍 Qual bairro de Juiz de Fora você está acompanhando? Como está a situação das chuvas? 🙏 Que o SENHOR proteja todas as famílias da nossa cidade!",
+            "text": "COMO T Ú ÉS TREMENDO SENHOR DEUS PAI TODO PODEROSO!!! 🎉🎉🎉🎉🎉🎉!! MANDE TUDO MESMO PAPAI CELESTIAL ! DERRAME DOS TEUS JUÍZOS SOBRE ESSE PLANETA CHAMADO 🌏🌏🌏🌏E PRINCIPALMENTE NESSE PAÍS CHAMADO 🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷!! USE ÀS FORÇAS DA NATUREZA DAQUELE JEITO!! FAÇA UMA LIMPEZA GERAL NESSA NAÇÃO DO OIAPOQUE AO CHUÍ!! PRINCIPALMENTE NA VIDA DAQUELES QUÊ NUNCA QUISERAM NADA CONTIGO!! DAQUELES QUÊ NUNCA QUISERAM REC",
             "likes": 0,
             "score": 0.999,
+            "date": "2026-11-30",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Todos os dias tem enchente em algum lugar desse país. E muitos acharam que a história de EL NINHO era bobagem. É a natureza respondendo a agressão que sofre",
+            "likes": 1,
+            "score": 0.997,
             "date": "2026-11-29",
-            "video_id": "cW-_jD9GaQ8"
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "O que tem a ver política com isso? Há anos que o povo vem fazendo moradia em lugares fragilizados. A natureza, agora está cobrando o preço com as mudanças climáticas do planeta, causada pelo efeito estufa. Isso não está acontecendo só com lugares pobres, mas, com todos os lugares, Inclusive, em lugares de ricos. O EL NIÑO, não escolhe classe social. Ele vem pra todos.",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Agradeço a Deus inquanto ele manda chuva e n fogo",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-30",
+            "video_id": "-sQQir6zGGw"
+          },
+          {
+            "text": "O desastre ecológico que a mineradora Autraliana bancada pelo filho de Trump esta fazendo aí no Sul de MG é um absurdo. Cadê o meio ambiente? Deve ser bolsonarista.",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "117 mm de chuva em apenas 3 horas é muita coisa, a média mensal recorde pode influenciar na questão que o solo já estava encharcado. Se preparem pq infelizmente vai chover muito mais.",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Poços de Caldas registrou 125 mm de chuvas em apenas 45 minutos, foi muito mais drástico que os lugares por vcs mencionados.",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Tem rios nessa cidade? Deus tenha misericórdia de todos nós 🙏🏼 ele tem poder sobre a natureza, vamos orar 🤚🏼🤚🏼🙏🏼",
+            "likes": 8,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
           },
           {
             "text": "É a Natureza, Mas Vamos em Frente, Melhoras. Aqui na Cidade de Recife, Agora Mesmo, Domingo de Manhã o Calor Está Grande, é, Estão Destruindo as Matas, Eu Gosto de Minas Gerais, Grande Estado e Belo Horizonte é Uma Cidade Bonita de Pessoas Inteligentes, Obrigado por Vocês Ter Ajudado a Eleger Lula, Aqui em Recife Lula Foi 68% por Cento e o Flávio Frouxonaro 21% por Cento, Kksksksksss. (FODA-SE OS ",
-            "likes": 2,
+            "likes": 3,
             "score": 0.992,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
-            "text": "🚨 ATENÇÃO, MORADORES DE JUIZ DE FORA! Como está a situação das chuvas no seu bairro? 📍 Informe o nome do bairro e relate a situação nos comentários, sem se colocar em risco. Vamos utilizar este espaço também para compartilhar informações úteis à população. 🙏 Que Deus proteja todas as famílias!",
-            "likes": 0,
-            "score": 0.98,
+            "text": "Normal! Desde a chuva de fevereiro a prefeita não fez nenhuma obra de melhoria, a tendência é ser pior. PT Sendo PT!",
+            "likes": 2,
+            "score": 0.989,
             "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
+            "video_id": "DpfA0KfUxAo"
           },
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
+            "text": "Já Quase Morro dentro do carro numa Enchente e sei como é triste isso. Deus Proteja a todos nós.",
             "likes": 0,
-            "score": 0.969,
+            "score": 0.988,
+            "date": "2026-11-30",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
+            "likes": 0,
+            "score": 0.987,
             "date": "2026-11-29",
-            "video_id": "6Ii4hizm_fY"
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Jesus Cristo tem piedade, a cidade de juiz de fora, ainda está sentindo na pele a tragédia que aconteceu esse ano, e novamente passando por essa situação, a Deus como seu povo tem sofrido, recorremos a ti, porque o senhor é dono de tudo e de todos,, tenha misericórdia pai do Brasil e do mundo inteiro, nunca assistimos e vimos tantas destruições e tragédias como está acontecendo nos últimos tempo, ",
+            "likes": 1,
+            "score": 0.985,
+            "date": "2026-11-29",
+            "video_id": "wHJLBL0blYI"
           },
           {
             "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
-            "likes": 1,
+            "likes": 2,
             "score": 0.948,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
@@ -1792,15 +2524,22 @@
         ],
         "experiencia_pessoal_local": [
           {
-            "text": "É a Natureza, Mas Vamos em Frente, Melhoras. Aqui na Cidade de Recife, Agora Mesmo, Domingo de Manhã o Calor Está Grande, é, Estão Destruindo as Matas, Eu Gosto de Minas Gerais, Grande Estado e Belo Horizonte é Uma Cidade Bonita de Pessoas Inteligentes, Obrigado por Vocês Ter Ajudado a Eleger Lula, Aqui em Recife Lula Foi 68% por Cento e o Flávio Frouxonaro 21% por Cento, Kksksksksss. (FODA-SE OS ",
+            "text": "Moro perto , mais minha rua e subida . Tenso mesmo ..😢",
             "likes": 2,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "É a Natureza, Mas Vamos em Frente, Melhoras. Aqui na Cidade de Recife, Agora Mesmo, Domingo de Manhã o Calor Está Grande, é, Estão Destruindo as Matas, Eu Gosto de Minas Gerais, Grande Estado e Belo Horizonte é Uma Cidade Bonita de Pessoas Inteligentes, Obrigado por Vocês Ter Ajudado a Eleger Lula, Aqui em Recife Lula Foi 68% por Cento e o Flávio Frouxonaro 21% por Cento, Kksksksksss. (FODA-SE OS ",
+            "likes": 3,
             "score": 0.994,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
           },
           {
             "text": "Respondendo Antônio Marcos... Que triste vc pensar na política e em políticos, enquanto nós aqui passando por momentos tão difíceis. Se gostasse dos mineiros, se solidarizaram com pessoas nas encostas dos morros, por falta de opção de sair ali, casa dos mais necessitados,indo água abaixo. Deus que é so misericórdia, há de ajudar a controlar essas catástrofes da natureza q o próprio homem, colaboro",
-            "likes": 1,
+            "likes": 2,
             "score": 0.991,
             "date": "2026-11-29",
             "video_id": "wHJLBL0blYI"
@@ -1808,26 +2547,62 @@
         ],
         "alerta_prevencao_cobranca": [
           {
-            "text": "🚨 JUIZ DE FORA EM ALERTA! 📍 Em qual bairro você mora? Como está a situação neste momento? O que precisa ser feito pelo poder público para prevenir novos alagamentos? Compartilhe informações com responsabilidade e não se coloque em risco. 🙏 Que Deus proteja todas as famílias de Juiz de Fora!",
+            "text": "Só pra ficar claro, independente da quantidade de chuva, nossa cidade está abandonada, não adianta ficar mandando alerta da defesa civil, tem que fazer obras desde muitos anos, nada foi feito, é fácil por a culpa na chuva, mas não fazem nada, nada, nada...essa prefeita então nem vemos mais....",
             "likes": 0,
             "score": 0.998,
             "date": "2026-11-29",
-            "video_id": "6Ii4hizm_fY"
+            "video_id": "DpfA0KfUxAo"
           },
           {
-            "text": "🚨 ATENÇÃO, MORADORES DE JUIZ DE FORA! Como está a situação das chuvas no seu bairro? 📍 Informe o nome do bairro e relate a situação nos comentários, sem se colocar em risco. Vamos utilizar este espaço também para compartilhar informações úteis à população. 🙏 Que Deus proteja todas as famílias!",
-            "likes": 0,
-            "score": 0.997,
+            "text": "Só nós sabemos o que passamos nesta madrugada, estou sem dormir desde às 2:20 quando veio o alerta da defesa civil, a cidade de Matias Barbosa está precisando muito de ajuda neste momento.😢😢😢😢😢😢😢😢",
+            "likes": 14,
+            "score": 0.994,
             "date": "2026-11-29",
-            "video_id": "xAl8J5kfv0k"
+            "video_id": "DpfA0KfUxAo"
           }
         ],
-        "critica_midia_informacao": []
+        "critica_midia_informacao": [
+          {
+            "text": "Jesus Cristo tem piedade, a cidade de juiz de fora, ainda está sentindo na pele a tragédia que aconteceu esse ano, e novamente passando por essa situação, a Deus como seu povo tem sofrido, recorremos a ti, porque o senhor é dono de tudo e de todos,, tenha misericórdia pai do Brasil e do mundo inteiro, nunca assistimos e vimos tantas destruições e tragédias como está acontecendo nos últimos tempo, ",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "wHJLBL0blYI"
+          },
+          {
+            "text": "Pra quem ignora e diz que isso coisa da esquerda tá aí a pura verdade.!",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "A principal graça é você entrar aquilo e ler esta bobajada​@usuario",
+            "likes": 0,
+            "score": 0.981,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "@usuario mano isso é sério",
+            "likes": 1,
+            "score": 0.967,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          },
+          {
+            "text": "Isso é sério não tem motivos de graça",
+            "likes": 1,
+            "score": 0.881,
+            "date": "2026-11-29",
+            "video_id": "DpfA0KfUxAo"
+          }
+        ]
       },
       "academic_studies": [],
       "observation_status": "active",
       "priority_tier": "alto",
-      "flag": "acompanhamento",
+      "flag": "prioritario",
       "flag_history": [
         {
           "flag": "alerta",
@@ -1837,12 +2612,22 @@
           "flag": "acompanhamento",
           "at": "2026-11-29T14:51:53Z",
           "criterio": "municipal_v0.3.2"
+        },
+        {
+          "flag": "prioritario",
+          "at": "2026-11-30T05:30:52Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 14,
+      "n_comments_valid": 63,
       "videos_with_valid_comments": [
+        "-sQQir6zGGw",
         "6Ii4hizm_fY",
+        "7Kg-TZsC0xQ",
+        "DpfA0KfUxAo",
+        "bzeaWcBxdqE",
         "cW-_jD9GaQ8",
+        "pMTAA_qKzHI",
         "wHJLBL0blYI",
         "xAl8J5kfv0k"
       ],
@@ -1855,20 +2640,26 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-11-29T14:51:53Z",
-      "next_collection_at": "2026-11-30T02:51:53Z",
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-11-30T11:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
-        "short": 7
+        "short": 6,
+        "longo": 1
       },
       "n_videos_municipais": 7,
       "n_videos_verificados": 7,
-      "n_comments_municipais": 14,
-      "n_comments_valid_municipal": 14,
+      "n_comments_municipais": 64,
+      "n_comments_valid_municipal": 63,
       "videos_with_valid_comments_municipal": [
+        "-sQQir6zGGw",
         "6Ii4hizm_fY",
+        "7Kg-TZsC0xQ",
+        "DpfA0KfUxAo",
+        "bzeaWcBxdqE",
         "cW-_jD9GaQ8",
+        "pMTAA_qKzHI",
         "wHJLBL0blYI",
         "xAl8J5kfv0k"
       ],
@@ -1885,13 +2676,13 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 1,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
+      "n_comments": 11,
+      "n_videos": 5,
+      "unlabeled": 2,
+      "unlabeled_pct": 18.2,
       "date_range": [
-        "",
-        ""
+        "2026-11-29",
+        "2026-11-30"
       ],
       "distribution": [
         {
@@ -1903,26 +2694,26 @@
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
+          "count": 4,
+          "pct": 36.4
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 9.1
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 9.1
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
+          "count": 3,
+          "pct": 27.3
         },
         {
           "key": "experiencia_pessoal_local",
@@ -1943,10 +2734,73 @@
           "pct": 0.0
         }
       ],
-      "timeline": [],
+      "timeline": [
+        {
+          "date": "29/11/26",
+          "count": 7
+        },
+        {
+          "date": "30/11/26",
+          "count": 4
+        }
+      ],
       "videos": [
         {
+          "video_id": "bzeaWcBxdqE",
+          "n_comments": 9,
+          "total_likes": 9,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Ajuda",
+              "count": 3
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 3
+            },
+            {
+              "label": "Responsabilização",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
+        },
+        {
           "video_id": "MgVLb_Kv7zA",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "29/11/2026",
+          "top_categories": [],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "YKoex-46nH8",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "29/11/2026",
+          "top_categories": [
+            {
+              "label": "Ajuda",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "Xd1dDlGK1rU",
+          "n_comments": 0,
+          "total_likes": 0,
+          "first_comment": "",
+          "top_categories": [],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
+        },
+        {
+          "video_id": "L5XvgGvIqhA",
           "n_comments": 0,
           "total_likes": 0,
           "first_comment": "",
@@ -1957,10 +2811,77 @@
       ],
       "all_samples": {
         "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
+        "ajuda_resgate_doacoes": [
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 2,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "faz o L e pede ajuda pro fascista!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "YKoex-46nH8"
+          },
+          {
+            "text": "MATIAS BARBOSA É UMA CIDADE TÃO BONITA😮",
+            "likes": 1,
+            "score": 0.766,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          }
+        ],
+        "responsabilizacao_governanca": [
+          {
+            "text": "O fascista já não é mais Presidente. Está em prisão domiciliar. Deveria estar na Papuda mesmo!!!",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          }
+        ],
+        "infraestrutura_ocupacao_risco": [
+          {
+            "text": "Problema é manutenção do município! Manutenção e Infraestrutura. Bueiros intupidos, por exemplo, corregos e o Rio não sendo dada a devida manutenção, crescimento desordenado em encostas e por aí vai!",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-11-30",
+            "video_id": "bzeaWcBxdqE"
+          }
+        ],
+        "clima_chuva_meio_ambiente": [
+          {
+            "text": "O desastre ecológico que a mineradora Autraliana bancada pelo filho de Trump esta fazendo aí no Sul de MG é um absurdo. Cadê o meio ambiente? Deve ser bolsonarista.",
+            "likes": 2,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "117 mm de chuva em apenas 3 horas é muita coisa, a média mensal recorde pode influenciar na questão que o solo já estava encharcado. Se preparem pq infelizmente vai chover muito mais.",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          },
+          {
+            "text": "Poços de Caldas registrou 125 mm de chuvas em apenas 45 minutos, foi muito mais drástico que os lugares por vcs mencionados.",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-11-29",
+            "video_id": "bzeaWcBxdqE"
+          }
+        ],
         "experiencia_pessoal_local": [],
         "alerta_prevencao_cobranca": [],
         "critica_midia_informacao": []
@@ -1980,29 +2901,36 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
+      "n_comments_valid": 9,
+      "videos_with_valid_comments": [
+        "YKoex-46nH8",
+        "bzeaWcBxdqE"
+      ],
       "alert_opened_at": "2026-11-29T02:59:40Z",
       "alert_closed_at": null,
       "alert_transitions": [],
       "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
+        "status": "ok",
+        "silence_type": null,
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-11-29T14:51:53Z",
-      "next_collection_at": "2026-11-30T02:51:53Z",
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-11-30T17:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
-        "short": 1
+        "longo": 2,
+        "short": 3
       },
-      "n_videos_municipais": 1,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
+      "n_videos_municipais": 5,
+      "n_videos_verificados": 5,
+      "n_comments_municipais": 11,
+      "n_comments_valid_municipal": 9,
+      "videos_with_valid_comments_municipal": [
+        "YKoex-46nH8",
+        "bzeaWcBxdqE"
+      ],
       "flag_reassessment": null
     },
     {
@@ -3261,6 +4189,234 @@
       },
       "last_collection_at": "2026-11-29T23:36:12Z",
       "next_collection_at": "2026-11-30T23:36:12Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_mg_3722",
+      "municipio": "Formiga",
+      "uf": "MG",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "data_alerta": "30/11/2026",
+      "codibge": "3126109",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-30T00:10:30Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2026-11-30T00:10:30Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-12-01T05:30:52Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_ro_3723",
+      "municipio": "Porto Velho",
+      "uf": "RO",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "data_alerta": "30/11/2026",
+      "codibge": "1100205",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-30T01:49:01Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2026-11-30T01:49:01Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2026-11-30T05:30:52Z",
+      "next_collection_at": "2026-12-01T05:30:52Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
