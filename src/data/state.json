@@ -1,15 +1,15 @@
 {
   "schema_version": "0.2",
   "pipeline_version": "0.3.3",
-  "last_run_at": "2026-12-02T09:54:36Z",
-  "last_run_status": "partial",
-  "last_run_duration_seconds": 53,
-  "last_cemaden_check_at": "2026-12-02T09:54:36Z",
+  "last_run_at": "2026-12-03T14:17:13Z",
+  "last_run_status": "success",
+  "last_run_duration_seconds": 10,
+  "last_cemaden_check_at": "2026-12-03T14:17:13Z",
   "youtube_quota": {
-    "used_today": 77,
-    "reset_at": "2026-12-03T08:00:00Z",
-    "day": "2026-12-02",
-    "searches_today": 36
+    "used_today": 19,
+    "reset_at": "2026-12-04T08:00:00Z",
+    "day": "2026-12-03",
+    "searches_today": 12
   },
   "active_alerts": {
     "cemaden_rj_3703": {
@@ -27,7 +27,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-11-29T00:54:53Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [
         {
@@ -75,7 +75,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-11-29T00:57:36Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -84,16 +84,18 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-01T08:20:25Z",
-      "next_collection_at": "2026-12-02T08:20:25Z",
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T14:17:13Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-03T14:17:13Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "legacy_unverified": false,
-      "counters_integrity": "ok"
+      "counters_integrity": "ok",
+      "window_finalized_at": "2026-12-03T14:17:13Z",
+      "window_finalized_reason": "final_sweep"
     },
     "cemaden_mg_3708": {
       "codibge": "3136702",
@@ -120,7 +122,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-11-29T02:08:53Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [
         {
@@ -228,7 +230,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-11-29T03:44:08Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
@@ -274,400 +276,6 @@
       "window_finalized_at": "2026-12-02T09:54:36Z",
       "window_finalized_reason": "final_sweep"
     },
-    "cemaden_mg_3712": {
-      "codibge": "3160702",
-      "municipio": "Santos Dumont",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-29T06:14:07Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-29T06:14:07Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_mg_3713": {
-      "codibge": "3125002",
-      "municipio": "Ewbank da Câmara",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-29T06:17:17Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-11-30T17:58:20Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-29T06:17:17Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "xSU1gbdUmX8"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "xSU1gbdUmX8"
-      ],
-      "last_new_data_at": "2026-11-30T17:58:20Z",
-      "last_new_comment_at": "2026-11-30T17:58:20Z",
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-02T21:54:36Z",
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 1,
-      "videos_with_valid_comments_municipal": [
-        "xSU1gbdUmX8"
-      ],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "video_evidence": {
-        "xSU1gbdUmX8": "titulo+descricao"
-      },
-      "video_format": {
-        "xSU1gbdUmX8": "short"
-      },
-      "seen_comment_hashes": [
-        "fc4f64be8c48"
-      ],
-      "valid_comments_by_video": {
-        "xSU1gbdUmX8": 1
-      }
-    },
-    "cemaden_mg_3714": {
-      "codibge": "3150109",
-      "municipio": "Piau",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-29T07:17:05Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-29T07:17:05Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_mg_3715": {
-      "codibge": "3162906",
-      "municipio": "São João Nepomuceno",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-29T07:37:43Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-29T07:37:43Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_mg_3721": {
-      "codibge": "3118007",
-      "municipio": "Congonhas",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-29T19:39:12Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-29T19:39:12Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_mg_3722": {
-      "codibge": "3126109",
-      "municipio": "Formiga",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-30T00:10:30Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-30T00:10:30Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sp_3726": {
-      "codibge": "3518800",
-      "municipio": "Guarulhos",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-30T17:35:58Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-02T09:54:36Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-30T17:35:58Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "TSrFaG-d-lA",
-        "WCsdh-QM0MI"
-      ],
-      "n_videos_aderentes": 2,
-      "n_comments_valid": 4,
-      "videos_with_valid_comments": [
-        "TSrFaG-d-lA",
-        "WCsdh-QM0MI"
-      ],
-      "last_new_data_at": "2026-12-02T09:54:36Z",
-      "last_new_comment_at": "2026-12-02T09:54:36Z",
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-02T21:54:36Z",
-      "n_videos_municipais": 2,
-      "n_comments_valid_municipal": 4,
-      "videos_with_valid_comments_municipal": [
-        "TSrFaG-d-lA",
-        "WCsdh-QM0MI"
-      ],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "video_evidence": {
-        "WCsdh-QM0MI": "titulo+descricao",
-        "TSrFaG-d-lA": "titulo+descricao"
-      },
-      "video_format": {
-        "WCsdh-QM0MI": "short",
-        "TSrFaG-d-lA": "short"
-      },
-      "seen_comment_hashes": [
-        "0fd1b439fca1",
-        "294318e29dc1",
-        "598db238caae",
-        "60bd70d37393",
-        "a379aa3db15c"
-      ],
-      "valid_comments_by_video": {
-        "WCsdh-QM0MI": 3,
-        "TSrFaG-d-lA": 1
-      }
-    },
-    "cemaden_sp_3728": {
-      "codibge": "3510500",
-      "municipio": "Caraguatatuba",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-30T19:39:04Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-01T08:20:25Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-30T19:39:04Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "FVF6V9meWQU"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "FVF6V9meWQU"
-      ],
-      "last_new_data_at": "2026-12-01T08:20:25Z",
-      "last_new_comment_at": "2026-12-01T08:20:25Z",
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-02T21:54:36Z",
-      "video_evidence": {
-        "FVF6V9meWQU": "titulo+descricao"
-      },
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 1,
-      "videos_with_valid_comments_municipal": [
-        "FVF6V9meWQU"
-      ],
-      "video_format": {
-        "FVF6V9meWQU": "longo"
-      },
-      "seen_comment_hashes": [
-        "5c89473f9739"
-      ],
-      "valid_comments_by_video": {
-        "FVF6V9meWQU": 1
-      },
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "inflated_pre_v0.3"
-    },
-    "cemaden_rj_3729": {
-      "codibge": "3300308",
-      "municipio": "Barra do Piraí",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-01T00:39:07Z"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-12-01T00:39:07Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
     "cemaden_rj_3730": {
       "codibge": "3304557",
       "municipio": "Rio de Janeiro",
@@ -688,37 +296,43 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-01T00:39:52Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
+        "6DmpuEq3nwo",
+        "NZ-WTHgp1Mk",
         "pu0PTETZI30"
       ],
-      "n_videos_aderentes": 1,
+      "n_videos_aderentes": 3,
       "n_comments_valid": 0,
       "videos_with_valid_comments": [],
-      "last_new_data_at": "2026-12-02T09:54:36Z",
+      "last_new_data_at": "2026-12-03T14:17:13Z",
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-02T21:54:36Z",
-      "n_videos_municipais": 1,
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T02:17:13Z",
+      "n_videos_municipais": 3,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "last_attempt_at": "2026-12-03T14:17:13Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false,
       "counters_integrity": "ok",
       "video_evidence": {
-        "pu0PTETZI30": "descricao"
+        "pu0PTETZI30": "descricao",
+        "6DmpuEq3nwo": "descricao",
+        "NZ-WTHgp1Mk": "titulo"
       },
       "video_format": {
-        "pu0PTETZI30": "longo"
+        "pu0PTETZI30": "longo",
+        "6DmpuEq3nwo": "longo",
+        "NZ-WTHgp1Mk": "short"
       }
     },
-    "cemaden_sp_3732": {
-      "codibge": "3508801",
-      "municipio": "Cafelândia",
+    "cemaden_sp_3738": {
+      "codibge": "3504107",
+      "municipio": "Atibaia",
       "uf": "SP",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
@@ -726,12 +340,12 @@
       "flag_history": [
         {
           "flag": "alerta",
-          "at": "2026-12-01T00:48:55Z"
+          "at": "2026-12-02T12:57:37Z"
         }
       ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-12-01T00:48:55Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-02T12:57:37Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -740,33 +354,32 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T14:17:13Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "last_attempt_at": "2026-12-03T14:17:13Z",
       "consecutive_failures": 0,
       "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
+      "legacy_unverified": false
     },
-    "cemaden_sc_3735": {
-      "codibge": "4202404",
-      "municipio": "Blumenau",
-      "uf": "SC",
+    "cemaden_rj_3739": {
+      "codibge": "3302601",
+      "municipio": "Mangaratiba",
+      "uf": "RJ",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
       "flag": "alerta",
       "flag_history": [
         {
           "flag": "alerta",
-          "at": "2026-12-02T05:05:52Z"
+          "at": "2026-12-03T06:48:07Z"
         }
       ],
       "evento": "Movimentos de Massa",
-      "opened_at": "2026-12-02T05:05:52Z",
-      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "opened_at": "2026-12-03T06:48:07Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -775,12 +388,46 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T14:17:13Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "last_attempt_at": "2026-12-03T14:17:13Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false
+    },
+    "cemaden_rj_3740": {
+      "codibge": "3304300",
+      "municipio": "Rio Bonito",
+      "uf": "RJ",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-03T10:45:42Z"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-12-03T10:45:42Z",
+      "last_seen_open_at": "2026-12-03T14:17:13Z",
+      "closed_at": null,
+      "transitions": [],
+      "videos_collected": [],
+      "n_videos_aderentes": 0,
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "last_new_data_at": null,
+      "last_new_comment_at": null,
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T14:17:13Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-03T14:17:13Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false
@@ -930,75 +577,6 @@
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3",
       "window_finalized_at": "2026-11-15T22:21:49Z",
-      "window_finalized_reason": "final_sweep"
-    },
-    "cemaden_mg_3452": {
-      "codibge": "3106200",
-      "municipio": "Belo Horizonte",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-16T15:50:28Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-11-17T01:23:37Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-11-16T15:50:28Z",
-      "last_seen_open_at": "2026-11-17T01:23:37Z",
-      "closed_at": "2026-11-17T15:18:58Z",
-      "transitions": [],
-      "videos_collected": [
-        "CutAwW4V6-E",
-        "D1S72PRacPQ",
-        "TpigmigVtgo",
-        "fMTC80Ac6x4"
-      ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 7,
-      "videos_with_valid_comments": [
-        "D1S72PRacPQ",
-        "TpigmigVtgo"
-      ],
-      "last_new_data_at": "2026-11-19T05:20:51Z",
-      "last_new_comment_at": "2026-11-19T05:20:51Z",
-      "last_collection_at": "2026-11-20T00:06:52Z",
-      "next_collection_at": "2026-11-20T12:06:52Z",
-      "video_evidence": {
-        "fMTC80Ac6x4": "titulo+descricao",
-        "D1S72PRacPQ": "titulo+descricao",
-        "TpigmigVtgo": "descricao",
-        "CutAwW4V6-E": "titulo+descricao"
-      },
-      "n_videos_municipais": 4,
-      "n_comments_valid_municipal": 7,
-      "videos_with_valid_comments_municipal": [
-        "D1S72PRacPQ",
-        "TpigmigVtgo"
-      ],
-      "video_format": {
-        "fMTC80Ac6x4": "short",
-        "D1S72PRacPQ": "short",
-        "TpigmigVtgo": "short",
-        "CutAwW4V6-E": "short"
-      },
-      "last_attempt_at": "2026-11-20T00:06:52Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "valid_comments_by_video": {
-        "D1S72PRacPQ": 6,
-        "TpigmigVtgo": 1
-      },
-      "window_finalized_at": "2026-11-20T00:06:52Z",
       "window_finalized_reason": "final_sweep"
     },
     "cemaden_mg_3478": {
@@ -1230,63 +808,6 @@
       "counters_integrity": "inflated_pre_v0.3",
       "window_finalized_at": "2026-11-22T04:24:53Z",
       "window_finalized_reason": "legacy_inferred_v0.3"
-    },
-    "cemaden_mg_3480": {
-      "codibge": "3106705",
-      "municipio": "Betim",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-18T08:41:29Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-11-18T14:55:00Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-11-18T08:41:29Z",
-      "last_seen_open_at": "2026-11-20T14:42:53Z",
-      "closed_at": "2026-11-20T23:33:29Z",
-      "transitions": [],
-      "videos_collected": [
-        "TpigmigVtgo"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "TpigmigVtgo"
-      ],
-      "last_new_data_at": "2026-11-19T05:20:51Z",
-      "last_new_comment_at": "2026-11-19T05:20:51Z",
-      "last_collection_at": "2026-11-22T04:24:53Z",
-      "next_collection_at": "2026-11-22T16:24:53Z",
-      "video_evidence": {
-        "TpigmigVtgo": "titulo+descricao"
-      },
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 1,
-      "videos_with_valid_comments_municipal": [
-        "TpigmigVtgo"
-      ],
-      "video_format": {
-        "TpigmigVtgo": "short"
-      },
-      "last_attempt_at": "2026-11-22T04:24:53Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "valid_comments_by_video": {
-        "TpigmigVtgo": 1
-      },
-      "window_finalized_at": "2026-11-22T04:24:53Z",
-      "window_finalized_reason": "final_sweep"
     },
     "cemaden_rs_3504": {
       "codibge": "4316907",
@@ -2982,8 +2503,8 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": "2026-11-29T23:36:12Z",
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-02T09:54:36Z",
-      "next_collection_at": "2026-12-03T09:54:36Z",
+      "last_collection_at": "2026-12-03T14:17:13Z",
+      "next_collection_at": "2026-12-04T14:17:13Z",
       "video_evidence": {
         "Xd1dDlGK1rU": "nenhuma"
       },
@@ -2993,11 +2514,13 @@
       "video_format": {
         "Xd1dDlGK1rU": "longo"
       },
-      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "last_attempt_at": "2026-12-03T14:17:13Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false,
-      "counters_integrity": "ok"
+      "counters_integrity": "ok",
+      "window_finalized_at": "2026-12-03T14:17:13Z",
+      "window_finalized_reason": "final_sweep"
     },
     "cemaden_rs_3663": {
       "codibge": "4318002",
@@ -3070,6 +2593,190 @@
       },
       "window_finalized_at": "2026-11-29T23:36:12Z",
       "window_finalized_reason": "final_sweep"
+    },
+    "cemaden_mg_3713": {
+      "codibge": "3125002",
+      "municipio": "Ewbank da Câmara",
+      "uf": "MG",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-29T06:17:17Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-11-30T17:58:20Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-11-29T06:17:17Z",
+      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "closed_at": "2026-12-03T14:17:13Z",
+      "transitions": [],
+      "videos_collected": [
+        "xSU1gbdUmX8"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "xSU1gbdUmX8"
+      ],
+      "last_new_data_at": "2026-11-30T17:58:20Z",
+      "last_new_comment_at": "2026-11-30T17:58:20Z",
+      "last_collection_at": "2026-12-02T09:54:36Z",
+      "next_collection_at": "2026-12-04T02:17:13Z",
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 1,
+      "videos_with_valid_comments_municipal": [
+        "xSU1gbdUmX8"
+      ],
+      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "video_evidence": {
+        "xSU1gbdUmX8": "titulo+descricao"
+      },
+      "video_format": {
+        "xSU1gbdUmX8": "short"
+      },
+      "seen_comment_hashes": [
+        "fc4f64be8c48"
+      ],
+      "valid_comments_by_video": {
+        "xSU1gbdUmX8": 1
+      }
+    },
+    "cemaden_sp_3726": {
+      "codibge": "3518800",
+      "municipio": "Guarulhos",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-30T17:35:58Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-02T09:54:36Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-11-30T17:35:58Z",
+      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "closed_at": "2026-12-03T14:17:13Z",
+      "transitions": [],
+      "videos_collected": [
+        "TSrFaG-d-lA",
+        "WCsdh-QM0MI"
+      ],
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 4,
+      "videos_with_valid_comments": [
+        "TSrFaG-d-lA",
+        "WCsdh-QM0MI"
+      ],
+      "last_new_data_at": "2026-12-02T09:54:36Z",
+      "last_new_comment_at": "2026-12-02T09:54:36Z",
+      "last_collection_at": "2026-12-02T09:54:36Z",
+      "next_collection_at": "2026-12-04T02:17:13Z",
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 4,
+      "videos_with_valid_comments_municipal": [
+        "TSrFaG-d-lA",
+        "WCsdh-QM0MI"
+      ],
+      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "video_evidence": {
+        "WCsdh-QM0MI": "titulo+descricao",
+        "TSrFaG-d-lA": "titulo+descricao"
+      },
+      "video_format": {
+        "WCsdh-QM0MI": "short",
+        "TSrFaG-d-lA": "short"
+      },
+      "seen_comment_hashes": [
+        "0fd1b439fca1",
+        "294318e29dc1",
+        "598db238caae",
+        "60bd70d37393",
+        "a379aa3db15c"
+      ],
+      "valid_comments_by_video": {
+        "WCsdh-QM0MI": 3,
+        "TSrFaG-d-lA": 1
+      }
+    },
+    "cemaden_sp_3728": {
+      "codibge": "3510500",
+      "municipio": "Caraguatatuba",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-30T19:39:04Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-01T08:20:25Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-11-30T19:39:04Z",
+      "last_seen_open_at": "2026-12-02T09:54:36Z",
+      "closed_at": "2026-12-03T14:17:13Z",
+      "transitions": [],
+      "videos_collected": [
+        "FVF6V9meWQU"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "FVF6V9meWQU"
+      ],
+      "last_new_data_at": "2026-12-01T08:20:25Z",
+      "last_new_comment_at": "2026-12-01T08:20:25Z",
+      "last_collection_at": "2026-12-02T09:54:36Z",
+      "next_collection_at": "2026-12-04T02:17:13Z",
+      "video_evidence": {
+        "FVF6V9meWQU": "titulo+descricao"
+      },
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 1,
+      "videos_with_valid_comments_municipal": [
+        "FVF6V9meWQU"
+      ],
+      "video_format": {
+        "FVF6V9meWQU": "longo"
+      },
+      "seen_comment_hashes": [
+        "5c89473f9739"
+      ],
+      "valid_comments_by_video": {
+        "FVF6V9meWQU": 1
+      },
+      "last_attempt_at": "2026-12-02T09:54:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "inflated_pre_v0.3"
     }
   },
   "archived_alerts": {
@@ -9124,6 +8831,136 @@
       "window_finalized_at": "2026-11-21T13:59:28Z",
       "window_finalized_reason": "final_sweep",
       "archived_at": "2026-12-01T08:20:25Z",
+      "archive_reason": "acompanhamento_esgotado_14d"
+    },
+    "cemaden_mg_3452": {
+      "codibge": "3106200",
+      "municipio": "Belo Horizonte",
+      "uf": "MG",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-16T15:50:28Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-11-17T01:23:37Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-11-16T15:50:28Z",
+      "last_seen_open_at": "2026-11-17T01:23:37Z",
+      "closed_at": "2026-11-17T15:18:58Z",
+      "transitions": [],
+      "videos_collected": [
+        "CutAwW4V6-E",
+        "D1S72PRacPQ",
+        "TpigmigVtgo",
+        "fMTC80Ac6x4"
+      ],
+      "n_videos_aderentes": 4,
+      "n_comments_valid": 7,
+      "videos_with_valid_comments": [
+        "D1S72PRacPQ",
+        "TpigmigVtgo"
+      ],
+      "last_new_data_at": "2026-11-19T05:20:51Z",
+      "last_new_comment_at": "2026-11-19T05:20:51Z",
+      "last_collection_at": "2026-11-20T00:06:52Z",
+      "next_collection_at": "2026-11-20T12:06:52Z",
+      "video_evidence": {
+        "fMTC80Ac6x4": "titulo+descricao",
+        "D1S72PRacPQ": "titulo+descricao",
+        "TpigmigVtgo": "descricao",
+        "CutAwW4V6-E": "titulo+descricao"
+      },
+      "n_videos_municipais": 4,
+      "n_comments_valid_municipal": 7,
+      "videos_with_valid_comments_municipal": [
+        "D1S72PRacPQ",
+        "TpigmigVtgo"
+      ],
+      "video_format": {
+        "fMTC80Ac6x4": "short",
+        "D1S72PRacPQ": "short",
+        "TpigmigVtgo": "short",
+        "CutAwW4V6-E": "short"
+      },
+      "last_attempt_at": "2026-11-20T00:06:52Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "valid_comments_by_video": {
+        "D1S72PRacPQ": 6,
+        "TpigmigVtgo": 1
+      },
+      "window_finalized_at": "2026-11-20T00:06:52Z",
+      "window_finalized_reason": "final_sweep",
+      "archived_at": "2026-12-03T14:17:13Z",
+      "archive_reason": "acompanhamento_esgotado_14d"
+    },
+    "cemaden_mg_3480": {
+      "codibge": "3106705",
+      "municipio": "Betim",
+      "uf": "MG",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-18T08:41:29Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-11-18T14:55:00Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-11-18T08:41:29Z",
+      "last_seen_open_at": "2026-11-20T14:42:53Z",
+      "closed_at": "2026-11-20T23:33:29Z",
+      "transitions": [],
+      "videos_collected": [
+        "TpigmigVtgo"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "TpigmigVtgo"
+      ],
+      "last_new_data_at": "2026-11-19T05:20:51Z",
+      "last_new_comment_at": "2026-11-19T05:20:51Z",
+      "last_collection_at": "2026-11-22T04:24:53Z",
+      "next_collection_at": "2026-11-22T16:24:53Z",
+      "video_evidence": {
+        "TpigmigVtgo": "titulo+descricao"
+      },
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 1,
+      "videos_with_valid_comments_municipal": [
+        "TpigmigVtgo"
+      ],
+      "video_format": {
+        "TpigmigVtgo": "short"
+      },
+      "last_attempt_at": "2026-11-22T04:24:53Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "valid_comments_by_video": {
+        "TpigmigVtgo": 1
+      },
+      "window_finalized_at": "2026-11-22T04:24:53Z",
+      "window_finalized_reason": "final_sweep",
+      "archived_at": "2026-12-03T14:17:13Z",
       "archive_reason": "acompanhamento_esgotado_14d"
     }
   }
