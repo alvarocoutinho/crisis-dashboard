@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:03:37Z",
+  "generated_at": "2026-12-13T03:42:44Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -15,10 +15,10 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 1,
+      "n_comments": 3,
       "n_videos": 2,
       "unlabeled": 1,
-      "unlabeled_pct": 100.0,
+      "unlabeled_pct": 33.3,
       "date_range": [
         "2026-12-12",
         "2026-12-12"
@@ -27,8 +27,8 @@
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
+          "count": 2,
+          "pct": 66.7
         },
         {
           "key": "ajuda_resgate_doacoes",
@@ -76,16 +76,21 @@
       "timeline": [
         {
           "date": "12/12/26",
-          "count": 1
+          "count": 3
         }
       ],
       "videos": [
         {
           "video_id": "-zN9SZ9u8co",
-          "n_comments": 1,
+          "n_comments": 3,
           "total_likes": 0,
           "first_comment": "12/12/2026",
-          "top_categories": [],
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 2
+            }
+          ],
           "municipal_evidence": "descricao",
           "formato": "short"
         },
@@ -100,7 +105,22 @@
         }
       ],
       "all_samples": {
-        "solidariedade_oracao_luto": [],
+        "solidariedade_oracao_luto": [
+          {
+            "text": "Oi",
+            "likes": 0,
+            "score": 0.927,
+            "date": "2026-12-12",
+            "video_id": "-zN9SZ9u8co"
+          },
+          {
+            "text": "Oi, Isaac! 👋 Obrigado por acompanhar. Se cuida por aí!",
+            "likes": 0,
+            "score": 0.907,
+            "date": "2026-12-12",
+            "video_id": "-zN9SZ9u8co"
+          }
+        ],
         "ajuda_resgate_doacoes": [],
         "responsabilizacao_governanca": [],
         "infraestrutura_ocupacao_risco": [],
@@ -124,8 +144,10 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
+      "n_comments_valid": 2,
+      "videos_with_valid_comments": [
+        "-zN9SZ9u8co"
+      ],
       "alert_opened_at": "2026-12-11T12:58:07Z",
       "alert_closed_at": null,
       "alert_transitions": [],
@@ -135,8 +157,8 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-12T09:01:54Z",
-      "next_collection_at": "2026-12-12T21:01:54Z",
+      "last_collection_at": "2026-12-13T03:40:08Z",
+      "next_collection_at": "2026-12-13T15:40:08Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
@@ -144,9 +166,11 @@
       },
       "n_videos_municipais": 2,
       "n_videos_verificados": 2,
-      "n_comments_municipais": 1,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
+      "n_comments_municipais": 3,
+      "n_comments_valid_municipal": 2,
+      "videos_with_valid_comments_municipal": [
+        "-zN9SZ9u8co"
+      ],
       "flag_reassessment": null
     },
     {
@@ -1198,10 +1222,10 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 4,
+      "n_comments": 5,
       "n_videos": 1,
       "unlabeled": 2,
-      "unlabeled_pct": 50.0,
+      "unlabeled_pct": 40.0,
       "date_range": [
         "2026-12-11",
         "2026-12-12"
@@ -1211,7 +1235,7 @@
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
           "count": 2,
-          "pct": 50.0
+          "pct": 40.0
         },
         {
           "key": "ajuda_resgate_doacoes",
@@ -1240,8 +1264,8 @@
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 20.0
         },
         {
           "key": "alerta_prevencao_cobranca",
@@ -1263,19 +1287,23 @@
         },
         {
           "date": "12/12/26",
-          "count": 1
+          "count": 2
         }
       ],
       "videos": [
         {
           "video_id": "TXzkjFIaBV0",
-          "n_comments": 4,
+          "n_comments": 5,
           "total_likes": 0,
           "first_comment": "11/12/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
               "count": 2
+            },
+            {
+              "label": "Experiência",
+              "count": 1
             }
           ],
           "municipal_evidence": "titulo+descricao",
@@ -1303,7 +1331,15 @@
         "responsabilizacao_governanca": [],
         "infraestrutura_ocupacao_risco": [],
         "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
+        "experiencia_pessoal_local": [
+          {
+            "text": "Caramba é muita ☂️ minha genti hj aqui em Marialva choveu noiti inteira",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-12-12",
+            "video_id": "TXzkjFIaBV0"
+          }
+        ],
         "alerta_prevencao_cobranca": [],
         "critica_midia_informacao": []
       },
@@ -1322,7 +1358,7 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 2,
+      "n_comments_valid": 3,
       "videos_with_valid_comments": [
         "TXzkjFIaBV0"
       ],
@@ -1335,17 +1371,17 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-12T09:01:54Z",
-      "next_collection_at": "2026-12-12T21:01:54Z",
+      "last_collection_at": "2026-12-13T03:40:08Z",
+      "next_collection_at": "2026-12-13T15:40:08Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
+      "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 1
       },
       "n_videos_municipais": 1,
       "n_videos_verificados": 1,
-      "n_comments_municipais": 4,
-      "n_comments_valid_municipal": 2,
+      "n_comments_municipais": 5,
+      "n_comments_valid_municipal": 3,
       "videos_with_valid_comments_municipal": [
         "TXzkjFIaBV0"
       ],
@@ -1590,420 +1626,75 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 29,
-      "n_videos": 1,
-      "unlabeled": 1,
-      "unlabeled_pct": 3.4,
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
       "date_range": [
-        "2026-12-09",
-        "2026-12-11"
+        "",
+        ""
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 17,
-          "pct": 58.6
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 3,
-          "pct": 10.3
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
-          "count": 4,
-          "pct": 13.8
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 10,
-          "pct": 34.5
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 5,
-          "pct": 17.2
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 2,
-          "pct": 6.9
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
-          "count": 1,
-          "pct": 3.4
+          "count": 0,
+          "pct": 0.0
         },
         {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
-          "count": 1,
-          "pct": 3.4
+          "count": 0,
+          "pct": 0.0
         }
       ],
-      "timeline": [
-        {
-          "date": "09/12/26",
-          "count": 12
-        },
-        {
-          "date": "10/12/26",
-          "count": 10
-        },
-        {
-          "date": "11/12/26",
-          "count": 7
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "q5iQqHIMqt8",
-          "n_comments": 29,
-          "total_likes": 28,
-          "first_comment": "09/12/2026",
-          "top_categories": [
-            {
-              "label": "Solidariedade",
-              "count": 17
-            },
-            {
-              "label": "Infraestrutura",
-              "count": 10
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 5
-            }
-          ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "longo"
-        }
-      ],
+      "timeline": [],
+      "videos": [],
       "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "❤❤❤ MEU DEUS!! Dá Livramento SENHOR!!!",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Não culpem a Deus pelas coisas ruins que acontecem nesse mundo devemos sempre lembrar que este mundo já é do maligno infelizmente esta é a verdade😢",
-            "likes": 10,
-            "score": 0.997,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "DEUS DAS RELIGIOĒS É PARASITO VAMPIRO E ADORA FAZER ESTAS COISAS E MUITO PIORES POIS PRECISA DA ENERGIA INDOPLASMATICA DOS FIEIS PRA EXISTIR!!! POIS É PARSITO VAMPIRO DA ENERGIA DE SOFRIMENTO...VAI INVESTIGAR!!! E DESPARASITAR CORPO FISCO E O ETÉRICO...OS RELIGIOSOS ESTÄO LASCADOX FIRÃO MUITOS ANIS ADORANDO DEMONIO DEUS E DANDO PERMISSO PRA ELE ROUBAR A ENERGIA DELES...AGORA QUE ESTÃO DESESPERAFIS",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Deus abençoe todas as família sou de Itanhém Bahia. Tem uma prima que mora ai",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Muito triste 😔 sou de Pederneira SP 🙏😢",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Jeová não se cansa de food er com o ser humano principalmente com o pobre , impressionante.",
-            "likes": 0,
-            "score": 0.99,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Amém! Espero que sua prima esteja bem!",
-            "likes": 0,
-            "score": 0.989,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Como assim do maligno P* ? Com certeza tú é 1 . Vá pra entranhas do inferno . Cruz credo !",
-            "likes": 0,
-            "score": 0.981,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Justiça Ao Município De Piracicaba SP",
-            "likes": 1,
-            "score": 0.975,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "❤❤",
-            "likes": 0,
-            "score": 0.974,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "😮😮😮😮😮😮😢😢😢",
-            "likes": 0,
-            "score": 0.974,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Graças a Deus tem pessoas que ajudam amém",
-            "likes": 1,
-            "score": 0.964,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Essas catástrofes não são coisas de castigo de Deus!🎉",
-            "likes": 0,
-            "score": 0.963,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Meu Deus quanta tragédia",
-            "likes": 1,
-            "score": 0.942,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Nossa oração às famílias de Piracicaba que hoje tiram a lama de casa. Que Deus dê força a quem perdeu tudo e abençoe cada voluntário que entrou na água, pegou na pá ou simplesmente parou para escutar. 🙏 Conta pra gente: de qual cidade e estado você está assistindo, e como está o tempo aí? Na sua casa, os documentos e remédios ficam num lugar fácil de pegar se a água subir de repente? Quem puder aj",
-            "likes": 6,
-            "score": 0.892,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Спасибо за ваш труд. Люди должны знать что происходит в мире. Искренне сочувствую пострадавшим",
-            "likes": 2,
-            "score": 0.753,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Obrigado por sua audiência diretamente de Rafard",
-            "likes": 0,
-            "score": 0.701,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "ajuda_resgate_doacoes": [
-          {
-            "text": "Graças a Deus tem pessoas que ajudam amém",
-            "likes": 1,
-            "score": 0.997,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Nossa oração às famílias de Piracicaba que hoje tiram a lama de casa. Que Deus dê força a quem perdeu tudo e abençoe cada voluntário que entrou na água, pegou na pá ou simplesmente parou para escutar. 🙏 Conta pra gente: de qual cidade e estado você está assistindo, e como está o tempo aí? Na sua casa, os documentos e remédios ficam num lugar fácil de pegar se a água subir de repente? Quem puder aj",
-            "likes": 6,
-            "score": 0.997,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "As pessoas perderam 150, 200, 300 mil reais tudo o que tinha dentro de casa talvez até a casa e os malditos politicos falando que vao ajudar com 3, 4 mil reais... Eles gastam 80, 100 mil em eleiçoes, governo gastou milhoes que dava pra ajudar todos a se erguerem e vao dar 4 mil reais, a vontade é de dar na cara destes bandidos desgraçados.... Vamos ajudar, juntos somos mais...",
-            "likes": 6,
-            "score": 0.995,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "responsabilizacao_governanca": [
-          {
-            "text": "aprenderam nao dor, mesmo assim nao vao sair , ate a proxima que acontecer , quem esta errado, a começar a prefeitura que liberou a construção nao fez nada, o culpado é a prefeitura que nao pensa, só pensa em cobrar impostos , cade os piscinao ,pra conter , lagoas vao romper sempre , represas podem romper e ai",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Uma sacanagem neh, 3 mil reais faz o que com isso?? tem que pedir credito especial para o governo federal de 50 mil reais para cada família ,sao 500 casas entao 500 famílias ,ou faltara no auxilio paletó destes vagabundos .",
-            "likes": 0,
-            "score": 0.994,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "As pessoas perderam 150, 200, 300 mil reais tudo o que tinha dentro de casa talvez até a casa e os malditos politicos falando que vao ajudar com 3, 4 mil reais... Eles gastam 80, 100 mil em eleiçoes, governo gastou milhoes que dava pra ajudar todos a se erguerem e vao dar 4 mil reais, a vontade é de dar na cara destes bandidos desgraçados.... Vamos ajudar, juntos somos mais...",
-            "likes": 6,
-            "score": 0.987,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Nossa oração às famílias de Piracicaba que hoje tiram a lama de casa. Que Deus dê força a quem perdeu tudo e abençoe cada voluntário que entrou na água, pegou na pá ou simplesmente parou para escutar. 🙏 Conta pra gente: de qual cidade e estado você está assistindo, e como está o tempo aí? Na sua casa, os documentos e remédios ficam num lugar fácil de pegar se a água subir de repente? Quem puder aj",
-            "likes": 6,
-            "score": 0.967,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "infraestrutura_ocupacao_risco": [
-          {
-            "text": "o cara fala que nunca viu , algo assim , em 2016 subiu 5,87 e agora subiu 6,40 , quem esta errado nesta hitoria ai, foi fazer casa na beira do rio , nao da né , imagina quando estourar a represa de amerciana , aff , subiu 50 cms da ultima enchente em 2016 é só o começo",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "foram fazer casa nas varzeas né . quem invadiu a varzea ?",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Z leste essas são bairro baixos geograficamente, acredito que aconteceu algum problema em algum rio da Região metropolitana Piracicaba, acredito que foi em Rio das pedras",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Não tem rio no bairro Piracicamirim, apenas o córrego Piracicamirim.",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Ele falou que nunca viu algo assim acontecer, pq no bairro Piracicamirim não tem rio, apenas córrego. O rio Piracicaba está muito longe desse local.",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "As pessoas perderam 150, 200, 300 mil reais tudo o que tinha dentro de casa talvez até a casa e os malditos politicos falando que vao ajudar com 3, 4 mil reais... Eles gastam 80, 100 mil em eleiçoes, governo gastou milhoes que dava pra ajudar todos a se erguerem e vao dar 4 mil reais, a vontade é de dar na cara destes bandidos desgraçados.... Vamos ajudar, juntos somos mais...",
-            "likes": 6,
-            "score": 0.993,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Uma sacanagem neh, 3 mil reais faz o que com isso?? tem que pedir credito especial para o governo federal de 50 mil reais para cada família ,sao 500 casas entao 500 famílias ,ou faltara no auxilio paletó destes vagabundos .",
-            "likes": 0,
-            "score": 0.992,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Nossa oração às famílias de Piracicaba que hoje tiram a lama de casa. Que Deus dê força a quem perdeu tudo e abençoe cada voluntário que entrou na água, pegou na pá ou simplesmente parou para escutar. 🙏 Conta pra gente: de qual cidade e estado você está assistindo, e como está o tempo aí? Na sua casa, os documentos e remédios ficam num lugar fácil de pegar se a água subir de repente? Quem puder aj",
-            "likes": 6,
-            "score": 0.99,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "aprenderam nao dor, mesmo assim nao vao sair , ate a proxima que acontecer , quem esta errado, a começar a prefeitura que liberou a construção nao fez nada, o culpado é a prefeitura que nao pensa, só pensa em cobrar impostos , cade os piscinao ,pra conter , lagoas vao romper sempre , represas podem romper e ai",
-            "likes": 0,
-            "score": 0.988,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "DA SÓ UMA OLHADAS O QUE ACONTECEU EM SÃO PAULO,.NO VIDADE ALERTA DA RECORD 😱🥶 ENCHORRADAS COM CORRETEZAS LEVAS CARROS E UM ÔNIBUS 🚌 SEGUROU OS CARROS QUE FICARAM EMPILHADOS,.EM MINAS GERAIS ABRIU UMA CLATERA GIGANTE E ENGOLIU UM CARRO,.UMA MULHER GRAVIDAS FICOU DESAPARECIDA,.ISSO FOI TUDO HOJE,. MARÍLIA SP, E ARAÇATUBA ALAGADOS,. ASSIS A MARÍLIA ABRIU UM BIRACO ENORMES NINGUÉM PASSAS,.ALERTA BRASI",
-            "likes": 0,
-            "score": 0.789,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "clima_chuva_meio_ambiente": [
-          {
-            "text": "DA SÓ UMA OLHADAS O QUE ACONTECEU EM SÃO PAULO,.NO VIDADE ALERTA DA RECORD 😱🥶 ENCHORRADAS COM CORRETEZAS LEVAS CARROS E UM ÔNIBUS 🚌 SEGUROU OS CARROS QUE FICARAM EMPILHADOS,.EM MINAS GERAIS ABRIU UMA CLATERA GIGANTE E ENGOLIU UM CARRO,.UMA MULHER GRAVIDAS FICOU DESAPARECIDA,.ISSO FOI TUDO HOJE,. MARÍLIA SP, E ARAÇATUBA ALAGADOS,. ASSIS A MARÍLIA ABRIU UM BIRACO ENORMES NINGUÉM PASSAS,.ALERTA BRASI",
-            "likes": 0,
-            "score": 1.0,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "DEUS DAS RELIGIOĒS É PARASITO VAMPIRO E ADORA FAZER ESTAS COISAS E MUITO PIORES POIS PRECISA DA ENERGIA INDOPLASMATICA DOS FIEIS PRA EXISTIR!!! POIS É PARSITO VAMPIRO DA ENERGIA DE SOFRIMENTO...VAI INVESTIGAR!!! E DESPARASITAR CORPO FISCO E O ETÉRICO...OS RELIGIOSOS ESTÄO LASCADOX FIRÃO MUITOS ANIS ADORANDO DEMONIO DEUS E DANDO PERMISSO PRA ELE ROUBAR A ENERGIA DELES...AGORA QUE ESTÃO DESESPERAFIS",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Meu Deus quanta tragédia",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "Essas catástrofes não são coisas de castigo de Deus!🎉",
-            "likes": 0,
-            "score": 0.99,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "o cara fala que nunca viu , algo assim , em 2016 subiu 5,87 e agora subiu 6,40 , quem esta errado nesta hitoria ai, foi fazer casa na beira do rio , nao da né , imagina quando estourar a represa de amerciana , aff , subiu 50 cms da ultima enchente em 2016 é só o começo",
-            "likes": 0,
-            "score": 0.99,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "experiencia_pessoal_local": [
-          {
-            "text": "Depois da destruição com mais se escuta é blá . blá blá etc . Eu quero ver se agora esse ai vai fazer o que já se faz no grande ABC e na capital que é a insenção do IPTU , porque em nova Odessa já existe , mas aqui não . O Povo agora precisa de ação objetiva . Uma delas é a isenção do IPTU no ano que chega , quero ver se vão abrir mão .",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-12-10",
-            "video_id": "q5iQqHIMqt8"
-          },
-          {
-            "text": "DA SÓ UMA OLHADAS O QUE ACONTECEU EM SÃO PAULO,.NO VIDADE ALERTA DA RECORD 😱🥶 ENCHORRADAS COM CORRETEZAS LEVAS CARROS E UM ÔNIBUS 🚌 SEGUROU OS CARROS QUE FICARAM EMPILHADOS,.EM MINAS GERAIS ABRIU UMA CLATERA GIGANTE E ENGOLIU UM CARRO,.UMA MULHER GRAVIDAS FICOU DESAPARECIDA,.ISSO FOI TUDO HOJE,. MARÍLIA SP, E ARAÇATUBA ALAGADOS,. ASSIS A MARÍLIA ABRIU UM BIRACO ENORMES NINGUÉM PASSAS,.ALERTA BRASI",
-            "likes": 0,
-            "score": 0.605,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "alerta_prevencao_cobranca": [
-          {
-            "text": "Nossa oração às famílias de Piracicaba que hoje tiram a lama de casa. Que Deus dê força a quem perdeu tudo e abençoe cada voluntário que entrou na água, pegou na pá ou simplesmente parou para escutar. 🙏 Conta pra gente: de qual cidade e estado você está assistindo, e como está o tempo aí? Na sua casa, os documentos e remédios ficam num lugar fácil de pegar se a água subir de repente? Quem puder aj",
-            "likes": 6,
-            "score": 0.994,
-            "date": "2026-12-09",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ],
-        "critica_midia_informacao": [
-          {
-            "text": "eu to assistindo em rafard",
-            "likes": 0,
-            "score": 0.546,
-            "date": "2026-12-11",
-            "video_id": "q5iQqHIMqt8"
-          }
-        ]
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
       },
       "academic_studies": [],
       "observation_status": "active",
@@ -2028,21 +1719,19 @@
       "alert_closed_at": null,
       "alert_transitions": [],
       "collection_health": {
-        "status": "ok",
-        "silence_type": null,
+        "status": "silent",
+        "silence_type": "no_videos_found",
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-12T09:01:54Z",
-      "next_collection_at": "2026-12-12T21:01:54Z",
+      "last_collection_at": "2026-12-13T03:40:08Z",
+      "next_collection_at": "2026-12-13T15:40:08Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1
-      },
-      "n_videos_municipais": 1,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 29,
+      "counters_integrity": "inflated_pre_v0.3",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
       "n_comments_valid_municipal": 28,
       "videos_with_valid_comments_municipal": [
         "q5iQqHIMqt8"
@@ -5476,558 +5165,6 @@
       "flag_reassessment": null
     },
     {
-      "id": "cemaden_sp_3594",
-      "municipio": "São Sebastião",
-      "uf": "SP",
-      "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
-      "data_alerta": "23/11/2026",
-      "codibge": "3550704",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 12,
-      "n_videos": 1,
-      "unlabeled": 1,
-      "unlabeled_pct": 8.3,
-      "date_range": [
-        "2026-11-24",
-        "2026-11-25"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 5,
-          "pct": 41.7
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 3,
-          "pct": 25.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 1,
-          "pct": 8.3
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 2,
-          "pct": 16.7
-        }
-      ],
-      "timeline": [
-        {
-          "date": "24/11/26",
-          "count": 11
-        },
-        {
-          "date": "25/11/26",
-          "count": 1
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "ifpGJs4ClDE",
-          "n_comments": 12,
-          "total_likes": 31,
-          "first_comment": "24/11/2026",
-          "top_categories": [
-            {
-              "label": "Ajuda",
-              "count": 5
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 3
-            },
-            {
-              "label": "Solidariedade",
-              "count": 2
-            }
-          ],
-          "municipal_evidence": "nenhuma",
-          "formato": "longo"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "Que Deus abençoe esse medico",
-            "likes": 7,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Mogi das cruzes Aff",
-            "likes": 0,
-            "score": 0.545,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "ajuda_resgate_doacoes": [
-          {
-            "text": "Gente boa é assim, herói na simplicidade, parabéns Doutor.",
-            "likes": 8,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O MILICIANO E O CARA DE RATO ESTÃO ZOMBANDO E GARGALHANDO DESSES FASCISTAS E NAZISTAS QUE VOTARAM NELES. FAZ O T SP.",
-            "likes": 0,
-            "score": 0.973,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "esse medico eu tenho certeza que nao é do sus kkkkkk",
-            "likes": 2,
-            "score": 0.969,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.947,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "essa porcaria boiando, continuem...povo porco e sem educação, coisonaristas",
-            "likes": 0,
-            "score": 0.577,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "responsabilizacao_governanca": [
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.98,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.513,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Hoje no final da tarde haverá muita chuva novamente",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.983,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "experiencia_pessoal_local": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.977,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "alerta_prevencao_cobranca": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.999,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "critica_midia_informacao": [
-          {
-            "text": "Não achei engraçado não, bicho. Alô pra galera do surf : o planeta já está perdendo os corais q já atingiram seu tipping point, esbranquiçando pra em seguida morrer",
-            "likes": 0,
-            "score": 0.964,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Vdd",
-            "likes": 2,
-            "score": 0.923,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ]
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-23T03:08:34Z"
-        }
-      ],
-      "n_comments_valid": 11,
-      "videos_with_valid_comments": [
-        "ifpGJs4ClDE"
-      ],
-      "alert_opened_at": "2026-11-23T03:08:34Z",
-      "alert_closed_at": "2026-11-27T15:56:09Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "ok",
-        "silence_type": null,
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-11-28T23:12:40Z",
-      "next_collection_at": "2026-11-29T23:12:40Z",
-      "window_finalized_at": "2026-11-28T23:12:40Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1
-      },
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_sp_3595",
-      "municipio": "Ilhabela",
-      "uf": "SP",
-      "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
-      "data_alerta": "23/11/2026",
-      "codibge": "3520400",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 12,
-      "n_videos": 1,
-      "unlabeled": 1,
-      "unlabeled_pct": 8.3,
-      "date_range": [
-        "2026-11-24",
-        "2026-11-25"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 5,
-          "pct": 41.7
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 3,
-          "pct": 25.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 1,
-          "pct": 8.3
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 2,
-          "pct": 16.7
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 2,
-          "pct": 16.7
-        }
-      ],
-      "timeline": [
-        {
-          "date": "24/11/26",
-          "count": 11
-        },
-        {
-          "date": "25/11/26",
-          "count": 1
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "ifpGJs4ClDE",
-          "n_comments": 12,
-          "total_likes": 31,
-          "first_comment": "24/11/2026",
-          "top_categories": [
-            {
-              "label": "Ajuda",
-              "count": 5
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 3
-            },
-            {
-              "label": "Solidariedade",
-              "count": 2
-            }
-          ],
-          "municipal_evidence": "nenhuma",
-          "formato": "longo"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "Que Deus abençoe esse medico",
-            "likes": 7,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Mogi das cruzes Aff",
-            "likes": 0,
-            "score": 0.545,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "ajuda_resgate_doacoes": [
-          {
-            "text": "Gente boa é assim, herói na simplicidade, parabéns Doutor.",
-            "likes": 8,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O MILICIANO E O CARA DE RATO ESTÃO ZOMBANDO E GARGALHANDO DESSES FASCISTAS E NAZISTAS QUE VOTARAM NELES. FAZ O T SP.",
-            "likes": 0,
-            "score": 0.973,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "esse medico eu tenho certeza que nao é do sus kkkkkk",
-            "likes": 2,
-            "score": 0.969,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.947,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "essa porcaria boiando, continuem...povo porco e sem educação, coisonaristas",
-            "likes": 0,
-            "score": 0.577,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "responsabilizacao_governanca": [
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.98,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.513,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Hoje no final da tarde haverá muita chuva novamente",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.983,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "experiencia_pessoal_local": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.977,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "alerta_prevencao_cobranca": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.999,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "critica_midia_informacao": [
-          {
-            "text": "Não achei engraçado não, bicho. Alô pra galera do surf : o planeta já está perdendo os corais q já atingiram seu tipping point, esbranquiçando pra em seguida morrer",
-            "likes": 0,
-            "score": 0.964,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Vdd",
-            "likes": 2,
-            "score": 0.923,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ]
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-23T03:09:43Z"
-        }
-      ],
-      "n_comments_valid": 11,
-      "videos_with_valid_comments": [
-        "ifpGJs4ClDE"
-      ],
-      "alert_opened_at": "2026-11-23T03:09:43Z",
-      "alert_closed_at": "2026-11-27T15:56:09Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "ok",
-        "silence_type": null,
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-11-28T23:12:40Z",
-      "next_collection_at": "2026-11-29T23:12:40Z",
-      "window_finalized_at": "2026-11-28T23:12:40Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1
-      },
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
       "id": "cemaden_sp_3604",
       "municipio": "São Paulo",
       "uf": "SP",
@@ -6599,845 +5736,6 @@
       "flag_reassessment": null
     },
     {
-      "id": "cemaden_sp_3605",
-      "municipio": "Mogi das Cruzes",
-      "uf": "SP",
-      "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
-      "data_alerta": "23/11/2026",
-      "codibge": "3530607",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 87,
-      "n_videos": 2,
-      "unlabeled": 20,
-      "unlabeled_pct": 23.0,
-      "date_range": [
-        "2026-11-24",
-        "2026-11-25"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 18,
-          "pct": 20.7
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 22,
-          "pct": 25.3
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 24,
-          "pct": 27.6
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 6,
-          "pct": 6.9
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 15,
-          "pct": 17.2
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 1,
-          "pct": 1.1
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 7,
-          "pct": 8.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 7,
-          "pct": 8.0
-        }
-      ],
-      "timeline": [
-        {
-          "date": "24/11/26",
-          "count": 51
-        },
-        {
-          "date": "25/11/26",
-          "count": 36
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "oxIjW28Qgmk",
-          "n_comments": 75,
-          "total_likes": 137,
-          "first_comment": "24/11/2026",
-          "top_categories": [
-            {
-              "label": "Responsabilização",
-              "count": 22
-            },
-            {
-              "label": "Ajuda",
-              "count": 17
-            },
-            {
-              "label": "Solidariedade",
-              "count": 16
-            }
-          ],
-          "municipal_evidence": "nenhuma",
-          "formato": "longo"
-        },
-        {
-          "video_id": "ifpGJs4ClDE",
-          "n_comments": 12,
-          "total_likes": 31,
-          "first_comment": "24/11/2026",
-          "top_categories": [
-            {
-              "label": "Ajuda",
-              "count": 5
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 3
-            },
-            {
-              "label": "Solidariedade",
-              "count": 2
-            }
-          ],
-          "municipal_evidence": "nenhuma",
-          "formato": "longo"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "Que Deus abençoe esse medico",
-            "likes": 7,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Nada. Quem causou nem foi Deus, foi o Tarcísio, que vai matar a populacao inteira",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Senhor proteja os meus projetos e o meu sonho eu creio eu tomo posse glória a Deus🙏♥️🌄",
-            "likes": 1,
-            "score": 0.997,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que Deus te abençoe D. Rogério e te proteja ilumine sempre em Nome de Jesus.",
-            "likes": 18,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que homem do bem! Deus contigo.",
-            "likes": 2,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Lindo gesto de amor Deus abençoa esse moço 🙌🙌",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Graças a Deus 🙏🙏🙏",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Amém",
-            "likes": 0,
-            "score": 0.989,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Graças a Deus , esse médico é um herói!",
-            "likes": 0,
-            "score": 0.98,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Bravo!.👏👏🙏♥️",
-            "likes": 1,
-            "score": 0.976,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Graças à Deus que tem gente do bem espalhados pelo mundo que salva vidas .parabéns Deus te dê saúde paz e muitos anos de vida.",
-            "likes": 1,
-            "score": 0.975,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Deus continue abençoando esse médico que salvou uma vida. E más vidas vai salvar. Gratidão. E melhor quebrar o vidro do Carro 🚒 que salvou uma pessoa. Do que salvar coisas materiais.",
-            "likes": 2,
-            "score": 0.965,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que Deus proteja os ANIMAIS dessas tragedias, o resto a natureza colocara tudo em seu devido lugar.",
-            "likes": 5,
-            "score": 0.963,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Quanto comentário de gente ignorante meu Deus. Por isso que o Brasil está sofrendo . As pessoas gostam de apontar o dedo mas não olham para o próprio umbigo 😏 Se não jogassem tanto lixo e fizessem sua parte, já ajudaria e muito.",
-            "likes": 0,
-            "score": 0.96,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que deus bosta nenhuma. Impeachemant pra Nunes e Tarcisio. Esses caras vao acabar com a cidade e com o Estado de Sao Paulo",
-            "likes": 0,
-            "score": 0.959,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Só avisando os distraídos, o que deus te a ver com isso, ? ele nem apareceu, quem salvou o idoso foi um homem de coragem ... essa besteira de graças a deus um dia poderia acabar... deus que faça algo de verdade, tipo evitar as catástrofes...aja paciência com crenças",
-            "likes": 1,
-            "score": 0.898,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Mogi das cruzes Aff",
-            "likes": 0,
-            "score": 0.545,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Misericordia,quanto lixo que entope os bueiros...😮",
-            "likes": 0,
-            "score": 0.509,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "ajuda_resgate_doacoes": [
-          {
-            "text": "Deus continue abençoando esse médico que salvou uma vida. E más vidas vai salvar. Gratidão. E melhor quebrar o vidro do Carro 🚒 que salvou uma pessoa. Do que salvar coisas materiais.",
-            "likes": 2,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Graças a Deus , esse médico é um herói!",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Graças à Deus que tem gente do bem espalhados pelo mundo que salva vidas .parabéns Deus te dê saúde paz e muitos anos de vida.",
-            "likes": 1,
-            "score": 0.997,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Paraéns a o medico salvou este homem 🚹 🙏",
-            "likes": 3,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Esse médico teve uma atitude nobre arriscando sua vida para salvar uma pessoa estranha.",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Gente boa é assim, herói na simplicidade, parabéns Doutor.",
-            "likes": 8,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "salve El nino la Nina 💪🦾",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "@usuario salve El nino la Nina botando pra lascar 💪🦾",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Espero que ajudem as pessoas e animais em situação de rua pois não tem para onde ir",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Quanto comentário de gente ignorante meu Deus. Por isso que o Brasil está sofrendo . As pessoas gostam de apontar o dedo mas não olham para o próprio umbigo 😏 Se não jogassem tanto lixo e fizessem sua parte, já ajudaria e muito.",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A coisa mais inútil que o governo fez nos últimos anos foi o alerta da defesa civil, ele te avisa 5 min antes do temporal kkkk nossa que ajuda.. poderia avisar 1 dia antes pelo menos ne",
-            "likes": 5,
-            "score": 0.992,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Só avisando os distraídos, o que deus te a ver com isso, ? ele nem apareceu, quem salvou o idoso foi um homem de coragem ... essa besteira de graças a deus um dia poderia acabar... deus que faça algo de verdade, tipo evitar as catástrofes...aja paciência com crenças",
-            "likes": 1,
-            "score": 0.988,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "FUJAM DAS PRÁTICAS HOMOSSEXUAIS!",
-            "likes": 2,
-            "score": 0.987,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O lixo com certeza não ajuda",
-            "likes": 0,
-            "score": 0.984,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "FODAM SE REELEGERAM O TARCÍSIO 🤡🤡🤡🤡🤡🤡💩💩💩FODAM SE AGORA CHAMEM O PAVANATO CACADOR DE TRANS QUE NUNCA FEZ NADA POR SP, SÓ SABE CORRER ATRÁS DO FETICHE DELE, BANHIROS TRANS. FODAMSE CHAMEM AGORA A EDUARDA QUE É UMA ABERRAÇÃO DA RAÇA HUMANA. FODA SE SP 🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕🖕",
-            "likes": 0,
-            "score": 0.979,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O MILICIANO E O CARA DE RATO ESTÃO ZOMBANDO E GARGALHANDO DESSES FASCISTAS E NAZISTAS QUE VOTARAM NELES. FAZ O T SP.",
-            "likes": 0,
-            "score": 0.973,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "esse medico eu tenho certeza que nao é do sus kkkkkk",
-            "likes": 2,
-            "score": 0.969,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.947,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "MAS E OS BANHEIROS TRANS????????",
-            "likes": 0,
-            "score": 0.945,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "E todos pagam",
-            "likes": 0,
-            "score": 0.708,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "responsabilizacao_governanca": [
-          {
-            "text": "Votaram nos nerdas que vao fazer coisa pior para o povo.esse governador estava no grande premio junto com o prefeito de SP estavam nem ai ,pq vcs estavamd baixo agua",
-            "likes": 2,
-            "score": 0.997,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Como é que mantém um ladrão e mentecapto na prefeitura de SP?",
-            "likes": 2,
-            "score": 0.997,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Tarcisio e Nunes vao matar a populaçao do Estado de Sao Paulo inteira. Vai morrer muita gente",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Enquanto isso, em algum lugar seco e seguro o governador e o prefeito pensam numa bela desculpa pra tapear os eleitores. 😂😂😂😂😂",
-            "likes": 3,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "E é. Ele vai matar a populaçaõ do Estado inteira, com merda na água encanada, e com merda boiando nas ruas",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "@usuario distribui a verba sao os governadores. Quem aumentou o gás foi o Tarcísio. Quem privatizou a SABESP foi o Tarcisio, e agora tem merda na água e 68 municipios com água contaminada. Quem cortou 53% da verba de prevenções a inundações foi o Tarcisio. A culpa é todinha de vcs que nao sabem votar e agora ta todo mundo fudido. Parabens por ter feito o T, vc contribuiu pra morte de pessoas",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Como que mantém um ladrão mentecapto na presidência da República 😂",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Tarcisio de Freitas vai matar a populaçao do Estado de Sao Paulo inteira, com a água contaminada da privatizaçao da Sabesp e com o corte de 53% de prevenção a enchentes",
-            "likes": 2,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que deus bosta nenhuma. Impeachemant pra Nunes e Tarcisio. Esses caras vao acabar com a cidade e com o Estado de Sao Paulo",
-            "likes": 0,
-            "score": 0.993,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Isso é consequencia de nao saber votar. 63% da populaçao do Estado de Sao Paulo votou no Tarcisio. E Tarcisio cortou 53% das verbas contra as enchentes. Tá aí a merda feita. Pra quem nao sabe votar, pra quem nao tem consciencia de classe, e pra esse criminoso no Governo do Estado",
-            "likes": 1,
-            "score": 0.992,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Porque políticos do PL nao sabem governar. Querem apenas privatizar tudo. Só querem saber de roubar. Tarcisio cortou 53% das verbas com inundações. dá nisso",
-            "likes": 1,
-            "score": 0.989,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "E o Governador do Estado de Sao Paulo, cortou 53% da verba de inundaçoes. aí da merda, sem precedentes.",
-            "likes": 1,
-            "score": 0.986,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Por que as Prefeituras não investem em infra-estrutura para coleta e descarte das águas de chuva? Hoje em dia existem tecnologias capazes de impedir estas tragédias!",
-            "likes": 1,
-            "score": 0.986,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "El nino só é culpado porque o Tarcísio cortou 53% da verba de prevençao as inundaçoes",
-            "likes": 0,
-            "score": 0.985,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A coisa mais inútil é continuar votando em candidato do PL. Dá nisso.",
-            "likes": 1,
-            "score": 0.983,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.98,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "PARECE CASTIGO POR TEREM VOTADO NO TARCÍSIO",
-            "likes": 8,
-            "score": 0.979,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A coisa mais inútil que o governo fez nos últimos anos foi o alerta da defesa civil, ele te avisa 5 min antes do temporal kkkk nossa que ajuda.. poderia avisar 1 dia antes pelo menos ne",
-            "likes": 5,
-            "score": 0.978,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Vota no PL que resolve. Esses criminosos que nao sabem governar e privatizam tudo.",
-            "likes": 1,
-            "score": 0.907,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Ser[a que o nordeste ta fudido por votarem no PT?",
-            "likes": 0,
-            "score": 0.881,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "infraestrutura_ocupacao_risco": [
-          {
-            "text": "@usuario tu não jogar lixo no chão sua velha imunda",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Misericordia,quanto lixo que entope os bueiros...😮",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O lixo com certeza não ajuda",
-            "likes": 0,
-            "score": 0.992,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A população joga lixo no chão, as chuvas carregam para as tubulações que entopem. Por fim, a própria população causa isso! (Não jogue lixo nas vias)",
-            "likes": 7,
-            "score": 0.989,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Quanto comentário de gente ignorante meu Deus. Por isso que o Brasil está sofrendo . As pessoas gostam de apontar o dedo mas não olham para o próprio umbigo 😏 Se não jogassem tanto lixo e fizessem sua parte, já ajudaria e muito.",
-            "likes": 0,
-            "score": 0.985,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "TENHO PENA NÃO MINHA NOBRE. ELES COLOCARAM QUE SE PHODAM.",
-            "likes": 3,
-            "score": 0.519,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "clima_chuva_meio_ambiente": [
-          {
-            "text": "Por que as Prefeituras não investem em infra-estrutura para coleta e descarte das águas de chuva? Hoje em dia existem tecnologias capazes de impedir estas tragédias!",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Hoje no final da tarde haverá muita chuva novamente",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Só avisando os distraídos, o que deus te a ver com isso, ? ele nem apareceu, quem salvou o idoso foi um homem de coragem ... essa besteira de graças a deus um dia poderia acabar... deus que faça algo de verdade, tipo evitar as catástrofes...aja paciência com crenças",
-            "likes": 1,
-            "score": 0.995,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Que Deus proteja os ANIMAIS dessas tragedias, o resto a natureza colocara tudo em seu devido lugar.",
-            "likes": 5,
-            "score": 0.995,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Voce mora no Ceara cara kkkk nao tem temporal que deixa SP pior que ai. T[a comendo sanduiche de barro com calando e tomando mijo de jegue porque nao tem agua kkkkkkkkkkk",
-            "likes": 0,
-            "score": 0.994,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A população joga lixo no chão, as chuvas carregam para as tubulações que entopem. Por fim, a própria população causa isso! (Não jogue lixo nas vias)",
-            "likes": 7,
-            "score": 0.993,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "@usuario distribui a verba sao os governadores. Quem aumentou o gás foi o Tarcísio. Quem privatizou a SABESP foi o Tarcisio, e agora tem merda na água e 68 municipios com água contaminada. Quem cortou 53% da verba de prevenções a inundações foi o Tarcisio. A culpa é todinha de vcs que nao sabem votar e agora ta todo mundo fudido. Parabens por ter feito o T, vc contribuiu pra morte de pessoas",
-            "likes": 1,
-            "score": 0.989,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "E o Governador do Estado de Sao Paulo, cortou 53% da verba de inundaçoes. aí da merda, sem precedentes.",
-            "likes": 1,
-            "score": 0.989,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Isso é consequencia de nao saber votar. 63% da populaçao do Estado de Sao Paulo votou no Tarcisio. E Tarcisio cortou 53% das verbas contra as enchentes. Tá aí a merda feita. Pra quem nao sabe votar, pra quem nao tem consciencia de classe, e pra esse criminoso no Governo do Estado",
-            "likes": 1,
-            "score": 0.988,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Tarcisio de Freitas vai matar a populaçao do Estado de Sao Paulo inteira, com a água contaminada da privatizaçao da Sabesp e com o corte de 53% de prevenção a enchentes",
-            "likes": 2,
-            "score": 0.988,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Porque políticos do PL nao sabem governar. Querem apenas privatizar tudo. Só querem saber de roubar. Tarcisio cortou 53% das verbas com inundações. dá nisso",
-            "likes": 1,
-            "score": 0.986,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.983,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "El nino só é culpado porque o Tarcísio cortou 53% da verba de prevençao as inundaçoes",
-            "likes": 0,
-            "score": 0.965,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A coisa mais inútil que o governo fez nos últimos anos foi o alerta da defesa civil, ele te avisa 5 min antes do temporal kkkk nossa que ajuda.. poderia avisar 1 dia antes pelo menos ne",
-            "likes": 5,
-            "score": 0.948,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "experiencia_pessoal_local": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.977,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          }
-        ],
-        "alerta_prevencao_cobranca": [
-          {
-            "text": "Esses alertas estão extremamente atrasados. Modelos meteorológicos mostrando chuva leve e chuva torrencial caindo, com ventos, trovões... Após 1 hora de chuva pesada,ventos, trovões, chega mensagem da defesa civil. Isso está constante. Precisa melhorar a precisão e fluidez desses alertas e também melhorar a precisão dos modelos meteorológicos que a população tem acesso para evitar maiores riscos. ",
-            "likes": 1,
-            "score": 0.999,
-            "date": "2026-11-25",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "@usuario distribui a verba sao os governadores. Quem aumentou o gás foi o Tarcísio. Quem privatizou a SABESP foi o Tarcisio, e agora tem merda na água e 68 municipios com água contaminada. Quem cortou 53% da verba de prevenções a inundações foi o Tarcisio. A culpa é todinha de vcs que nao sabem votar e agora ta todo mundo fudido. Parabens por ter feito o T, vc contribuiu pra morte de pessoas",
-            "likes": 1,
-            "score": 0.999,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "A coisa mais inútil que o governo fez nos últimos anos foi o alerta da defesa civil, ele te avisa 5 min antes do temporal kkkk nossa que ajuda.. poderia avisar 1 dia antes pelo menos ne",
-            "likes": 5,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "O prefeito Ricardo Nunes cortou 60% da verba para prevenção de enchentes.",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "El nino só é culpado porque o Tarcísio cortou 53% da verba de prevençao as inundaçoes",
-            "likes": 0,
-            "score": 0.998,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Tarcisio de Freitas vai matar a populaçao do Estado de Sao Paulo inteira, com a água contaminada da privatizaçao da Sabesp e com o corte de 53% de prevenção a enchentes",
-            "likes": 2,
-            "score": 0.996,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Só avisando os distraídos, o que deus te a ver com isso, ? ele nem apareceu, quem salvou o idoso foi um homem de coragem ... essa besteira de graças a deus um dia poderia acabar... deus que faça algo de verdade, tipo evitar as catástrofes...aja paciência com crenças",
-            "likes": 1,
-            "score": 0.983,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ],
-        "critica_midia_informacao": [
-          {
-            "text": "Um home de verdade no meio de milhões.... admirável",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Só avisando os distraídos, o que deus te a ver com isso, ? ele nem apareceu, quem salvou o idoso foi um homem de coragem ... essa besteira de graças a deus um dia poderia acabar... deus que faça algo de verdade, tipo evitar as catástrofes...aja paciência com crenças",
-            "likes": 1,
-            "score": 0.976,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Não achei engraçado não, bicho. Alô pra galera do surf : o planeta já está perdendo os corais q já atingiram seu tipping point, esbranquiçando pra em seguida morrer",
-            "likes": 0,
-            "score": 0.964,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "Vdd",
-            "likes": 2,
-            "score": 0.923,
-            "date": "2026-11-24",
-            "video_id": "ifpGJs4ClDE"
-          },
-          {
-            "text": "ritainDidnt sound British to me, more like a foriegner who might live in Britain",
-            "likes": 0,
-            "score": 0.888,
-            "date": "2026-11-24",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "@usuario e ttodo mundo junto. Quem votou e quem nao votou. Tamo fudido",
-            "likes": 0,
-            "score": 0.842,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          },
-          {
-            "text": "Caramba , esse cara fez o que com o rosto ? eu não tenho TV e não via ele a anos... tipo ferrou total",
-            "likes": 0,
-            "score": 0.531,
-            "date": "2026-11-25",
-            "video_id": "oxIjW28Qgmk"
-          }
-        ]
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-23T18:35:54Z"
-        }
-      ],
-      "n_comments_valid": 75,
-      "videos_with_valid_comments": [
-        "ifpGJs4ClDE",
-        "oxIjW28Qgmk"
-      ],
-      "alert_opened_at": "2026-11-23T18:35:54Z",
-      "alert_closed_at": "2026-11-27T15:56:09Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "error",
-        "silence_type": null,
-        "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 2
-      },
-      "last_collection_at": "2026-11-25T16:36:25Z",
-      "next_collection_at": "2026-11-28T15:56:09Z",
-      "window_finalized_at": "2026-11-28T23:12:40Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 2
-      },
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 2,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
       "id": "cemaden_rj_3666",
       "municipio": "Rio de Janeiro",
       "uf": "RJ",
@@ -7619,147 +5917,6 @@
       "videos_with_valid_comments_municipal": [
         "9MdjuJ920O8"
       ],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_rj_3668",
-      "municipio": "Barra Mansa",
-      "uf": "RJ",
-      "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
-      "data_alerta": "26/11/2026",
-      "codibge": "3300407",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 2,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
-      "date_range": [
-        "",
-        ""
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [],
-      "videos": [
-        {
-          "video_id": "MGFaH--sMnE",
-          "n_comments": 0,
-          "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
-          "municipal_evidence": "descricao",
-          "formato": "longo"
-        },
-        {
-          "video_id": "_RiqmUN2A3c",
-          "n_comments": 0,
-          "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
-          "municipal_evidence": "descricao",
-          "formato": "short"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-26T02:34:54Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-11-27T01:22:29Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "alert_opened_at": "2026-11-26T02:34:54Z",
-      "alert_closed_at": "2026-11-27T15:56:09Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-11-29T23:36:12Z",
-      "next_collection_at": "2026-11-30T11:36:12Z",
-      "window_finalized_at": "2026-11-29T23:36:12Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1,
-        "short": 1
-      },
-      "n_videos_municipais": 2,
-      "n_videos_verificados": 2,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
       "flag_reassessment": null
     },
     {
@@ -9568,262 +7725,6 @@
       "n_comments_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_rs_3663",
-      "municipio": "São Borja",
-      "uf": "RS",
-      "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
-      "data_alerta": "26/11/2026",
-      "codibge": "4318002",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 4,
-      "n_videos": 4,
-      "unlabeled": 1,
-      "unlabeled_pct": 25.0,
-      "date_range": [
-        "2026-11-27",
-        "2026-11-28"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 1,
-          "pct": 25.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 1,
-          "pct": 25.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 2,
-          "pct": 50.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 2,
-          "pct": 50.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 1,
-          "pct": 25.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [
-        {
-          "date": "27/11/26",
-          "count": 1
-        },
-        {
-          "date": "28/11/26",
-          "count": 3
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "NP2ptr6ntps",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "28/11/2026",
-          "top_categories": [
-            {
-              "label": "Solidariedade",
-              "count": 1
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 1
-            }
-          ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        },
-        {
-          "video_id": "UkaS9M8Xgts",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "28/11/2026",
-          "top_categories": [
-            {
-              "label": "Ajuda",
-              "count": 1
-            },
-            {
-              "label": "Infraestrutura",
-              "count": 1
-            },
-            {
-              "label": "Clima/chuva",
-              "count": 1
-            }
-          ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        },
-        {
-          "video_id": "cC2EmSTYUE4",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "28/11/2026",
-          "top_categories": [],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        },
-        {
-          "video_id": "uP-scE36HaE",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "27/11/2026",
-          "top_categories": [
-            {
-              "label": "Infraestrutura",
-              "count": 1
-            }
-          ],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "short"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "Deus, manda chuva pra cá pra Bahia 😢",
-            "likes": 0,
-            "score": 0.965,
-            "date": "2026-11-28",
-            "video_id": "NP2ptr6ntps"
-          }
-        ],
-        "ajuda_resgate_doacoes": [
-          {
-            "text": "📌 ATUALIZAÇÃO · edite a 1ª linha a cada manhã até seg 30/11 [SEX 27 · 22h] São Borja 10,37 m (SGB 20h45, cota de inundação 9 m) e subindo devagar · Itaqui 7,76 m (17h) · Uruguaiana 7,31 m (20h30). Alerta vermelho da Defesa Civil RS em São Borja até 6h15 de sábado. Você mora em São Borja, Itaqui ou Uruguaiana? Como está o rio perto da sua casa? Alerta grátis do seu bairro: sitrep.com.br → escolha a",
-            "likes": 0,
-            "score": 0.902,
-            "date": "2026-11-28",
-            "video_id": "UkaS9M8Xgts"
-          }
-        ],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [
-          {
-            "text": "📌 ATUALIZAÇÃO · edite a 1ª linha a cada manhã até seg 30/11 [SEX 27 · 22h] São Borja 10,37 m (SGB 20h45, cota de inundação 9 m) e subindo devagar · Itaqui 7,76 m (17h) · Uruguaiana 7,31 m (20h30). Alerta vermelho da Defesa Civil RS em São Borja até 6h15 de sábado. Você mora em São Borja, Itaqui ou Uruguaiana? Como está o rio perto da sua casa? Alerta grátis do seu bairro: sitrep.com.br → escolha a",
-            "likes": 0,
-            "score": 0.993,
-            "date": "2026-11-28",
-            "video_id": "UkaS9M8Xgts"
-          },
-          {
-            "text": "A água já chegou perto da tua rua? Diz o bairro e a cidade.",
-            "likes": 0,
-            "score": 0.595,
-            "date": "2026-11-27",
-            "video_id": "uP-scE36HaE"
-          }
-        ],
-        "clima_chuva_meio_ambiente": [
-          {
-            "text": "Deus, manda chuva pra cá pra Bahia 😢",
-            "likes": 0,
-            "score": 0.996,
-            "date": "2026-11-28",
-            "video_id": "NP2ptr6ntps"
-          },
-          {
-            "text": "📌 ATUALIZAÇÃO · edite a 1ª linha a cada manhã até seg 30/11 [SEX 27 · 22h] São Borja 10,37 m (SGB 20h45, cota de inundação 9 m) e subindo devagar · Itaqui 7,76 m (17h) · Uruguaiana 7,31 m (20h30). Alerta vermelho da Defesa Civil RS em São Borja até 6h15 de sábado. Você mora em São Borja, Itaqui ou Uruguaiana? Como está o rio perto da sua casa? Alerta grátis do seu bairro: sitrep.com.br → escolha a",
-            "likes": 0,
-            "score": 0.977,
-            "date": "2026-11-28",
-            "video_id": "UkaS9M8Xgts"
-          }
-        ],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [
-          {
-            "text": "📌 ATUALIZAÇÃO · edite a 1ª linha a cada manhã até seg 30/11 [SEX 27 · 22h] São Borja 10,37 m (SGB 20h45, cota de inundação 9 m) e subindo devagar · Itaqui 7,76 m (17h) · Uruguaiana 7,31 m (20h30). Alerta vermelho da Defesa Civil RS em São Borja até 6h15 de sábado. Você mora em São Borja, Itaqui ou Uruguaiana? Como está o rio perto da sua casa? Alerta grátis do seu bairro: sitrep.com.br → escolha a",
-            "likes": 0,
-            "score": 0.999,
-            "date": "2026-11-28",
-            "video_id": "UkaS9M8Xgts"
-          }
-        ],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-11-26T00:22:26Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-11-27T01:22:29Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "n_comments_valid": 3,
-      "videos_with_valid_comments": [
-        "NP2ptr6ntps",
-        "UkaS9M8Xgts",
-        "uP-scE36HaE"
-      ],
-      "alert_opened_at": "2026-11-26T00:22:26Z",
-      "alert_closed_at": "2026-12-02T09:54:36Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "ok",
-        "silence_type": null,
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-11-29T23:36:12Z",
-      "next_collection_at": "2026-12-02T21:54:36Z",
-      "window_finalized_at": "2026-11-29T23:36:12Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "short": 4
-      },
-      "n_videos_municipais": 4,
-      "n_videos_verificados": 4,
-      "n_comments_municipais": 4,
-      "n_comments_valid_municipal": 3,
-      "videos_with_valid_comments_municipal": [
-        "NP2ptr6ntps",
-        "UkaS9M8Xgts",
-        "uP-scE36HaE"
-      ],
       "flag_reassessment": null
     },
     {
@@ -14596,8 +12497,10 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
+      "n_comments_valid": 2,
+      "videos_with_valid_comments": [
+        "-zN9SZ9u8co"
+      ],
       "alert_opened_at": "2026-12-09T13:32:32Z",
       "alert_closed_at": "2026-12-10T21:44:33Z",
       "alert_transitions": [],
@@ -14605,7 +12508,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 3
+        "consecutive_failures": 4
       },
       "last_collection_at": null,
       "next_collection_at": "2026-12-11T09:44:33Z",
@@ -14615,8 +12518,10 @@
       "n_videos_municipais": 0,
       "n_videos_verificados": 0,
       "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
+      "n_comments_valid_municipal": 2,
+      "videos_with_valid_comments_municipal": [
+        "-zN9SZ9u8co"
+      ],
       "flag_reassessment": null
     },
     {
@@ -14720,7 +12625,7 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 199,
+      "n_comments_valid": 205,
       "videos_with_valid_comments": [
         "9iqvXkSCg7s",
         "KtSjVXp7kqE",
@@ -14731,7 +12636,8 @@
         "f6_IRfUUsBY",
         "hjzSTGdIGgQ",
         "iv2igDI3sCI",
-        "mOBYEWyBjXM"
+        "mOBYEWyBjXM",
+        "mpMtAjY0UJI"
       ],
       "alert_opened_at": "2026-12-09T13:36:52Z",
       "alert_closed_at": "2026-12-10T21:44:33Z",
@@ -14740,7 +12646,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 3
+        "consecutive_failures": 4
       },
       "last_collection_at": null,
       "next_collection_at": "2026-12-11T19:02:38Z",
@@ -14750,7 +12656,7 @@
       "n_videos_municipais": 0,
       "n_videos_verificados": 0,
       "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 199,
+      "n_comments_valid_municipal": 205,
       "videos_with_valid_comments_municipal": [
         "9iqvXkSCg7s",
         "KtSjVXp7kqE",
@@ -14761,7 +12667,8 @@
         "f6_IRfUUsBY",
         "hjzSTGdIGgQ",
         "iv2igDI3sCI",
-        "mOBYEWyBjXM"
+        "mOBYEWyBjXM",
+        "mpMtAjY0UJI"
       ],
       "flag_reassessment": null
     },
@@ -14776,10 +12683,10 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 227,
+      "n_comments": 235,
       "n_videos": 5,
-      "unlabeled": 13,
-      "unlabeled_pct": 5.7,
+      "unlabeled": 14,
+      "unlabeled_pct": 6.0,
       "date_range": [
         "2026-12-09",
         "2026-12-12"
@@ -14788,20 +12695,20 @@
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 181,
-          "pct": 79.7
+          "count": 187,
+          "pct": 79.6
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 64,
-          "pct": 28.2
+          "count": 66,
+          "pct": 28.1
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
           "count": 12,
-          "pct": 5.3
+          "pct": 5.1
         },
         {
           "key": "infraestrutura_ocupacao_risco",
@@ -14813,13 +12720,13 @@
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
           "count": 18,
-          "pct": 7.9
+          "pct": 7.7
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
           "count": 7,
-          "pct": 3.1
+          "pct": 3.0
         },
         {
           "key": "alerta_prevencao_cobranca",
@@ -14831,7 +12738,7 @@
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
           "count": 7,
-          "pct": 3.1
+          "pct": 3.0
         }
       ],
       "timeline": [
@@ -14849,23 +12756,23 @@
         },
         {
           "date": "12/12/26",
-          "count": 10
+          "count": 18
         }
       ],
       "videos": [
         {
           "video_id": "wvY1lX08rdQ",
-          "n_comments": 206,
-          "total_likes": 252,
+          "n_comments": 214,
+          "total_likes": 297,
           "first_comment": "09/12/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
-              "count": 165
+              "count": 171
             },
             {
               "label": "Ajuda",
-              "count": 60
+              "count": 62
             },
             {
               "label": "Clima/chuva",
@@ -14946,6 +12853,13 @@
       "all_samples": {
         "solidariedade_oracao_luto": [
           {
+            "text": "Deus abençoe vc e a equipe por ter acolhidos todos",
+            "likes": 0,
+            "score": 0.997,
+            "date": "2026-12-12",
+            "video_id": "wvY1lX08rdQ"
+          },
+          {
             "text": "Graças a Deus a maioria dos Brasileiros são solidários ❤",
             "likes": 2,
             "score": 0.997,
@@ -15017,7 +12931,7 @@
           },
           {
             "text": "Deus colocou vocês na vida dessas pessoas e animais 😭😭",
-            "likes": 0,
+            "likes": 2,
             "score": 0.996,
             "date": "2026-12-11",
             "video_id": "wvY1lX08rdQ"
@@ -15031,7 +12945,7 @@
           },
           {
             "text": "Gratidão a todos os envolvidos 😢❤ Deus abençoe 🙏",
-            "likes": 0,
+            "likes": 3,
             "score": 0.996,
             "date": "2026-12-12",
             "video_id": "wvY1lX08rdQ"
@@ -15077,13 +12991,6 @@
             "score": 0.996,
             "date": "2026-12-09",
             "video_id": "wvY1lX08rdQ"
-          },
-          {
-            "text": "Que Deus abençoe a cada um passou por essa situação",
-            "likes": 4,
-            "score": 0.996,
-            "date": "2026-12-10",
-            "video_id": "wvY1lX08rdQ"
           }
         ],
         "ajuda_resgate_doacoes": [
@@ -15117,7 +13024,7 @@
           },
           {
             "text": "Que. Deus. Abençoe. os. voluntários. nessa luta e de ter. conseguido. salvar. vidas e. os. animais. Obrigada. guerreiros. !??",
-            "likes": 0,
+            "likes": 1,
             "score": 0.997,
             "date": "2026-12-11",
             "video_id": "wvY1lX08rdQ"
@@ -15187,9 +13094,16 @@
           },
           {
             "text": "Que Deus proteja vcs TODOS que ajudaram nessa missão difícil",
-            "likes": 0,
+            "likes": 4,
             "score": 0.997,
             "date": "2026-12-11",
+            "video_id": "wvY1lX08rdQ"
+          },
+          {
+            "text": "Meu DEUS PODEROSO SENHOR JESUS CRISTO ABENÇOE sempre Estas Pessoas Que Salvaram Animais, E Pessoas 😢",
+            "likes": 1,
+            "score": 0.997,
+            "date": "2026-12-12",
             "video_id": "wvY1lX08rdQ"
           },
           {
@@ -15218,13 +13132,6 @@
             "likes": 0,
             "score": 0.997,
             "date": "2026-12-10",
-            "video_id": "wvY1lX08rdQ"
-          },
-          {
-            "text": "Estou em 😢😢😢 os animais tmb ❤ precisa de ajuda Jesus abençoe todos grandemente ❤",
-            "likes": 0,
-            "score": 0.997,
-            "date": "2026-12-11",
             "video_id": "wvY1lX08rdQ"
           }
         ],
@@ -15598,7 +13505,7 @@
           },
           {
             "text": "Estás situações são verdadeiramente assustadoras. Felizmente ainda há gente muito boa que, de forma heróica, salvam as pessoas e os animais. Gratidão 🙏👏",
-            "likes": 0,
+            "likes": 3,
             "score": 0.985,
             "date": "2026-12-12",
             "video_id": "wvY1lX08rdQ"
@@ -15625,7 +13532,7 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 238,
+      "n_comments_valid": 245,
       "videos_with_valid_comments": [
         "1Ep9AD7Tq4c",
         "TK4C_LqcoUY",
@@ -15643,17 +13550,17 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-12T09:01:54Z",
-      "next_collection_at": "2026-12-12T15:01:54Z",
-      "window_finalized_at": null,
+      "last_collection_at": "2026-12-13T03:40:08Z",
+      "next_collection_at": "2026-12-13T09:40:08Z",
+      "window_finalized_at": "2026-12-13T03:40:08Z",
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 5
       },
       "n_videos_municipais": 5,
       "n_videos_verificados": 5,
-      "n_comments_municipais": 227,
-      "n_comments_valid_municipal": 238,
+      "n_comments_municipais": 235,
+      "n_comments_valid_municipal": 245,
       "videos_with_valid_comments_municipal": [
         "1Ep9AD7Tq4c",
         "TK4C_LqcoUY",
@@ -15666,6 +13573,146 @@
     }
   ],
   "archived_alerts": [
+    {
+      "id": "cemaden_sp_3594",
+      "codibge": "3550704",
+      "municipio": "São Sebastião",
+      "uf": "SP",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-23T03:08:34Z"
+        }
+      ],
+      "opened_at": "2026-11-23T03:08:34Z",
+      "closed_at": "2026-11-27T15:56:09Z",
+      "archived_at": "2026-12-13T03:40:08Z",
+      "archive_reason": "alerta_regional_esgotado_14d",
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 11,
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "flag_reassessment": null,
+      "last_new_comment_at": "2026-11-28T23:12:40Z"
+    },
+    {
+      "id": "cemaden_sp_3595",
+      "codibge": "3520400",
+      "municipio": "Ilhabela",
+      "uf": "SP",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-23T03:09:43Z"
+        }
+      ],
+      "opened_at": "2026-11-23T03:09:43Z",
+      "closed_at": "2026-11-27T15:56:09Z",
+      "archived_at": "2026-12-13T03:40:08Z",
+      "archive_reason": "alerta_regional_esgotado_14d",
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 11,
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "flag_reassessment": null,
+      "last_new_comment_at": "2026-11-28T23:12:40Z"
+    },
+    {
+      "id": "cemaden_sp_3605",
+      "codibge": "3530607",
+      "municipio": "Mogi das Cruzes",
+      "uf": "SP",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-23T18:35:54Z"
+        }
+      ],
+      "opened_at": "2026-11-23T18:35:54Z",
+      "closed_at": "2026-11-27T15:56:09Z",
+      "archived_at": "2026-12-13T03:40:08Z",
+      "archive_reason": "alerta_regional_esgotado_14d",
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 75,
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "flag_reassessment": null,
+      "last_new_comment_at": "2026-11-28T23:12:40Z"
+    },
+    {
+      "id": "cemaden_rj_3668",
+      "codibge": "3300407",
+      "municipio": "Barra Mansa",
+      "uf": "RJ",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-26T02:34:54Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-11-27T01:22:29Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "opened_at": "2026-11-26T02:34:54Z",
+      "closed_at": "2026-11-27T15:56:09Z",
+      "archived_at": "2026-12-13T03:40:08Z",
+      "archive_reason": "acompanhamento_esgotado_14d",
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 0,
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 0,
+      "flag_reassessment": null,
+      "last_new_comment_at": null
+    },
+    {
+      "id": "cemaden_rs_3663",
+      "codibge": "4318002",
+      "municipio": "São Borja",
+      "uf": "RS",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-11-26T00:22:26Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-11-27T01:22:29Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "opened_at": "2026-11-26T00:22:26Z",
+      "closed_at": "2026-12-02T09:54:36Z",
+      "archived_at": "2026-12-13T03:40:08Z",
+      "archive_reason": "acompanhamento_esgotado_14d",
+      "n_videos_aderentes": 4,
+      "n_comments_valid": 3,
+      "n_videos_municipais": 4,
+      "n_comments_valid_municipal": 3,
+      "flag_reassessment": null,
+      "last_new_comment_at": "2026-11-28T14:51:55Z"
+    },
     {
       "id": "cemaden_es_3680",
       "codibge": "3205069",
