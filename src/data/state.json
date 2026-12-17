@@ -1,15 +1,15 @@
 {
   "schema_version": "0.2",
   "pipeline_version": "0.3.3",
-  "last_run_at": "2026-12-17T04:06:49Z",
+  "last_run_at": "2026-12-17T12:12:06Z",
   "last_run_status": "partial",
-  "last_run_duration_seconds": 27,
-  "last_cemaden_check_at": "2026-12-17T04:06:49Z",
+  "last_run_duration_seconds": 43,
+  "last_cemaden_check_at": "2026-12-17T12:12:06Z",
   "youtube_quota": {
-    "used_today": 147,
-    "reset_at": "2026-12-17T08:00:00Z",
-    "day": "2026-12-16",
-    "searches_today": 86
+    "used_today": 81,
+    "reset_at": "2026-12-18T08:00:00Z",
+    "day": "2026-12-17",
+    "searches_today": 36
   },
   "active_alerts": {
     "cemaden_rs_3825": {
@@ -32,7 +32,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-13T07:45:13Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [
         {
@@ -83,7 +83,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-14T10:47:44Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -109,34 +109,50 @@
       "uf": "SP",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
-      "flag": "alerta",
+      "flag": "acompanhamento",
       "flag_history": [
         {
           "flag": "alerta",
           "at": "2026-12-14T21:40:14Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-17T12:12:06Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-14T21:40:14Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
+      "videos_collected": [
+        "uk2sCXqrIi0",
+        "zvm0DmKFV9c"
+      ],
+      "n_videos_aderentes": 2,
       "n_comments_valid": 0,
       "videos_with_valid_comments": [],
-      "last_new_data_at": null,
+      "last_new_data_at": "2026-12-17T12:12:06Z",
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
-      "n_videos_municipais": 0,
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "n_videos_municipais": 2,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": false
+      "legacy_unverified": false,
+      "video_evidence": {
+        "uk2sCXqrIi0": "descricao",
+        "zvm0DmKFV9c": "titulo+descricao"
+      },
+      "video_format": {
+        "uk2sCXqrIi0": "short",
+        "zvm0DmKFV9c": "longo"
+      }
     },
     "cemaden_sp_3890": {
       "codibge": "3516408",
@@ -153,7 +169,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-14T23:08:03Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -162,12 +178,12 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -188,7 +204,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-14T23:11:46Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -197,12 +213,12 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -223,28 +239,32 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-14T23:38:36Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
         "3s-6UEd6ICM",
+        "J-NTtYKo7cI",
         "QCZqIE94L1o",
+        "wMW6AZtQoQk",
         "xQGcX-jaQcE",
-        "xk-Vlg-BBV8"
+        "xk-Vlg-BBV8",
+        "zYXityrYrWs"
       ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 2,
+      "n_videos_aderentes": 7,
+      "n_comments_valid": 3,
       "videos_with_valid_comments": [
-        "3s-6UEd6ICM"
+        "3s-6UEd6ICM",
+        "zYXityrYrWs"
       ],
-      "last_new_data_at": "2026-12-16T05:28:14Z",
-      "last_new_comment_at": "2026-12-16T05:28:14Z",
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
+      "last_new_data_at": "2026-12-17T12:12:06Z",
+      "last_new_comment_at": "2026-12-17T12:12:06Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -253,81 +273,28 @@
         "xQGcX-jaQcE": "nenhuma",
         "xk-Vlg-BBV8": "nenhuma",
         "3s-6UEd6ICM": "nenhuma",
-        "QCZqIE94L1o": "nenhuma"
+        "QCZqIE94L1o": "nenhuma",
+        "zYXityrYrWs": "nenhuma",
+        "J-NTtYKo7cI": "nenhuma",
+        "wMW6AZtQoQk": "nenhuma"
       },
       "video_format": {
         "xQGcX-jaQcE": "short",
         "xk-Vlg-BBV8": "longo",
         "3s-6UEd6ICM": "short",
-        "QCZqIE94L1o": "short"
+        "QCZqIE94L1o": "short",
+        "zYXityrYrWs": "short",
+        "J-NTtYKo7cI": "short",
+        "wMW6AZtQoQk": "short"
       },
       "seen_comment_hashes": [
         "42e400e7c1fa",
-        "a2cef64853e9"
+        "a2cef64853e9",
+        "bf61123534f7"
       ],
       "valid_comments_by_video": {
-        "3s-6UEd6ICM": 2
-      }
-    },
-    "cemaden_sp_3897": {
-      "codibge": "3523107",
-      "municipio": "Itaquaquecetuba",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T00:28:16Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T00:28:16Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "BwZ7mlkPUeQ",
-        "qKIq-70N9Tc",
-        "qsgPO36Qsh0",
-        "xk-Vlg-BBV8"
-      ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 2,
-      "videos_with_valid_comments": [
-        "qKIq-70N9Tc"
-      ],
-      "last_new_data_at": "2026-12-16T05:28:14Z",
-      "last_new_comment_at": "2026-12-16T05:28:14Z",
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "qsgPO36Qsh0": "nenhuma",
-        "xk-Vlg-BBV8": "nenhuma",
-        "qKIq-70N9Tc": "nenhuma",
-        "BwZ7mlkPUeQ": "nenhuma"
-      },
-      "video_format": {
-        "qsgPO36Qsh0": "short",
-        "xk-Vlg-BBV8": "longo",
-        "qKIq-70N9Tc": "short",
-        "BwZ7mlkPUeQ": "short"
-      },
-      "seen_comment_hashes": [
-        "aff27c97ae3e",
-        "e9e6b1e4a3e0"
-      ],
-      "valid_comments_by_video": {
-        "qKIq-70N9Tc": 2
+        "3s-6UEd6ICM": 2,
+        "zYXityrYrWs": 1
       }
     },
     "cemaden_sp_3900": {
@@ -345,28 +312,32 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T00:42:39Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
         "3s-6UEd6ICM",
+        "J-NTtYKo7cI",
         "QCZqIE94L1o",
+        "wMW6AZtQoQk",
         "xQGcX-jaQcE",
-        "xk-Vlg-BBV8"
+        "xk-Vlg-BBV8",
+        "zYXityrYrWs"
       ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 2,
+      "n_videos_aderentes": 7,
+      "n_comments_valid": 3,
       "videos_with_valid_comments": [
-        "3s-6UEd6ICM"
+        "3s-6UEd6ICM",
+        "zYXityrYrWs"
       ],
-      "last_new_data_at": "2026-12-16T05:28:14Z",
-      "last_new_comment_at": "2026-12-16T05:28:14Z",
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
+      "last_new_data_at": "2026-12-17T12:12:06Z",
+      "last_new_comment_at": "2026-12-17T12:12:06Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -375,20 +346,28 @@
         "xQGcX-jaQcE": "nenhuma",
         "xk-Vlg-BBV8": "nenhuma",
         "3s-6UEd6ICM": "nenhuma",
-        "QCZqIE94L1o": "nenhuma"
+        "QCZqIE94L1o": "nenhuma",
+        "zYXityrYrWs": "nenhuma",
+        "J-NTtYKo7cI": "nenhuma",
+        "wMW6AZtQoQk": "nenhuma"
       },
       "video_format": {
         "xQGcX-jaQcE": "short",
         "xk-Vlg-BBV8": "longo",
         "3s-6UEd6ICM": "short",
-        "QCZqIE94L1o": "short"
+        "QCZqIE94L1o": "short",
+        "zYXityrYrWs": "short",
+        "J-NTtYKo7cI": "short",
+        "wMW6AZtQoQk": "short"
       },
       "seen_comment_hashes": [
         "42e400e7c1fa",
-        "a2cef64853e9"
+        "a2cef64853e9",
+        "bf61123534f7"
       ],
       "valid_comments_by_video": {
-        "3s-6UEd6ICM": 2
+        "3s-6UEd6ICM": 2,
+        "zYXityrYrWs": 1
       }
     },
     "cemaden_sp_3901": {
@@ -406,7 +385,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T00:44:01Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -415,117 +394,12 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T05:28:14Z",
-      "next_collection_at": "2026-12-17T05:28:14Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T05:28:14Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_rj_3908": {
-      "codibge": "3300456",
-      "municipio": "Belford Roxo",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T16:23:35Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T16:23:35Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_rj_3909": {
-      "codibge": "3301702",
-      "municipio": "Duque de Caxias",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T16:24:26Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T16:24:26Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_rj_3910": {
-      "codibge": "3303500",
-      "municipio": "Nova Iguaçu",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T16:25:17Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T16:25:17Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -546,7 +420,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T17:02:24Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -581,42 +455,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T17:03:51Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_rj_3913": {
-      "codibge": "3303906",
-      "municipio": "Petrópolis",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T17:06:40Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T17:06:40Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -651,7 +490,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T17:47:16Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -686,42 +525,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T17:48:49Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_rj_3916": {
-      "codibge": "3302502",
-      "municipio": "Magé",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-15T18:19:12Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-15T18:19:12Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -756,7 +560,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-15T19:01:01Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -791,7 +595,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T09:53:05Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -826,7 +630,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T09:57:44Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -861,7 +665,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T10:35:58Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
@@ -901,9 +705,9 @@
       "codibge": "3550308",
       "municipio": "São Paulo",
       "uf": "SP",
-      "nivel_atual": "Alto",
-      "priority_tier": "alto",
-      "flag": "acompanhamento",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "prioritario",
       "flag_history": [
         {
           "flag": "alerta",
@@ -913,52 +717,95 @@
           "flag": "acompanhamento",
           "at": "2026-12-16T16:34:06Z",
           "criterio": "municipal_v0.3.2"
+        },
+        {
+          "flag": "prioritario",
+          "at": "2026-12-17T12:12:06Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T10:38:57Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [
         {
           "from": "Moderado",
           "to": "Alto",
           "at": "2026-12-16T23:41:36Z"
+        },
+        {
+          "from": "Alto",
+          "to": "Moderado",
+          "at": "2026-12-17T12:12:06Z"
         }
       ],
       "videos_collected": [
+        "51dkapBhZc8",
+        "9c5Af9Defn4",
+        "KSz8OTZ-G2c",
         "RbZaejJH1Tk",
+        "Z60Gkc0Ad1I",
+        "ZXX10cPBFMg",
+        "_-JsmMySC9E",
+        "_60tIneBoM0",
         "gVW9pogsngY",
         "hsafhhCbIos",
+        "iDfNyzD3ljY",
         "liCFb2TLlVo",
+        "qD1TLyd_I84",
         "x3PdUg2vpGk",
+        "y-6PuWdFluM",
         "z6JUYiiW7rw"
       ],
-      "n_videos_aderentes": 6,
-      "n_comments_valid": 6,
+      "n_videos_aderentes": 16,
+      "n_comments_valid": 88,
       "videos_with_valid_comments": [
+        "51dkapBhZc8",
+        "9c5Af9Defn4",
+        "KSz8OTZ-G2c",
+        "Z60Gkc0Ad1I",
+        "ZXX10cPBFMg",
+        "_-JsmMySC9E",
         "gVW9pogsngY",
         "hsafhhCbIos",
+        "iDfNyzD3ljY",
+        "qD1TLyd_I84",
         "x3PdUg2vpGk",
         "z6JUYiiW7rw"
       ],
-      "last_new_data_at": "2026-12-16T16:34:06Z",
-      "last_new_comment_at": "2026-12-16T16:34:06Z",
+      "last_new_data_at": "2026-12-17T12:12:06Z",
+      "last_new_comment_at": "2026-12-17T12:12:06Z",
       "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T04:34:06Z",
+      "next_collection_at": "2026-12-17T18:12:06Z",
       "video_evidence": {
         "x3PdUg2vpGk": "descricao",
         "gVW9pogsngY": "descricao",
         "z6JUYiiW7rw": "descricao",
         "RbZaejJH1Tk": "descricao",
         "hsafhhCbIos": "descricao",
-        "liCFb2TLlVo": "nenhuma"
+        "liCFb2TLlVo": "nenhuma",
+        "iDfNyzD3ljY": "descricao",
+        "51dkapBhZc8": "descricao",
+        "Z60Gkc0Ad1I": "descricao",
+        "_60tIneBoM0": "descricao",
+        "9c5Af9Defn4": "descricao",
+        "KSz8OTZ-G2c": "descricao",
+        "y-6PuWdFluM": "descricao",
+        "_-JsmMySC9E": "nenhuma",
+        "qD1TLyd_I84": "nenhuma",
+        "ZXX10cPBFMg": "nenhuma"
       },
-      "n_videos_municipais": 5,
-      "n_comments_valid_municipal": 6,
+      "n_videos_municipais": 12,
+      "n_comments_valid_municipal": 59,
       "videos_with_valid_comments_municipal": [
+        "51dkapBhZc8",
+        "9c5Af9Defn4",
+        "KSz8OTZ-G2c",
+        "Z60Gkc0Ad1I",
         "gVW9pogsngY",
         "hsafhhCbIos",
+        "iDfNyzD3ljY",
         "x3PdUg2vpGk",
         "z6JUYiiW7rw"
       ],
@@ -968,64 +815,144 @@
         "z6JUYiiW7rw": "short",
         "RbZaejJH1Tk": "short",
         "hsafhhCbIos": "short",
-        "liCFb2TLlVo": "longo"
+        "liCFb2TLlVo": "longo",
+        "iDfNyzD3ljY": "longo",
+        "51dkapBhZc8": "ao_vivo",
+        "Z60Gkc0Ad1I": "longo",
+        "_60tIneBoM0": "longo",
+        "9c5Af9Defn4": "longo",
+        "KSz8OTZ-G2c": "longo",
+        "y-6PuWdFluM": "longo",
+        "_-JsmMySC9E": "longo",
+        "qD1TLyd_I84": "longo",
+        "ZXX10cPBFMg": "longo"
       },
       "seen_comment_hashes": [
+        "00065b13d094",
+        "0465b7d99495",
+        "052da9183111",
+        "06173ec1b589",
+        "078836f99af8",
+        "0861339426ec",
+        "0bae9018c23a",
+        "0f825d21e7a2",
+        "0ff82a6f5486",
+        "1a1e00b0a0a4",
+        "1a92a341ab8e",
+        "1b9da47f3237",
+        "1cb32fab177a",
+        "1d3f63ed1346",
+        "27e507640b80",
+        "29659af958e3",
+        "2ac31cbd3c14",
+        "2ac800884203",
+        "2b72bb6fe5ce",
+        "2f10d73cb914",
+        "3456dace8ef7",
+        "356b41cf52b6",
+        "3bbc4f580370",
+        "3d1b537ca243",
+        "450b662f991e",
+        "45f8e7a6d740",
+        "47a399a12ca2",
+        "4929f1fde6ae",
+        "4a3f72668433",
+        "4bbfcad92a44",
+        "4c1a687d20e4",
+        "54ba69f76e15",
+        "55c4170d38f2",
+        "56f8f5c4482a",
+        "57ea6e29fa2f",
+        "5b946690c04a",
+        "5fcc717f8a9b",
+        "610cccc2e2a6",
+        "62abcf50fded",
+        "6642c172da65",
+        "67fcf788499a",
         "69690567c39c",
+        "6ab90205102d",
+        "6ebbf9bc122e",
         "7086b9637637",
+        "74778d639fc5",
+        "749046ec35f8",
+        "7580b6b9fd61",
+        "77ae6f999092",
+        "7ab223a6defd",
+        "7d7155593ab2",
+        "7ea9c5c28776",
+        "8598b2285918",
+        "86d1e1a0952e",
+        "8710a1eeedaf",
+        "878e8bdf369c",
         "8de9b7c3972d",
+        "8e93ace31a3d",
+        "9074c640dbb3",
+        "9609fa663bca",
+        "9abbb6ba72c2",
         "9c6cf045c8fb",
+        "9c76da471d11",
+        "a01b0dbe6fc5",
+        "a2253d12047d",
+        "a2c4821e51e7",
+        "a34b8eea7e5e",
+        "a3c23ee48212",
+        "a435712870a3",
+        "a93eef66aab1",
+        "aa3f9b8353f6",
+        "ac5b62f07386",
+        "ae374b267044",
         "b04a702c2ae0",
+        "b3e57e9e7eb9",
+        "b5cd4a1ed8f1",
+        "b8337cf647a3",
+        "b980d1fd82d8",
+        "ba8774d37ca4",
         "baf9a6413b94",
+        "bc85f4c274db",
+        "c0a4eb98cd6c",
+        "c5f64427689a",
+        "c88ce73e560a",
+        "c8b5a117dbad",
+        "cb57067580ee",
+        "cbdd0a7d3429",
+        "d00c338b2816",
+        "d1859c28ad76",
+        "d20b76180bac",
+        "d353e025bade",
+        "d411f950ed2f",
+        "d87f35a77e5d",
+        "deba06784509",
+        "e5927843ab3b",
+        "e9a7c72c906e",
+        "eac320a5a0cd",
+        "eb4dd80248b9",
+        "f023f4ad1c1f",
         "f0463b1782e2",
-        "fc77c271b122"
+        "f201d1bbf699",
+        "f75ae43b5b41",
+        "fbac3cbd41f4",
+        "fc77c271b122",
+        "fe481a95a31d"
       ],
       "valid_comments_by_video": {
         "x3PdUg2vpGk": 2,
         "z6JUYiiW7rw": 2,
         "gVW9pogsngY": 1,
-        "hsafhhCbIos": 1
+        "hsafhhCbIos": 1,
+        "Z60Gkc0Ad1I": 17,
+        "9c5Af9Defn4": 16,
+        "iDfNyzD3ljY": 14,
+        "qD1TLyd_I84": 14,
+        "ZXX10cPBFMg": 8,
+        "_-JsmMySC9E": 7,
+        "51dkapBhZc8": 4,
+        "KSz8OTZ-G2c": 2
       },
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 1,
+      "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
-    },
-    "cemaden_sp_3924": {
-      "codibge": "3548807",
-      "municipio": "São Caetano do Sul",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T10:51:50Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T10:51:50Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
     },
     "cemaden_sp_3925": {
       "codibge": "3523107",
@@ -1042,7 +969,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T10:52:02Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -1061,219 +988,6 @@
       "last_error": null,
       "legacy_unverified": false,
       "counters_integrity": "ok"
-    },
-    "cemaden_sp_3926": {
-      "codibge": "3548708",
-      "municipio": "São Bernardo do Campo",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T10:52:55Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T10:52:55Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T16:34:06Z",
-      "next_collection_at": "2026-12-17T16:34:06Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T16:34:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sp_3927": {
-      "codibge": "3513801",
-      "municipio": "Diadema",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T10:55:59Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T10:55:59Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "Z60Gkc0Ad1I",
-        "yd0XOfhZgO4"
-      ],
-      "n_videos_aderentes": 2,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "yd0XOfhZgO4"
-      ],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": "2026-12-16T23:41:36Z",
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "yd0XOfhZgO4": "nenhuma",
-        "Z60Gkc0Ad1I": "nenhuma"
-      },
-      "video_format": {
-        "yd0XOfhZgO4": "short",
-        "Z60Gkc0Ad1I": "longo"
-      },
-      "seen_comment_hashes": [
-        "495dafa8fe96"
-      ],
-      "valid_comments_by_video": {
-        "yd0XOfhZgO4": 1
-      }
-    },
-    "cemaden_sp_3928": {
-      "codibge": "3547809",
-      "municipio": "Santo André",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T10:58:30Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T10:58:30Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3929": {
-      "codibge": "3515707",
-      "municipio": "Ferraz de Vasconcelos",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:09:37Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:09:37Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3930": {
-      "codibge": "3539806",
-      "municipio": "Poá",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:10:30Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:10:30Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "Z60Gkc0Ad1I",
-        "yd0XOfhZgO4"
-      ],
-      "n_videos_aderentes": 2,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "yd0XOfhZgO4"
-      ],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": "2026-12-16T23:41:36Z",
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "yd0XOfhZgO4": "nenhuma",
-        "Z60Gkc0Ad1I": "nenhuma"
-      },
-      "video_format": {
-        "yd0XOfhZgO4": "short",
-        "Z60Gkc0Ad1I": "longo"
-      },
-      "seen_comment_hashes": [
-        "495dafa8fe96"
-      ],
-      "valid_comments_by_video": {
-        "yd0XOfhZgO4": 1
-      }
     },
     "cemaden_sp_3931": {
       "codibge": "3525904",
@@ -1290,7 +1004,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T11:20:40Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -1325,155 +1039,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T11:31:10Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3933": {
-      "codibge": "3518701",
-      "municipio": "Guarujá",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:31:34Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:31:34Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3934": {
-      "codibge": "3513504",
-      "municipio": "Cubatão",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:32:21Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:32:21Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3935": {
-      "codibge": "3548500",
-      "municipio": "Santos",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:33:53Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:33:53Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "Z60Gkc0Ad1I"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "Z60Gkc0Ad1I": "nenhuma"
-      },
-      "video_format": {
-        "Z60Gkc0Ad1I": "longo"
-      }
-    },
-    "cemaden_mg_3936": {
-      "codibge": "3136702",
-      "municipio": "Juiz de Fora",
-      "uf": "MG",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T11:36:33Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T11:36:33Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -1508,7 +1074,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T11:45:49Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -1548,7 +1114,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T11:52:25Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
@@ -1559,12 +1125,12 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": "2026-12-16T23:41:36Z",
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T11:41:36Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
       "n_videos_municipais": 1,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -1596,7 +1162,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T11:55:27Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
@@ -1609,14 +1175,14 @@
       ],
       "last_new_data_at": "2026-12-16T23:41:36Z",
       "last_new_comment_at": "2026-12-16T23:41:36Z",
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T11:41:36Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
       "n_videos_municipais": 1,
       "n_comments_valid_municipal": 1,
       "videos_with_valid_comments_municipal": [
         "6JGG85hspeQ"
       ],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 0,
       "last_error": null,
       "counters_integrity": "ok",
@@ -1649,7 +1215,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T13:30:09Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [
         {
@@ -1675,301 +1241,6 @@
       "counters_integrity": "ok",
       "legacy_unverified": false
     },
-    "cemaden_sp_3942": {
-      "codibge": "3509007",
-      "municipio": "Caieiras",
-      "uf": "SP",
-      "nivel_atual": "Alto",
-      "priority_tier": "alto",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T15:00:35Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T15:00:35Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "Z60Gkc0Ad1I",
-        "yd0XOfhZgO4"
-      ],
-      "n_videos_aderentes": 2,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "yd0XOfhZgO4"
-      ],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": "2026-12-16T23:41:36Z",
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "video_evidence": {
-        "yd0XOfhZgO4": "nenhuma",
-        "Z60Gkc0Ad1I": "nenhuma"
-      },
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "video_format": {
-        "yd0XOfhZgO4": "short",
-        "Z60Gkc0Ad1I": "longo"
-      },
-      "seen_comment_hashes": [
-        "495dafa8fe96"
-      ],
-      "valid_comments_by_video": {
-        "yd0XOfhZgO4": 1
-      },
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "inflated_pre_v0.3"
-    },
-    "cemaden_sp_3941": {
-      "codibge": "3509502",
-      "municipio": "Campinas",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T14:40:37Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T14:40:37Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T23:41:36Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sp_3943": {
-      "codibge": "3518305",
-      "municipio": "Guararema",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T15:26:28Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-16T23:41:36Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T15:26:28Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "FHSy4pm3Gp4"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T11:41:36Z",
-      "video_evidence": {
-        "FHSy4pm3Gp4": "descricao"
-      },
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "video_format": {
-        "FHSy4pm3Gp4": "short"
-      },
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sp_3944": {
-      "codibge": "3518800",
-      "municipio": "Guarulhos",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T15:27:07Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-16T23:41:36Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T15:27:07Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "Z60Gkc0Ad1I",
-        "ZXX10cPBFMg",
-        "x3PdUg2vpGk"
-      ],
-      "n_videos_aderentes": 3,
-      "n_comments_valid": 15,
-      "videos_with_valid_comments": [
-        "ZXX10cPBFMg",
-        "x3PdUg2vpGk"
-      ],
-      "last_new_data_at": "2026-12-16T23:41:36Z",
-      "last_new_comment_at": "2026-12-16T23:41:36Z",
-      "last_collection_at": "2026-12-16T23:41:36Z",
-      "next_collection_at": "2026-12-17T11:41:36Z",
-      "video_evidence": {
-        "ZXX10cPBFMg": "descricao",
-        "x3PdUg2vpGk": "descricao",
-        "Z60Gkc0Ad1I": "nenhuma"
-      },
-      "n_videos_municipais": 2,
-      "n_comments_valid_municipal": 15,
-      "videos_with_valid_comments_municipal": [
-        "ZXX10cPBFMg",
-        "x3PdUg2vpGk"
-      ],
-      "video_format": {
-        "ZXX10cPBFMg": "longo",
-        "x3PdUg2vpGk": "short",
-        "Z60Gkc0Ad1I": "longo"
-      },
-      "seen_comment_hashes": [
-        "22fa40e6fb3b",
-        "3fde45ebf701",
-        "43d358a5bcb5",
-        "4fc0d548d4df",
-        "5860405002a7",
-        "5b946690c04a",
-        "6ab90205102d",
-        "7086b9637637",
-        "7580b6b9fd61",
-        "77103f55526e",
-        "79f863dbec96",
-        "7ab223a6defd",
-        "80295a8fabaa",
-        "8de9b7c3972d",
-        "9609fa663bca",
-        "97010f23eead",
-        "a585d1d2e02a",
-        "c8b5a117dbad",
-        "cb57067580ee",
-        "d353e025bade"
-      ],
-      "valid_comments_by_video": {
-        "x3PdUg2vpGk": 8,
-        "ZXX10cPBFMg": 7
-      },
-      "last_attempt_at": "2026-12-16T23:41:36Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "inflated_pre_v0.3"
-    },
-    "cemaden_sp_3945": {
-      "codibge": "3530607",
-      "municipio": "Mogi das Cruzes",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T15:27:25Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-17T04:06:49Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T15:27:25Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "FHSy4pm3Gp4",
-        "_-JsmMySC9E",
-        "xFeKfcxIAxo"
-      ],
-      "n_videos_aderentes": 3,
-      "n_comments_valid": 7,
-      "videos_with_valid_comments": [
-        "_-JsmMySC9E",
-        "xFeKfcxIAxo"
-      ],
-      "last_new_data_at": "2026-12-17T04:06:49Z",
-      "last_new_comment_at": "2026-12-17T04:06:49Z",
-      "last_collection_at": "2026-12-17T04:06:49Z",
-      "next_collection_at": "2026-12-17T16:06:49Z",
-      "n_videos_municipais": 2,
-      "n_comments_valid_municipal": 2,
-      "videos_with_valid_comments_municipal": [
-        "xFeKfcxIAxo"
-      ],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "xFeKfcxIAxo": "titulo+descricao",
-        "FHSy4pm3Gp4": "titulo+descricao",
-        "_-JsmMySC9E": "nenhuma"
-      },
-      "video_format": {
-        "xFeKfcxIAxo": "short",
-        "FHSy4pm3Gp4": "short",
-        "_-JsmMySC9E": "longo"
-      },
-      "seen_comment_hashes": [
-        "3bbc4f580370",
-        "47a399a12ca2",
-        "786808a356d2",
-        "a01b0dbe6fc5",
-        "bc85f4c274db",
-        "c7a3268e9008",
-        "e9a7c72c906e"
-      ],
-      "valid_comments_by_video": {
-        "_-JsmMySC9E": 5,
-        "xFeKfcxIAxo": 2
-      }
-    },
     "cemaden_rj_3946": {
       "codibge": "3300308",
       "municipio": "Barra do Piraí",
@@ -1985,7 +1256,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T16:05:13Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2020,100 +1291,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T16:28:52Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-17T04:06:49Z",
-      "next_collection_at": "2026-12-18T04:06:49Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false
-    },
-    "cemaden_sp_3948": {
-      "codibge": "3516309",
-      "municipio": "Francisco Morato",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T17:30:31Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-17T04:06:49Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T17:30:31Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [
-        "CqYJ7AAgonI"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "CqYJ7AAgonI"
-      ],
-      "last_new_data_at": "2026-12-17T04:06:49Z",
-      "last_new_comment_at": "2026-12-17T04:06:49Z",
-      "last_collection_at": "2026-12-17T04:06:49Z",
-      "next_collection_at": "2026-12-17T16:06:49Z",
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 1,
-      "videos_with_valid_comments_municipal": [
-        "CqYJ7AAgonI"
-      ],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "counters_integrity": "ok",
-      "legacy_unverified": false,
-      "video_evidence": {
-        "CqYJ7AAgonI": "descricao"
-      },
-      "video_format": {
-        "CqYJ7AAgonI": "short"
-      },
-      "seen_comment_hashes": [
-        "9f4f3bc50941"
-      ],
-      "valid_comments_by_video": {
-        "CqYJ7AAgonI": 1
-      }
-    },
-    "cemaden_sp_3949": {
-      "codibge": "3516408",
-      "municipio": "Franco da Rocha",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T17:30:55Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T17:30:55Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2148,7 +1326,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T17:38:34Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2183,7 +1361,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T18:02:25Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2192,16 +1370,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": false
     },
     "cemaden_rj_3952": {
       "codibge": "3304557",
@@ -2209,34 +1387,47 @@
       "uf": "RJ",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
-      "flag": "alerta",
+      "flag": "acompanhamento",
       "flag_history": [
         {
           "flag": "alerta",
           "at": "2026-12-16T18:05:50Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-17T12:12:06Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T18:05:50Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
+      "videos_collected": [
+        "Z39ywGp3Pfc"
+      ],
+      "n_videos_aderentes": 1,
       "n_comments_valid": 0,
       "videos_with_valid_comments": [],
-      "last_new_data_at": null,
+      "last_new_data_at": "2026-12-17T12:12:06Z",
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
-      "n_videos_municipais": 0,
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "n_videos_municipais": 1,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": false,
+      "video_evidence": {
+        "Z39ywGp3Pfc": "descricao"
+      },
+      "video_format": {
+        "Z39ywGp3Pfc": "short"
+      }
     },
     "cemaden_rj_3953": {
       "codibge": "3303302",
@@ -2244,34 +1435,47 @@
       "uf": "RJ",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
-      "flag": "alerta",
+      "flag": "acompanhamento",
       "flag_history": [
         {
           "flag": "alerta",
           "at": "2026-12-16T18:05:56Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-17T12:12:06Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T18:05:56Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
+      "videos_collected": [
+        "6VBj4zBpojM"
+      ],
+      "n_videos_aderentes": 1,
       "n_comments_valid": 0,
       "videos_with_valid_comments": [],
-      "last_new_data_at": null,
+      "last_new_data_at": "2026-12-17T12:12:06Z",
       "last_new_comment_at": null,
       "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
-      "n_videos_municipais": 0,
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "n_videos_municipais": 1,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 3,
+      "last_error": "youtube=ok;comments=api_error",
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": true,
+      "video_evidence": {
+        "6VBj4zBpojM": "descricao"
+      },
+      "video_format": {
+        "6VBj4zBpojM": "longo"
+      }
     },
     "cemaden_rj_3954": {
       "codibge": "3304904",
@@ -2288,7 +1492,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-16T18:08:33Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2297,16 +1501,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": false
     },
     "cemaden_rj_3955": {
       "codibge": "3304904",
@@ -2323,7 +1527,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T18:09:47Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2332,16 +1536,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": false
     },
     "cemaden_rj_3956": {
       "codibge": "3304557",
@@ -2358,7 +1562,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T18:12:30Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2367,16 +1571,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
+      "legacy_unverified": false
     },
     "cemaden_rj_3957": {
       "codibge": "3300100",
@@ -2393,7 +1597,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T18:42:48Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2402,49 +1606,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
       "counters_integrity": "ok",
-      "legacy_unverified": true
-    },
-    "cemaden_rj_3958": {
-      "codibge": "3304201",
-      "municipio": "Resende",
-      "uf": "RJ",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-16T20:47:59Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-16T20:47:59Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable"
+      "legacy_unverified": false
     },
     "cemaden_rj_3959": {
       "codibge": "3304201",
@@ -2461,7 +1632,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T20:53:55Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2470,14 +1641,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable"
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false
     },
     "cemaden_mg_3960": {
       "codibge": "3118601",
@@ -2494,7 +1667,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T22:37:10Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2503,14 +1676,16 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T12:12:06Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable"
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false
     },
     "cemaden_rj_3961": {
       "codibge": "3303856",
@@ -2527,7 +1702,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T22:39:08Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2537,13 +1712,15 @@
       "last_new_data_at": null,
       "last_new_comment_at": null,
       "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "next_collection_at": "2026-12-17T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable"
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 2,
+      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "counters_integrity": "ok",
+      "legacy_unverified": true
     },
     "cemaden_mg_3962": {
       "codibge": "3106200",
@@ -2560,7 +1737,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-16T22:42:52Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2570,13 +1747,15 @@
       "last_new_data_at": null,
       "last_new_comment_at": null,
       "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "next_collection_at": "2026-12-17T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 1,
-      "last_error": "youtube=quota_exhausted;comments=not_applicable"
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 2,
+      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "counters_integrity": "ok",
+      "legacy_unverified": true
     },
     "cemaden_rj_3963": {
       "codibge": "3300100",
@@ -2593,7 +1772,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-17T00:25:54Z",
-      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -2603,11 +1782,46 @@
       "last_new_data_at": null,
       "last_new_comment_at": null,
       "last_collection_at": null,
-      "next_collection_at": "2026-12-17T04:06:49Z",
+      "next_collection_at": "2026-12-17T12:12:06Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 2,
+      "last_error": "youtube=quota_exhausted;comments=not_applicable",
+      "counters_integrity": "ok",
+      "legacy_unverified": true
+    },
+    "cemaden_ro_3964": {
+      "codibge": "1100205",
+      "municipio": "Porto Velho",
+      "uf": "RO",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-17T04:13:19Z"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-12-17T04:13:19Z",
+      "last_seen_open_at": "2026-12-17T12:12:06Z",
+      "closed_at": null,
+      "transitions": [],
+      "videos_collected": [],
+      "n_videos_aderentes": 0,
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "last_new_data_at": null,
+      "last_new_comment_at": null,
+      "last_collection_at": null,
+      "next_collection_at": "2026-12-17T12:12:06Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-17T12:12:06Z",
       "consecutive_failures": 1,
       "last_error": "youtube=quota_exhausted;comments=not_applicable"
     }
@@ -4362,8 +3576,8 @@
         "92b29c823f40",
         "baac034fe16a"
       ],
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 5,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 6,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "ok",
@@ -4409,8 +3623,8 @@
       "video_format": {
         "1hsGBkSPvyk": "short"
       },
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 5,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 6,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "ok"
@@ -4471,8 +3685,8 @@
       "valid_comments_by_video": {
         "TXzkjFIaBV0": 3
       },
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 5,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 6,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -4557,8 +3771,8 @@
       "valid_comments_by_video": {
         "q5iQqHIMqt8": 28
       },
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 5,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 6,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -4600,8 +3814,8 @@
       "video_format": {
         "bAdOPLQd8Ts": "short"
       },
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 5,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 6,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "ok"
@@ -4657,8 +3871,8 @@
         "uyRw1pRrTBE": "short",
         "sTbFg0Tf9QA": "short"
       },
-      "last_attempt_at": "2026-12-17T04:06:49Z",
-      "consecutive_failures": 2,
+      "last_attempt_at": "2026-12-17T12:12:06Z",
+      "consecutive_failures": 3,
       "last_error": "youtube=quota_exhausted;comments=not_applicable",
       "legacy_unverified": false,
       "counters_integrity": "ok",
@@ -4737,6 +3951,536 @@
       ],
       "valid_comments_by_video": {
         "kCooKiEvLks": 6
+      }
+    },
+    "cemaden_sp_3897": {
+      "codibge": "3523107",
+      "municipio": "Itaquaquecetuba",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-15T00:28:16Z"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-15T00:28:16Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "BwZ7mlkPUeQ",
+        "qKIq-70N9Tc",
+        "qsgPO36Qsh0",
+        "xk-Vlg-BBV8"
+      ],
+      "n_videos_aderentes": 4,
+      "n_comments_valid": 2,
+      "videos_with_valid_comments": [
+        "qKIq-70N9Tc"
+      ],
+      "last_new_data_at": "2026-12-16T05:28:14Z",
+      "last_new_comment_at": "2026-12-16T05:28:14Z",
+      "last_collection_at": "2026-12-16T05:28:14Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-16T05:28:14Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "qsgPO36Qsh0": "nenhuma",
+        "xk-Vlg-BBV8": "nenhuma",
+        "qKIq-70N9Tc": "nenhuma",
+        "BwZ7mlkPUeQ": "nenhuma"
+      },
+      "video_format": {
+        "qsgPO36Qsh0": "short",
+        "xk-Vlg-BBV8": "longo",
+        "qKIq-70N9Tc": "short",
+        "BwZ7mlkPUeQ": "short"
+      },
+      "seen_comment_hashes": [
+        "aff27c97ae3e",
+        "e9e6b1e4a3e0"
+      ],
+      "valid_comments_by_video": {
+        "qKIq-70N9Tc": 2
+      }
+    },
+    "cemaden_sp_3927": {
+      "codibge": "3513801",
+      "municipio": "Diadema",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T10:55:59Z"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T10:55:59Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "Z60Gkc0Ad1I",
+        "yd0XOfhZgO4"
+      ],
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "yd0XOfhZgO4"
+      ],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": "2026-12-16T23:41:36Z",
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "yd0XOfhZgO4": "nenhuma",
+        "Z60Gkc0Ad1I": "nenhuma"
+      },
+      "video_format": {
+        "yd0XOfhZgO4": "short",
+        "Z60Gkc0Ad1I": "longo"
+      },
+      "seen_comment_hashes": [
+        "495dafa8fe96"
+      ],
+      "valid_comments_by_video": {
+        "yd0XOfhZgO4": 1
+      }
+    },
+    "cemaden_sp_3930": {
+      "codibge": "3539806",
+      "municipio": "Poá",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T11:10:30Z"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T11:10:30Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "Z60Gkc0Ad1I",
+        "yd0XOfhZgO4"
+      ],
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "yd0XOfhZgO4"
+      ],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": "2026-12-16T23:41:36Z",
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "yd0XOfhZgO4": "nenhuma",
+        "Z60Gkc0Ad1I": "nenhuma"
+      },
+      "video_format": {
+        "yd0XOfhZgO4": "short",
+        "Z60Gkc0Ad1I": "longo"
+      },
+      "seen_comment_hashes": [
+        "495dafa8fe96"
+      ],
+      "valid_comments_by_video": {
+        "yd0XOfhZgO4": 1
+      }
+    },
+    "cemaden_sp_3935": {
+      "codibge": "3548500",
+      "municipio": "Santos",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T11:33:53Z"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T11:33:53Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "Z60Gkc0Ad1I"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": null,
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "Z60Gkc0Ad1I": "nenhuma"
+      },
+      "video_format": {
+        "Z60Gkc0Ad1I": "longo"
+      }
+    },
+    "cemaden_sp_3942": {
+      "codibge": "3509007",
+      "municipio": "Caieiras",
+      "uf": "SP",
+      "nivel_atual": "Alto",
+      "priority_tier": "alto",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T15:00:35Z"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T15:00:35Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "Z60Gkc0Ad1I",
+        "yd0XOfhZgO4"
+      ],
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "yd0XOfhZgO4"
+      ],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": "2026-12-16T23:41:36Z",
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T12:12:06Z",
+      "video_evidence": {
+        "yd0XOfhZgO4": "nenhuma",
+        "Z60Gkc0Ad1I": "nenhuma"
+      },
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "video_format": {
+        "yd0XOfhZgO4": "short",
+        "Z60Gkc0Ad1I": "longo"
+      },
+      "seen_comment_hashes": [
+        "495dafa8fe96"
+      ],
+      "valid_comments_by_video": {
+        "yd0XOfhZgO4": 1
+      },
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "inflated_pre_v0.3"
+    },
+    "cemaden_sp_3943": {
+      "codibge": "3518305",
+      "municipio": "Guararema",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T15:26:28Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-16T23:41:36Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T15:26:28Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "FHSy4pm3Gp4"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": null,
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "video_evidence": {
+        "FHSy4pm3Gp4": "descricao"
+      },
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "video_format": {
+        "FHSy4pm3Gp4": "short"
+      },
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok"
+    },
+    "cemaden_sp_3944": {
+      "codibge": "3518800",
+      "municipio": "Guarulhos",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T15:27:07Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-16T23:41:36Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T15:27:07Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "Z60Gkc0Ad1I",
+        "ZXX10cPBFMg",
+        "x3PdUg2vpGk"
+      ],
+      "n_videos_aderentes": 3,
+      "n_comments_valid": 15,
+      "videos_with_valid_comments": [
+        "ZXX10cPBFMg",
+        "x3PdUg2vpGk"
+      ],
+      "last_new_data_at": "2026-12-16T23:41:36Z",
+      "last_new_comment_at": "2026-12-16T23:41:36Z",
+      "last_collection_at": "2026-12-16T23:41:36Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "video_evidence": {
+        "ZXX10cPBFMg": "descricao",
+        "x3PdUg2vpGk": "descricao",
+        "Z60Gkc0Ad1I": "nenhuma"
+      },
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 15,
+      "videos_with_valid_comments_municipal": [
+        "ZXX10cPBFMg",
+        "x3PdUg2vpGk"
+      ],
+      "video_format": {
+        "ZXX10cPBFMg": "longo",
+        "x3PdUg2vpGk": "short",
+        "Z60Gkc0Ad1I": "longo"
+      },
+      "seen_comment_hashes": [
+        "22fa40e6fb3b",
+        "3fde45ebf701",
+        "43d358a5bcb5",
+        "4fc0d548d4df",
+        "5860405002a7",
+        "5b946690c04a",
+        "6ab90205102d",
+        "7086b9637637",
+        "7580b6b9fd61",
+        "77103f55526e",
+        "79f863dbec96",
+        "7ab223a6defd",
+        "80295a8fabaa",
+        "8de9b7c3972d",
+        "9609fa663bca",
+        "97010f23eead",
+        "a585d1d2e02a",
+        "c8b5a117dbad",
+        "cb57067580ee",
+        "d353e025bade"
+      ],
+      "valid_comments_by_video": {
+        "x3PdUg2vpGk": 8,
+        "ZXX10cPBFMg": 7
+      },
+      "last_attempt_at": "2026-12-16T23:41:36Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "inflated_pre_v0.3"
+    },
+    "cemaden_sp_3945": {
+      "codibge": "3530607",
+      "municipio": "Mogi das Cruzes",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T15:27:25Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-17T04:06:49Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T15:27:25Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "FHSy4pm3Gp4",
+        "_-JsmMySC9E",
+        "xFeKfcxIAxo"
+      ],
+      "n_videos_aderentes": 3,
+      "n_comments_valid": 7,
+      "videos_with_valid_comments": [
+        "_-JsmMySC9E",
+        "xFeKfcxIAxo"
+      ],
+      "last_new_data_at": "2026-12-17T04:06:49Z",
+      "last_new_comment_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T04:06:49Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 2,
+      "videos_with_valid_comments_municipal": [
+        "xFeKfcxIAxo"
+      ],
+      "last_attempt_at": "2026-12-17T04:06:49Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "xFeKfcxIAxo": "titulo+descricao",
+        "FHSy4pm3Gp4": "titulo+descricao",
+        "_-JsmMySC9E": "nenhuma"
+      },
+      "video_format": {
+        "xFeKfcxIAxo": "short",
+        "FHSy4pm3Gp4": "short",
+        "_-JsmMySC9E": "longo"
+      },
+      "seen_comment_hashes": [
+        "3bbc4f580370",
+        "47a399a12ca2",
+        "786808a356d2",
+        "a01b0dbe6fc5",
+        "bc85f4c274db",
+        "c7a3268e9008",
+        "e9a7c72c906e"
+      ],
+      "valid_comments_by_video": {
+        "_-JsmMySC9E": 5,
+        "xFeKfcxIAxo": 2
+      }
+    },
+    "cemaden_sp_3948": {
+      "codibge": "3516309",
+      "municipio": "Francisco Morato",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-16T17:30:31Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-17T04:06:49Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-16T17:30:31Z",
+      "last_seen_open_at": "2026-12-17T04:06:49Z",
+      "closed_at": "2026-12-17T12:12:06Z",
+      "transitions": [],
+      "videos_collected": [
+        "CqYJ7AAgonI"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "CqYJ7AAgonI"
+      ],
+      "last_new_data_at": "2026-12-17T04:06:49Z",
+      "last_new_comment_at": "2026-12-17T04:06:49Z",
+      "last_collection_at": "2026-12-17T04:06:49Z",
+      "next_collection_at": "2026-12-18T00:12:06Z",
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 1,
+      "videos_with_valid_comments_municipal": [
+        "CqYJ7AAgonI"
+      ],
+      "last_attempt_at": "2026-12-17T04:06:49Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "counters_integrity": "ok",
+      "legacy_unverified": false,
+      "video_evidence": {
+        "CqYJ7AAgonI": "descricao"
+      },
+      "video_format": {
+        "CqYJ7AAgonI": "short"
+      },
+      "seen_comment_hashes": [
+        "9f4f3bc50941"
+      ],
+      "valid_comments_by_video": {
+        "CqYJ7AAgonI": 1
       }
     }
   },
