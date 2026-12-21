@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:59:56Z",
+  "generated_at": "2026-12-21T03:26:56Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -239,10 +239,10 @@
       "alert_closed_at": null,
       "alert_transitions": [],
       "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
-        "last_error": null,
-        "consecutive_failures": 0
+        "status": "error",
+        "silence_type": null,
+        "last_error": "youtube=quota_exhausted;comments=not_applicable",
+        "consecutive_failures": 1
       },
       "last_collection_at": "2026-12-20T11:28:28Z",
       "next_collection_at": "2026-12-20T23:28:28Z",
@@ -1052,7 +1052,7 @@
       "last_collection_at": "2026-12-20T20:59:01Z",
       "next_collection_at": "2026-12-21T08:59:01Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
+      "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 2
       },
@@ -1250,7 +1250,7 @@
       },
       "academic_studies": [],
       "observation_status": "active",
-      "priority_tier": "moderado",
+      "priority_tier": "alto",
       "flag": "acompanhamento",
       "flag_history": [
         {
@@ -1269,7 +1269,13 @@
       ],
       "alert_opened_at": "2026-12-20T15:34:51Z",
       "alert_closed_at": null,
-      "alert_transitions": [],
+      "alert_transitions": [
+        {
+          "from": "Moderado",
+          "to": "Alto",
+          "at": "2026-12-21T03:26:06Z"
+        }
+      ],
       "collection_health": {
         "status": "ok",
         "silence_type": null,
@@ -1279,7 +1285,7 @@
       "last_collection_at": "2026-12-20T20:59:01Z",
       "next_collection_at": "2026-12-21T08:59:01Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
+      "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 1
       },
@@ -1506,10 +1512,10 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       },
       "last_collection_at": null,
-      "next_collection_at": "2026-12-20T20:59:01Z",
+      "next_collection_at": "2026-12-21T03:26:06Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
@@ -11216,7 +11222,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 7
+        "consecutive_failures": 8
       },
       "last_collection_at": "2026-12-17T21:41:42Z",
       "next_collection_at": "2026-12-18T21:41:42Z",
@@ -11401,7 +11407,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 9
+        "consecutive_failures": 10
       },
       "last_collection_at": "2026-12-16T05:28:14Z",
       "next_collection_at": "2026-12-18T12:12:06Z",
@@ -12155,7 +12161,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 2
+        "consecutive_failures": 3
       },
       "last_collection_at": "2026-12-19T16:21:43Z",
       "next_collection_at": "2026-12-20T16:21:43Z",
@@ -12311,7 +12317,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 9
+        "consecutive_failures": 10
       },
       "last_collection_at": "2026-12-16T23:41:36Z",
       "next_collection_at": "2026-12-18T12:12:06Z",
@@ -12438,7 +12444,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 9
+        "consecutive_failures": 10
       },
       "last_collection_at": "2026-12-16T23:41:36Z",
       "next_collection_at": "2026-12-18T12:12:06Z",
@@ -16306,7 +16312,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 7
+        "consecutive_failures": 8
       },
       "last_collection_at": "2026-12-18T11:51:36Z",
       "next_collection_at": "2026-12-18T23:51:36Z",
@@ -16720,8 +16726,8 @@
       "collection_health": {
         "status": "error",
         "silence_type": null,
-        "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 3
+        "last_error": "youtube=quota_exhausted;comments=not_applicable",
+        "consecutive_failures": 4
       },
       "last_collection_at": "2026-12-19T11:19:16Z",
       "next_collection_at": "2026-12-19T23:19:16Z",
@@ -16846,7 +16852,7 @@
           "formato": "short"
         },
         {
-          "video_id": "BKL35UOr0yA",
+          "video_id": "hINLOrCslbc",
           "n_comments": 0,
           "total_likes": 0,
           "first_comment": "",
@@ -16855,7 +16861,7 @@
           "formato": "short"
         },
         {
-          "video_id": "1CMNKjBMqrk",
+          "video_id": "BKL35UOr0yA",
           "n_comments": 0,
           "total_likes": 0,
           "first_comment": "",
@@ -16926,8 +16932,8 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-20T11:28:28Z",
-      "next_collection_at": "2026-12-20T23:28:28Z",
+      "last_collection_at": "2026-12-21T03:26:06Z",
+      "next_collection_at": "2026-12-21T15:26:06Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
@@ -17561,7 +17567,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 12
+        "consecutive_failures": 13
       },
       "last_collection_at": null,
       "next_collection_at": "2026-12-20T04:21:43Z",
@@ -18116,7 +18122,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=quota_exhausted;comments=not_applicable",
-        "consecutive_failures": 6
+        "consecutive_failures": 7
       },
       "last_collection_at": "2026-12-17T12:12:06Z",
       "next_collection_at": "2026-12-20T20:47:25Z",
@@ -18682,10 +18688,10 @@
       "alert_closed_at": "2026-12-20T11:28:28Z",
       "alert_transitions": [],
       "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
-        "last_error": null,
-        "consecutive_failures": 0
+        "status": "error",
+        "silence_type": null,
+        "last_error": "youtube=quota_exhausted;comments=not_applicable",
+        "consecutive_failures": 1
       },
       "last_collection_at": "2026-12-19T16:21:43Z",
       "next_collection_at": "2026-12-20T23:28:28Z",
@@ -18813,10 +18819,10 @@
       "alert_closed_at": "2026-12-20T11:28:28Z",
       "alert_transitions": [],
       "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
-        "last_error": null,
-        "consecutive_failures": 0
+        "status": "error",
+        "silence_type": null,
+        "last_error": "youtube=quota_exhausted;comments=not_applicable",
+        "consecutive_failures": 1
       },
       "last_collection_at": "2026-12-19T20:47:25Z",
       "next_collection_at": "2026-12-20T23:28:28Z",
@@ -18933,17 +18939,20 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 249,
+      "n_comments_valid": 272,
       "videos_with_valid_comments": [
         "-BnPej1qIR4",
         "0uUx7YV9_S0",
+        "F2z-_YXyGRg",
         "FPgMrHzVrpo",
         "Kt9D-NbRTb4",
         "NKO9_N20f7o",
         "TqXgvqhqJiQ",
         "_RumJAc3ajA",
         "a6lpvS0KGdQ",
+        "aVE-pxCc6yM",
         "hPPmhI0NHxs",
+        "qDcqUk6WNJU",
         "sQvg8nXu0oo",
         "w8qN0q6tBhc",
         "wzi_G_4Not8"
@@ -18955,7 +18964,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 2
+        "consecutive_failures": 3
       },
       "last_collection_at": null,
       "next_collection_at": "2026-12-20T17:28:28Z",
@@ -18965,10 +18974,11 @@
       "n_videos_municipais": 0,
       "n_videos_verificados": 0,
       "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 180,
+      "n_comments_valid_municipal": 186,
       "videos_with_valid_comments_municipal": [
         "-BnPej1qIR4",
         "0uUx7YV9_S0",
+        "F2z-_YXyGRg",
         "FPgMrHzVrpo",
         "Kt9D-NbRTb4",
         "TqXgvqhqJiQ",
@@ -20475,8 +20485,8 @@
       "collection_health": {
         "status": "error",
         "silence_type": null,
-        "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 4
+        "last_error": "youtube=quota_exhausted;comments=not_applicable",
+        "consecutive_failures": 5
       },
       "last_collection_at": "2026-12-19T03:23:56Z",
       "next_collection_at": "2026-12-20T22:37:17Z",
