@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:28:06Z",
+  "generated_at": "2026-12-22T13:19:16Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -15,75 +15,79 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 34,
-      "n_videos": 4,
+      "n_comments": 35,
+      "n_videos": 5,
       "unlabeled": 10,
-      "unlabeled_pct": 29.4,
+      "unlabeled_pct": 28.6,
       "date_range": [
         "2026-12-21",
-        "2026-12-21"
+        "2026-12-22"
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
           "count": 5,
-          "pct": 14.7
+          "pct": 14.3
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
           "count": 3,
-          "pct": 8.8
+          "pct": 8.6
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
           "count": 7,
-          "pct": 20.6
+          "pct": 20.0
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
           "count": 2,
-          "pct": 5.9
+          "pct": 5.7
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
           "count": 7,
-          "pct": 20.6
+          "pct": 20.0
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 2.9
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
           "count": 2,
-          "pct": 5.9
+          "pct": 5.7
         },
         {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
           "count": 4,
-          "pct": 11.8
+          "pct": 11.4
         }
       ],
       "timeline": [
         {
           "date": "21/12/26",
           "count": 34
+        },
+        {
+          "date": "22/12/26",
+          "count": 1
         }
       ],
       "videos": [
         {
           "video_id": "19tHf57LBGc",
           "n_comments": 28,
-          "total_likes": 42,
+          "total_likes": 48,
           "first_comment": "21/12/2026",
           "top_categories": [
             {
@@ -104,8 +108,8 @@
         },
         {
           "video_id": "E8OHAwuOuq4",
-          "n_comments": 3,
-          "total_likes": 1,
+          "n_comments": 4,
+          "total_likes": 2,
           "first_comment": "21/12/2026",
           "top_categories": [
             {
@@ -114,6 +118,10 @@
             },
             {
               "label": "Responsabilização",
+              "count": 1
+            },
+            {
+              "label": "Experiência",
               "count": 1
             }
           ],
@@ -146,6 +154,15 @@
           ],
           "municipal_evidence": "titulo+descricao",
           "formato": "short"
+        },
+        {
+          "video_id": "KQue3Ot4gcM",
+          "n_comments": 0,
+          "total_likes": 0,
+          "first_comment": "",
+          "top_categories": [],
+          "municipal_evidence": "titulo",
+          "formato": "longo"
         }
       ],
       "all_samples": {
@@ -212,7 +229,7 @@
         "responsabilizacao_governanca": [
           {
             "text": "A culpa disso não eh só dos políticos, é de todos nós que terceirizamos as decisões, vontades e necessidades do povo para cafajestes corruptos. Nossa inoperância enquanto cidadâos eh a causa direta de todos esses males.",
-            "likes": 0,
+            "likes": 2,
             "score": 0.997,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
@@ -247,7 +264,7 @@
           },
           {
             "text": "Nada a ver com queda de 96% nos valores registrados em rubricas específicas de combate e resposta a chuvas em MG entre 2023 e 2025. Isso é culpa do PT com seus aviões que fazem chover.",
-            "likes": 5,
+            "likes": 4,
             "score": 0.989,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
@@ -270,7 +287,7 @@
           },
           {
             "text": "Quem tem casas em encostas preparem se para o pior o risco de desabamentos e 100% em razão do clima",
-            "likes": 1,
+            "likes": 3,
             "score": 0.992,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
@@ -300,14 +317,14 @@
           },
           {
             "text": "O clima no Brasil mudou e estar severamente pior",
-            "likes": 1,
+            "likes": 4,
             "score": 0.996,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
           },
           {
             "text": "Nada a ver com queda de 96% nos valores registrados em rubricas específicas de combate e resposta a chuvas em MG entre 2023 e 2025. Isso é culpa do PT com seus aviões que fazem chover.",
-            "likes": 5,
+            "likes": 4,
             "score": 0.992,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
@@ -321,17 +338,25 @@
           },
           {
             "text": "Quem tem casas em encostas preparem se para o pior o risco de desabamentos e 100% em razão do clima",
-            "likes": 1,
+            "likes": 3,
             "score": 0.974,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
           }
         ],
-        "experiencia_pessoal_local": [],
+        "experiencia_pessoal_local": [
+          {
+            "text": "A repórter esquece de falar o bairro. Fico aqui sem informação",
+            "likes": 0,
+            "score": 0.998,
+            "date": "2026-12-22",
+            "video_id": "E8OHAwuOuq4"
+          }
+        ],
         "alerta_prevencao_cobranca": [
           {
             "text": "Quem tem casas em encostas preparem se para o pior o risco de desabamentos e 100% em razão do clima",
-            "likes": 1,
+            "likes": 3,
             "score": 0.998,
             "date": "2026-12-21",
             "video_id": "19tHf57LBGc"
@@ -390,7 +415,7 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 24,
+      "n_comments_valid": 25,
       "videos_with_valid_comments": [
         "19tHf57LBGc",
         "E8OHAwuOuq4",
@@ -405,283 +430,23 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-21T23:58:20Z",
-      "next_collection_at": "2026-12-22T11:58:20Z",
+      "last_collection_at": "2026-12-22T13:17:36Z",
+      "next_collection_at": "2026-12-23T01:17:36Z",
       "window_finalized_at": null,
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
-        "longo": 2,
+        "longo": 3,
         "short": 2
       },
-      "n_videos_municipais": 4,
-      "n_videos_verificados": 4,
-      "n_comments_municipais": 34,
-      "n_comments_valid_municipal": 24,
+      "n_videos_municipais": 5,
+      "n_videos_verificados": 5,
+      "n_comments_municipais": 35,
+      "n_comments_valid_municipal": 25,
       "videos_with_valid_comments_municipal": [
         "19tHf57LBGc",
         "E8OHAwuOuq4",
         "MFFjWc03H_o"
       ],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_mg_4048",
-      "municipio": "Juiz de Fora",
-      "uf": "MG",
-      "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
-      "data_alerta": "21/12/2026",
-      "codibge": "3136702",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 1,
-      "n_videos": 2,
-      "unlabeled": 1,
-      "unlabeled_pct": 100.0,
-      "date_range": [
-        "2026-12-21",
-        "2026-12-21"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [
-        {
-          "date": "21/12/26",
-          "count": 1
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "Un6G1YRz5ec",
-          "n_comments": 1,
-          "total_likes": 0,
-          "first_comment": "21/12/2026",
-          "top_categories": [],
-          "municipal_evidence": "titulo+descricao",
-          "formato": "longo"
-        },
-        {
-          "video_id": "F-MlKQiZXXU",
-          "n_comments": 0,
-          "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
-          "municipal_evidence": "titulo",
-          "formato": "short"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "active",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-21T14:31:23Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-21T23:58:20Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "alert_opened_at": "2026-12-21T14:31:23Z",
-      "alert_closed_at": null,
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "ok",
-        "silence_type": null,
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-12-21T23:58:20Z",
-      "next_collection_at": "2026-12-22T11:58:20Z",
-      "window_finalized_at": null,
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1,
-        "short": 1
-      },
-      "n_videos_municipais": 2,
-      "n_videos_verificados": 2,
-      "n_comments_municipais": 1,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_sp_4049",
-      "municipio": "São José dos Campos",
-      "uf": "SP",
-      "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
-      "data_alerta": "21/12/2026",
-      "codibge": "3549904",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 0,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
-      "date_range": [
-        "",
-        ""
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [],
-      "videos": [],
-      "all_samples": {
-        "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "active",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-21T14:58:43Z"
-        }
-      ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "alert_opened_at": "2026-12-21T14:58:43Z",
-      "alert_closed_at": null,
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "silent",
-        "silence_type": "no_videos_found",
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-12-21T23:58:20Z",
-      "next_collection_at": "2026-12-22T23:58:20Z",
-      "window_finalized_at": null,
-      "counters_integrity": "ok",
-      "videos_por_formato": {},
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 0,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
       "flag_reassessment": null
     },
     {
@@ -778,120 +543,6 @@
       "n_comments_valid": 0,
       "videos_with_valid_comments": [],
       "alert_opened_at": "2026-12-21T15:37:53Z",
-      "alert_closed_at": null,
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "silent",
-        "silence_type": "no_videos_found",
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-12-21T23:58:20Z",
-      "next_collection_at": "2026-12-22T23:58:20Z",
-      "window_finalized_at": null,
-      "counters_integrity": "ok",
-      "videos_por_formato": {},
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 0,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_mg_4051",
-      "municipio": "Camanducaia",
-      "uf": "MG",
-      "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
-      "data_alerta": "21/12/2026",
-      "codibge": "3110509",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 0,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
-      "date_range": [
-        "",
-        ""
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [],
-      "videos": [],
-      "all_samples": {
-        "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "active",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-21T15:56:16Z"
-        }
-      ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "alert_opened_at": "2026-12-21T15:56:16Z",
       "alert_closed_at": null,
       "alert_transitions": [],
       "collection_health": {
@@ -5143,159 +4794,6 @@
       },
       "n_videos_municipais": 2,
       "n_videos_verificados": 3,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_sp_3758",
-      "municipio": "Jundiaí",
-      "uf": "SP",
-      "tipo": "Movimentos de Massa",
-      "nivel": "Moderado",
-      "data_alerta": "07/12/2026",
-      "codibge": "3525904",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 3,
-      "n_videos": 1,
-      "unlabeled": 1,
-      "unlabeled_pct": 33.3,
-      "date_range": [
-        "2026-12-07",
-        "2026-12-07"
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 2,
-          "pct": 66.7
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [
-        {
-          "date": "07/12/26",
-          "count": 3
-        }
-      ],
-      "videos": [
-        {
-          "video_id": "Pn8YDK8oCeI",
-          "n_comments": 3,
-          "total_likes": 6,
-          "first_comment": "07/12/2026",
-          "top_categories": [
-            {
-              "label": "Solidariedade",
-              "count": 2
-            }
-          ],
-          "municipal_evidence": "nenhuma",
-          "formato": "longo"
-        }
-      ],
-      "all_samples": {
-        "solidariedade_oracao_luto": [
-          {
-            "text": "Força para essas cidades.",
-            "likes": 3,
-            "score": 0.995,
-            "date": "2026-12-07",
-            "video_id": "Pn8YDK8oCeI"
-          },
-          {
-            "text": "Boa tarde!",
-            "likes": 1,
-            "score": 0.653,
-            "date": "2026-12-07",
-            "video_id": "Pn8YDK8oCeI"
-          }
-        ],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "extended",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-07T02:07:49Z"
-        }
-      ],
-      "n_comments_valid": 2,
-      "videos_with_valid_comments": [
-        "Pn8YDK8oCeI"
-      ],
-      "alert_opened_at": "2026-12-07T02:07:49Z",
-      "alert_closed_at": "2026-12-08T22:54:50Z",
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "ok",
-        "silence_type": null,
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2026-12-10T21:44:33Z",
-      "next_collection_at": "2026-12-11T21:44:33Z",
-      "window_finalized_at": "2026-12-10T21:44:33Z",
-      "counters_integrity": "ok",
-      "videos_por_formato": {
-        "longo": 1
-      },
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 1,
       "n_comments_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
@@ -19647,7 +19145,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 6
+        "consecutive_failures": 7
       },
       "last_collection_at": null,
       "next_collection_at": "2026-12-20T17:28:28Z",
@@ -21069,7 +20567,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 8
+        "consecutive_failures": 9
       },
       "last_collection_at": "2026-12-19T03:23:56Z",
       "next_collection_at": "2026-12-20T22:37:17Z",
@@ -21947,62 +21445,62 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 281,
-      "n_videos": 8,
+      "n_comments": 285,
+      "n_videos": 9,
       "unlabeled": 59,
-      "unlabeled_pct": 21.0,
+      "unlabeled_pct": 20.7,
       "date_range": [
         "2026-12-19",
-        "2026-12-21"
+        "2026-12-22"
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 72,
-          "pct": 25.6
+          "count": 75,
+          "pct": 26.3
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 9,
-          "pct": 3.2
+          "count": 10,
+          "pct": 3.5
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
           "count": 37,
-          "pct": 13.2
+          "pct": 13.0
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
           "count": 25,
-          "pct": 8.9
+          "pct": 8.8
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
           "count": 72,
-          "pct": 25.6
+          "pct": 25.3
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
           "count": 20,
-          "pct": 7.1
+          "pct": 7.0
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
           "count": 24,
-          "pct": 8.5
+          "pct": 8.4
         },
         {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
           "count": 40,
-          "pct": 14.2
+          "pct": 14.0
         }
       ],
       "timeline": [
@@ -22017,13 +21515,17 @@
         {
           "date": "21/12/26",
           "count": 40
+        },
+        {
+          "date": "22/12/26",
+          "count": 4
         }
       ],
       "videos": [
         {
           "video_id": "zR5ggurn8DA",
-          "n_comments": 236,
-          "total_likes": 1544,
+          "n_comments": 239,
+          "total_likes": 1548,
           "first_comment": "20/12/2026",
           "top_categories": [
             {
@@ -22032,7 +21534,7 @@
             },
             {
               "label": "Solidariedade",
-              "count": 50
+              "count": 52
             },
             {
               "label": "Crítica mídia",
@@ -22044,13 +21546,13 @@
         },
         {
           "video_id": "fFgFP0aLIrI",
-          "n_comments": 15,
+          "n_comments": 16,
           "total_likes": 17,
           "first_comment": "21/12/2026",
           "top_categories": [
             {
               "label": "Solidariedade",
-              "count": 7
+              "count": 8
             },
             {
               "label": "Infraestrutura",
@@ -22174,6 +21676,15 @@
           "top_categories": [],
           "municipal_evidence": "descricao",
           "formato": "longo"
+        },
+        {
+          "video_id": "0Tq8sCkZSGs",
+          "n_comments": 0,
+          "total_likes": 0,
+          "first_comment": "",
+          "top_categories": [],
+          "municipal_evidence": "titulo",
+          "formato": "short"
         }
       ],
       "all_samples": {
@@ -22249,6 +21760,13 @@
             "video_id": "r425JgWKMdc"
           },
           {
+            "text": "Leia a Bíblia. A palavra de Deus está se cumprindo",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-12-22",
+            "video_id": "zR5ggurn8DA"
+          },
+          {
             "text": "Que deus nos proteja deus amado eu estou em almenara deus meu proteja meus filhos e tão pequeno senhor🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉❤❤❤❤❤❤❤",
             "likes": 2,
             "score": 0.995,
@@ -22310,13 +21828,6 @@
             "score": 0.995,
             "date": "2026-12-20",
             "video_id": "zR5ggurn8DA"
-          },
-          {
-            "text": "Sinais da volta de Jesus despertar tu dormes arrepender vos reino dos próximo 🙏🙇",
-            "likes": 0,
-            "score": 0.995,
-            "date": "2026-12-20",
-            "video_id": "zR5ggurn8DA"
           }
         ],
         "ajuda_resgate_doacoes": [
@@ -22367,6 +21878,13 @@
             "likes": 0,
             "score": 0.715,
             "date": "2026-12-20",
+            "video_id": "zR5ggurn8DA"
+          },
+          {
+            "text": "Existe sim @usuario mas não é o homem que fez..",
+            "likes": 0,
+            "score": 0.599,
+            "date": "2026-12-22",
             "video_id": "zR5ggurn8DA"
           },
           {
@@ -22492,7 +22010,7 @@
           },
           {
             "text": "Desde 2003 o Rio sendo governado pela direita, mesma direita que hoje é a principal negacionista das mudanças climáticas, mas tem gente que ainda insiste que a culpa é do atual presidente, logo ele que foi o único lider do G20 que não assinou a resolução final justamente pela omissão com as mudanças climáticas",
-            "likes": 36,
+            "likes": 37,
             "score": 0.995,
             "date": "2026-12-20",
             "video_id": "zR5ggurn8DA"
@@ -22627,7 +22145,7 @@
           },
           {
             "text": "Desde 2003 o Rio sendo governado pela direita, mesma direita que hoje é a principal negacionista das mudanças climáticas, mas tem gente que ainda insiste que a culpa é do atual presidente, logo ele que foi o único lider do G20 que não assinou a resolução final justamente pela omissão com as mudanças climáticas",
-            "likes": 36,
+            "likes": 37,
             "score": 0.995,
             "date": "2026-12-20",
             "video_id": "zR5ggurn8DA"
@@ -22734,7 +22252,7 @@
           },
           {
             "text": "Deus Poderoso está dando alertas através da sua natureza indomável com o nome el ninho, a humanidade precisa despertar p a verdadeira vida q Ele tem p cada um no futuro! 👏🤔",
-            "likes": 1,
+            "likes": 0,
             "score": 0.996,
             "date": "2026-12-21",
             "video_id": "zR5ggurn8DA"
@@ -23257,7 +22775,7 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 222,
+      "n_comments_valid": 226,
       "videos_with_valid_comments": [
         "6G3bLhxi_40",
         "C1IiTKrFbgI",
@@ -23276,18 +22794,18 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-21T23:58:20Z",
-      "next_collection_at": "2026-12-22T05:58:20Z",
+      "last_collection_at": "2026-12-22T13:17:36Z",
+      "next_collection_at": "2026-12-22T19:17:36Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
         "longo": 4,
-        "short": 4
+        "short": 5
       },
-      "n_videos_municipais": 8,
-      "n_videos_verificados": 8,
-      "n_comments_municipais": 281,
-      "n_comments_valid_municipal": 222,
+      "n_videos_municipais": 9,
+      "n_videos_verificados": 9,
+      "n_comments_municipais": 285,
+      "n_comments_valid_municipal": 226,
       "videos_with_valid_comments_municipal": [
         "6G3bLhxi_40",
         "C1IiTKrFbgI",
@@ -25061,9 +24579,181 @@
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
       "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_mg_4048",
+      "municipio": "Juiz de Fora",
+      "uf": "MG",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "21/12/2026",
+      "codibge": "3136702",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 1,
+      "n_videos": 2,
+      "unlabeled": 1,
+      "unlabeled_pct": 100.0,
+      "date_range": [
+        "2026-12-21",
+        "2026-12-21"
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [
+        {
+          "date": "21/12/26",
+          "count": 1
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "Un6G1YRz5ec",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "21/12/2026",
+          "top_categories": [],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "longo"
+        },
+        {
+          "video_id": "F-MlKQiZXXU",
+          "n_comments": 0,
+          "total_likes": 0,
+          "first_comment": "",
+          "top_categories": [],
+          "municipal_evidence": "titulo",
+          "formato": "short"
+        }
+      ],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "extended",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-21T14:31:23Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-21T23:58:20Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2026-12-21T14:31:23Z",
+      "alert_closed_at": "2026-12-22T13:17:36Z",
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "ok",
+        "silence_type": null,
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2026-12-21T23:58:20Z",
+      "next_collection_at": "2026-12-23T01:17:36Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {
+        "longo": 1,
+        "short": 1
+      },
+      "n_videos_municipais": 2,
+      "n_videos_verificados": 2,
+      "n_comments_municipais": 1,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
     }
   ],
   "archived_alerts": [
+    {
+      "id": "cemaden_sp_3758",
+      "codibge": "3525904",
+      "municipio": "Jundiaí",
+      "uf": "SP",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "priority_tier": "moderado",
+      "flag_final": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-07T02:07:49Z"
+        }
+      ],
+      "opened_at": "2026-12-07T02:07:49Z",
+      "closed_at": "2026-12-08T22:54:50Z",
+      "archived_at": "2026-12-22T13:17:36Z",
+      "archive_reason": "alerta_regional_esgotado_14d",
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 2,
+      "n_videos_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "flag_reassessment": null,
+      "last_new_comment_at": "2026-12-08T09:15:33Z"
+    },
     {
       "id": "cemaden_mg_3713",
       "codibge": "3125002",
