@@ -1,15 +1,15 @@
 {
   "schema_version": "0.2",
   "pipeline_version": "0.3.3",
-  "last_run_at": "2026-12-24T13:01:54Z",
+  "last_run_at": "2026-12-24T22:25:05Z",
   "last_run_status": "partial",
-  "last_run_duration_seconds": 66,
-  "last_cemaden_check_at": "2026-12-24T13:01:54Z",
+  "last_run_duration_seconds": 68,
+  "last_cemaden_check_at": "2026-12-24T22:25:05Z",
   "youtube_quota": {
-    "used_today": 80,
+    "used_today": 142,
     "reset_at": "2026-12-25T08:00:00Z",
     "day": "2026-12-24",
-    "searches_today": 16
+    "searches_today": 28
   },
   "active_alerts": {
     "cemaden_mg_4067": {
@@ -27,7 +27,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-23T18:27:03Z",
-      "last_seen_open_at": "2026-12-24T13:01:54Z",
+      "last_seen_open_at": "2026-12-24T22:25:05Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -67,7 +67,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-23T23:42:08Z",
-      "last_seen_open_at": "2026-12-24T13:01:54Z",
+      "last_seen_open_at": "2026-12-24T22:25:05Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
@@ -78,8 +78,8 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": "2026-12-24T04:24:15Z",
       "last_new_comment_at": null,
-      "last_collection_at": "2026-12-24T04:24:15Z",
-      "next_collection_at": "2026-12-24T16:24:15Z",
+      "last_collection_at": "2026-12-24T22:25:05Z",
+      "next_collection_at": "2026-12-25T10:25:05Z",
       "video_evidence": {
         "x71Q5IG0WsI": "descricao"
       },
@@ -89,7 +89,7 @@
       "video_format": {
         "x71Q5IG0WsI": "short"
       },
-      "last_attempt_at": "2026-12-24T04:24:15Z",
+      "last_attempt_at": "2026-12-24T22:25:05Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false,
@@ -595,145 +595,6 @@
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3",
       "window_finalized_at": "2026-12-02T09:54:36Z",
-      "window_finalized_reason": "final_sweep"
-    },
-    "cemaden_sp_3757": {
-      "codibge": "3552403",
-      "municipio": "Sumaré",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-07T02:06:47Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-10T21:44:33Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Movimentos de Massa",
-      "opened_at": "2026-12-07T02:06:47Z",
-      "last_seen_open_at": "2026-12-08T09:15:33Z",
-      "closed_at": "2026-12-08T22:54:50Z",
-      "transitions": [],
-      "videos_collected": [
-        "Pn8YDK8oCeI",
-        "fNxTXMNQfDU",
-        "k9F63OizVj0"
-      ],
-      "n_videos_aderentes": 3,
-      "n_comments_valid": 2,
-      "videos_with_valid_comments": [
-        "Pn8YDK8oCeI"
-      ],
-      "last_new_data_at": "2026-12-10T21:44:33Z",
-      "last_new_comment_at": "2026-12-08T09:15:33Z",
-      "last_collection_at": "2026-12-10T21:44:33Z",
-      "next_collection_at": "2026-12-11T09:44:33Z",
-      "n_videos_municipais": 2,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-10T21:44:33Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "video_evidence": {
-        "Pn8YDK8oCeI": "nenhuma",
-        "k9F63OizVj0": "descricao",
-        "fNxTXMNQfDU": "descricao"
-      },
-      "video_format": {
-        "Pn8YDK8oCeI": "longo",
-        "k9F63OizVj0": "short",
-        "fNxTXMNQfDU": "short"
-      },
-      "valid_comments_by_video": {
-        "Pn8YDK8oCeI": 2
-      },
-      "window_finalized_at": "2026-12-10T21:44:33Z",
-      "window_finalized_reason": "final_sweep"
-    },
-    "cemaden_sp_3767": {
-      "codibge": "3509502",
-      "municipio": "Campinas",
-      "uf": "SP",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-07T07:11:00Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-07T18:02:17Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-07T07:11:00Z",
-      "last_seen_open_at": "2026-12-08T22:54:50Z",
-      "closed_at": "2026-12-09T08:53:09Z",
-      "transitions": [],
-      "videos_collected": [
-        "GMr6X9ukzt8",
-        "NjqhvzPHwyQ",
-        "Pn8YDK8oCeI",
-        "hjzSTGdIGgQ",
-        "ip-5iHFpAzg",
-        "wbnu8eQiWY8"
-      ],
-      "n_videos_aderentes": 6,
-      "n_comments_valid": 28,
-      "videos_with_valid_comments": [
-        "Pn8YDK8oCeI",
-        "hjzSTGdIGgQ",
-        "ip-5iHFpAzg",
-        "wbnu8eQiWY8"
-      ],
-      "last_new_data_at": "2026-12-10T21:44:33Z",
-      "last_new_comment_at": "2026-12-10T21:44:33Z",
-      "last_collection_at": "2026-12-10T21:44:33Z",
-      "next_collection_at": "2026-12-11T09:44:33Z",
-      "video_evidence": {
-        "Pn8YDK8oCeI": "titulo+descricao",
-        "ip-5iHFpAzg": "nenhuma",
-        "GMr6X9ukzt8": "descricao",
-        "NjqhvzPHwyQ": "nenhuma",
-        "hjzSTGdIGgQ": "nenhuma",
-        "wbnu8eQiWY8": "nenhuma"
-      },
-      "n_videos_municipais": 2,
-      "n_comments_valid_municipal": 2,
-      "videos_with_valid_comments_municipal": [
-        "Pn8YDK8oCeI"
-      ],
-      "video_format": {
-        "Pn8YDK8oCeI": "longo",
-        "ip-5iHFpAzg": "short",
-        "GMr6X9ukzt8": "longo",
-        "NjqhvzPHwyQ": "short",
-        "hjzSTGdIGgQ": "longo",
-        "wbnu8eQiWY8": "longo"
-      },
-      "last_attempt_at": "2026-12-10T21:44:33Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "valid_comments_by_video": {
-        "Pn8YDK8oCeI": 2,
-        "ip-5iHFpAzg": 2,
-        "hjzSTGdIGgQ": 14,
-        "wbnu8eQiWY8": 10
-      },
-      "window_finalized_at": "2026-12-10T21:44:33Z",
       "window_finalized_reason": "final_sweep"
     },
     "cemaden_sp_3774": {
@@ -4308,8 +4169,8 @@
         "1pIeNA-1MhY": 20,
         "tXvSygmm5Ns": 3
       },
-      "last_attempt_at": "2026-12-24T13:01:54Z",
-      "consecutive_failures": 15,
+      "last_attempt_at": "2026-12-24T22:25:05Z",
+      "consecutive_failures": 16,
       "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -5065,6 +4926,7 @@
       "closed_at": "2026-12-22T13:17:36Z",
       "transitions": [],
       "videos_collected": [
+        "-UiL8E-IoDA",
         "-quxtyzGovk",
         "19tHf57LBGc",
         "E8OHAwuOuq4",
@@ -5079,17 +4941,18 @@
         "q5r9aecPYM8",
         "txQ-yp7qLWo"
       ],
-      "n_videos_aderentes": 13,
-      "n_comments_valid": 30,
+      "n_videos_aderentes": 14,
+      "n_comments_valid": 34,
       "videos_with_valid_comments": [
+        "-UiL8E-IoDA",
         "-quxtyzGovk",
         "19tHf57LBGc",
         "E8OHAwuOuq4",
         "q5r9aecPYM8",
         "txQ-yp7qLWo"
       ],
-      "last_new_data_at": "2026-12-24T13:01:54Z",
-      "last_new_comment_at": "2026-12-24T13:01:54Z",
+      "last_new_data_at": "2026-12-24T22:25:05Z",
+      "last_new_comment_at": "2026-12-24T22:25:05Z",
       "last_collection_at": "2026-12-23T22:29:25Z",
       "next_collection_at": "2026-12-24T10:29:25Z",
       "video_evidence": {
@@ -5105,11 +4968,13 @@
         "aSQUcep4s7Y": "titulo+descricao",
         "QBcChimAt9o": "descricao",
         "KQue3Ot4gcM": "titulo",
-        "HKa4pUQqpbo": "titulo+descricao"
+        "HKa4pUQqpbo": "titulo+descricao",
+        "-UiL8E-IoDA": "titulo+descricao"
       },
-      "n_videos_municipais": 12,
-      "n_comments_valid_municipal": 30,
+      "n_videos_municipais": 13,
+      "n_comments_valid_municipal": 34,
       "videos_with_valid_comments_municipal": [
+        "-UiL8E-IoDA",
         "-quxtyzGovk",
         "19tHf57LBGc",
         "E8OHAwuOuq4",
@@ -5129,10 +4994,13 @@
         "aSQUcep4s7Y": "longo",
         "QBcChimAt9o": "longo",
         "KQue3Ot4gcM": "longo",
-        "HKa4pUQqpbo": "longo"
+        "HKa4pUQqpbo": "longo",
+        "-UiL8E-IoDA": "short"
       },
       "seen_comment_hashes": [
+        "0a197dd551e3",
         "11417b1e1d8c",
+        "1372a9fcaae8",
         "153774053fbf",
         "18b8efe3579e",
         "1fccb310c90a",
@@ -5160,7 +5028,9 @@
         "bae8e7b41889",
         "bb52cc11bc26",
         "c3b66b19040a",
+        "c841d3d4aaf2",
         "cb52cdce2f49",
+        "cb5b77545ec4",
         "d294d49b4016",
         "d76945542788",
         "dbd9a5e2f3f6",
@@ -5170,19 +5040,21 @@
         "ea682848e32f",
         "ef75e3b2efcd",
         "f4cc14b6dce1",
-        "f6b6e711f140"
+        "f6b6e711f140",
+        "fd3a9963b490"
       ],
-      "last_attempt_at": "2026-12-24T13:01:54Z",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24T22:25:05Z",
+      "consecutive_failures": 2,
       "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "ok",
       "valid_comments_by_video": {
         "19tHf57LBGc": 21,
-        "E8OHAwuOuq4": 3,
+        "E8OHAwuOuq4": 4,
         "-quxtyzGovk": 2,
         "txQ-yp7qLWo": 3,
-        "q5r9aecPYM8": 1
+        "q5r9aecPYM8": 1,
+        "-UiL8E-IoDA": 3
       }
     },
     "cemaden_mg_4047": {
@@ -5440,26 +5312,34 @@
       "closed_at": "2026-12-23T12:57:48Z",
       "transitions": [],
       "videos_collected": [
+        "83aAo_oeNmw",
+        "A5fujPoW0g0",
+        "AGfOgMGUy_Q",
         "TTKuy8afd8Y",
         "nCT9UUS94v0",
         "tikggrKdDgA",
         "x3jfvVuj3IU"
       ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 40,
+      "n_videos_aderentes": 7,
+      "n_comments_valid": 57,
       "videos_with_valid_comments": [
+        "83aAo_oeNmw",
+        "AGfOgMGUy_Q",
         "TTKuy8afd8Y",
         "nCT9UUS94v0"
       ],
-      "last_new_data_at": "2026-12-24T13:01:54Z",
-      "last_new_comment_at": "2026-12-24T13:01:54Z",
+      "last_new_data_at": "2026-12-24T22:25:05Z",
+      "last_new_comment_at": "2026-12-24T22:25:05Z",
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-24T12:57:48Z",
       "video_evidence": {
         "TTKuy8afd8Y": "nenhuma",
         "tikggrKdDgA": "nenhuma",
         "nCT9UUS94v0": "nenhuma",
-        "x3jfvVuj3IU": "nenhuma"
+        "x3jfvVuj3IU": "nenhuma",
+        "AGfOgMGUy_Q": "nenhuma",
+        "83aAo_oeNmw": "nenhuma",
+        "A5fujPoW0g0": "nenhuma"
       },
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
@@ -5468,36 +5348,53 @@
         "TTKuy8afd8Y": "longo",
         "tikggrKdDgA": "short",
         "nCT9UUS94v0": "short",
-        "x3jfvVuj3IU": "longo"
+        "x3jfvVuj3IU": "longo",
+        "AGfOgMGUy_Q": "longo",
+        "83aAo_oeNmw": "longo",
+        "A5fujPoW0g0": "longo"
       },
       "seen_comment_hashes": [
         "0069551abcd7",
+        "016a64edf236",
+        "0510352b0f34",
+        "06e81b61ce07",
         "10eeee77e0c8",
         "198be78fdceb",
+        "1b6b50d0e741",
         "1d663ff5f60c",
         "1d81458a6771",
+        "1eafb65ba3c5",
         "1ffc75d6b90e",
         "20131531b38b",
         "222fea31e5c6",
+        "26010d1ee124",
         "28ad15d32a5e",
         "2a6cb96a67fb",
+        "2e54cd6693de",
         "30cd9afd86bc",
         "34c4964ae24c",
+        "3a813c8c6864",
         "3c27ce8a0d7c",
         "3db303e98304",
         "4200ade56dc6",
         "43bd2760d95d",
         "44b500f9e650",
         "4a1abb4ff68a",
+        "4c66b52b16ca",
         "524b73f33d9d",
+        "53057552ab38",
         "53e931e03f6d",
+        "55c4a1989d8f",
         "59f5e2441e22",
         "5df6a43c43d0",
+        "5e7100961b64",
         "65cbd00b6e7d",
         "6b220e4d9fd6",
         "6f84d09de218",
+        "74d99ef242bb",
         "824aad9fca40",
         "86a048cee03a",
+        "877cca13501a",
         "886ec52fdd00",
         "8957a5e936a5",
         "8b060e4f94f8",
@@ -5506,6 +5403,8 @@
         "94235cfd5de6",
         "993643681b8b",
         "9a2a88732b98",
+        "a2a4bea094ad",
+        "a90eb1b5027a",
         "aabbf371b9ee",
         "b227be89fad9",
         "b4d11209ec39",
@@ -5513,23 +5412,31 @@
         "b7b263646314",
         "bb74f289c657",
         "bc03aed11baf",
+        "bc308c8695e3",
         "c1fd7bc37e79",
         "c70f8c985e4f",
+        "c71fe03bb5c9",
         "cb724822faa4",
         "ce84fb3739e6",
         "cf5f47b963cb",
         "cfb02f46fee0",
         "d42a5f2b133c",
         "d962695b97b3",
+        "da1924ce3fee",
         "da8d4fb9a43d",
+        "e401046fd489",
+        "f2ffcad926f7",
+        "f400486cadab",
         "fe1446f2ce51"
       ],
       "valid_comments_by_video": {
         "TTKuy8afd8Y": 36,
-        "nCT9UUS94v0": 4
+        "nCT9UUS94v0": 4,
+        "83aAo_oeNmw": 11,
+        "AGfOgMGUy_Q": 6
       },
-      "last_attempt_at": "2026-12-24T13:01:54Z",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24T22:25:05Z",
+      "consecutive_failures": 2,
       "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -5553,26 +5460,37 @@
       "closed_at": "2026-12-23T12:57:48Z",
       "transitions": [],
       "videos_collected": [
+        "83aAo_oeNmw",
+        "A5fujPoW0g0",
+        "AGfOgMGUy_Q",
+        "INHSCrDfMbE",
         "TTKuy8afd8Y",
         "nCT9UUS94v0",
         "tikggrKdDgA",
         "x3jfvVuj3IU"
       ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 95,
+      "n_videos_aderentes": 8,
+      "n_comments_valid": 113,
       "videos_with_valid_comments": [
+        "83aAo_oeNmw",
+        "AGfOgMGUy_Q",
+        "INHSCrDfMbE",
         "TTKuy8afd8Y",
         "nCT9UUS94v0"
       ],
-      "last_new_data_at": "2026-12-24T13:01:54Z",
-      "last_new_comment_at": "2026-12-24T13:01:54Z",
+      "last_new_data_at": "2026-12-24T22:25:05Z",
+      "last_new_comment_at": "2026-12-24T22:25:05Z",
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-24T12:57:48Z",
       "video_evidence": {
         "TTKuy8afd8Y": "nenhuma",
         "tikggrKdDgA": "nenhuma",
         "nCT9UUS94v0": "nenhuma",
-        "x3jfvVuj3IU": "nenhuma"
+        "x3jfvVuj3IU": "nenhuma",
+        "INHSCrDfMbE": "nenhuma",
+        "AGfOgMGUy_Q": "nenhuma",
+        "83aAo_oeNmw": "nenhuma",
+        "A5fujPoW0g0": "nenhuma"
       },
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
@@ -5581,33 +5499,45 @@
         "TTKuy8afd8Y": "longo",
         "tikggrKdDgA": "short",
         "nCT9UUS94v0": "short",
-        "x3jfvVuj3IU": "longo"
+        "x3jfvVuj3IU": "longo",
+        "INHSCrDfMbE": "longo",
+        "AGfOgMGUy_Q": "longo",
+        "83aAo_oeNmw": "longo",
+        "A5fujPoW0g0": "longo"
       },
       "seen_comment_hashes": [
         "0069551abcd7",
+        "016a64edf236",
         "02d39400ed8d",
+        "0510352b0f34",
         "0647134de933",
+        "06e81b61ce07",
         "0b63620f1dc7",
         "0f050228b300",
         "10eeee77e0c8",
         "137c227a3be3",
         "1499d79f2d3d",
         "198be78fdceb",
+        "1b6b50d0e741",
         "1d663ff5f60c",
         "1d81458a6771",
+        "1eafb65ba3c5",
         "1ffc75d6b90e",
         "20131531b38b",
         "222fea31e5c6",
+        "26010d1ee124",
         "28ad15d32a5e",
         "2990a003a89b",
         "2a6cb96a67fb",
         "2c7e9bd0a91d",
+        "2e54cd6693de",
         "2e84061f247c",
         "2eff7f7a50f9",
         "30cd9afd86bc",
         "3158ec07c23e",
         "34c4964ae24c",
         "3535c199130d",
+        "3a813c8c6864",
         "3c27ce8a0d7c",
         "3cedafed1a2b",
         "3d186447ab5e",
@@ -5617,16 +5547,20 @@
         "445e679d04c9",
         "44b500f9e650",
         "4a1abb4ff68a",
+        "4c66b52b16ca",
         "510933bf0c27",
         "524b73f33d9d",
         "52ec24b44a56",
+        "53057552ab38",
         "53e931e03f6d",
+        "55c4a1989d8f",
         "5667969e0060",
         "571f82c89dcc",
         "59f5e2441e22",
         "5a9612d95092",
         "5aad5aac09b4",
         "5df6a43c43d0",
+        "5e7100961b64",
         "5fa6824bc023",
         "622edb7a23ab",
         "6266f3427e71",
@@ -5639,6 +5573,7 @@
         "72e2022849e4",
         "7364c70b28a9",
         "74853595d20e",
+        "74d99ef242bb",
         "7665031d3c45",
         "76d4d3c1cc85",
         "79b237dcbcc0",
@@ -5652,6 +5587,7 @@
         "8603800e0ab7",
         "86a048cee03a",
         "86e9373bfc63",
+        "877cca13501a",
         "886ec52fdd00",
         "8957a5e936a5",
         "8ac5c23f2a51",
@@ -5665,9 +5601,12 @@
         "9b0c0602de75",
         "9c3a2b7a56d2",
         "a1fa784f7869",
+        "a2a4bea094ad",
+        "a357cc824e12",
         "a36ff2338633",
         "a6257da2e8c6",
         "a88b719b7bf9",
+        "a90eb1b5027a",
         "aabbf371b9ee",
         "aee879fd09eb",
         "b227be89fad9",
@@ -5676,8 +5615,10 @@
         "b7b263646314",
         "bb74f289c657",
         "bc03aed11baf",
+        "bc308c8695e3",
         "c1fd7bc37e79",
         "c70f8c985e4f",
+        "c71fe03bb5c9",
         "c8d2bb6ebae8",
         "c8e9d8d2892d",
         "c9b02a9c0a6a",
@@ -5694,6 +5635,7 @@
         "d42a5f2b133c",
         "d65c5de10f09",
         "d962695b97b3",
+        "da1924ce3fee",
         "da8d4fb9a43d",
         "dbfeed654ffa",
         "dc547d921696",
@@ -5701,9 +5643,12 @@
         "e0d54846f132",
         "e28fb778c90a",
         "e3368e87e285",
+        "e401046fd489",
         "e95ffe3d5b03",
         "ef84a752c7e0",
         "f092debb9140",
+        "f2ffcad926f7",
+        "f400486cadab",
         "f859a0222788",
         "fcb4906b387a",
         "fe1446f2ce51",
@@ -5711,10 +5656,13 @@
       ],
       "valid_comments_by_video": {
         "TTKuy8afd8Y": 91,
-        "nCT9UUS94v0": 4
+        "nCT9UUS94v0": 4,
+        "83aAo_oeNmw": 11,
+        "AGfOgMGUy_Q": 6,
+        "INHSCrDfMbE": 1
       },
-      "last_attempt_at": "2026-12-24T13:01:54Z",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24T22:25:05Z",
+      "consecutive_failures": 2,
       "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -5750,9 +5698,11 @@
       "videos_collected": [
         "83aAo_oeNmw",
         "8b0K1BVPyqY",
+        "A5fujPoW0g0",
         "AGfOgMGUy_Q",
         "Bo21yk0M-6c",
         "Hj56p3BivLw",
+        "INHSCrDfMbE",
         "O3kMWrqNpAY",
         "Pq9G0F4j4ZU",
         "TTKuy8afd8Y",
@@ -5762,13 +5712,14 @@
         "uanVK0q90g0",
         "uzXV29FyUhs"
       ],
-      "n_videos_aderentes": 13,
-      "n_comments_valid": 170,
+      "n_videos_aderentes": 15,
+      "n_comments_valid": 172,
       "videos_with_valid_comments": [
         "83aAo_oeNmw",
         "8b0K1BVPyqY",
         "AGfOgMGUy_Q",
         "Bo21yk0M-6c",
+        "INHSCrDfMbE",
         "O3kMWrqNpAY",
         "Pq9G0F4j4ZU",
         "TTKuy8afd8Y",
@@ -5776,8 +5727,8 @@
         "uanVK0q90g0",
         "uzXV29FyUhs"
       ],
-      "last_new_data_at": "2026-12-24T13:01:54Z",
-      "last_new_comment_at": "2026-12-24T13:01:54Z",
+      "last_new_data_at": "2026-12-24T22:25:05Z",
+      "last_new_comment_at": "2026-12-24T22:25:05Z",
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-23T18:57:48Z",
       "video_evidence": {
@@ -5793,10 +5744,12 @@
         "VhFsWggofL4": "descricao",
         "uzXV29FyUhs": "descricao",
         "Bo21yk0M-6c": "titulo+descricao",
-        "AGfOgMGUy_Q": "nenhuma"
+        "AGfOgMGUy_Q": "nenhuma",
+        "A5fujPoW0g0": "descricao",
+        "INHSCrDfMbE": "nenhuma"
       },
-      "n_videos_municipais": 10,
-      "n_comments_valid_municipal": 158,
+      "n_videos_municipais": 11,
+      "n_comments_valid_municipal": 159,
       "videos_with_valid_comments_municipal": [
         "83aAo_oeNmw",
         "Bo21yk0M-6c",
@@ -5819,7 +5772,9 @@
         "VhFsWggofL4": "short",
         "uzXV29FyUhs": "longo",
         "Bo21yk0M-6c": "short",
-        "AGfOgMGUy_Q": "longo"
+        "AGfOgMGUy_Q": "longo",
+        "A5fujPoW0g0": "longo",
+        "INHSCrDfMbE": "longo"
       },
       "seen_comment_hashes": [
         "0069551abcd7",
@@ -5857,6 +5812,7 @@
         "1ffc75d6b90e",
         "20131531b38b",
         "222fea31e5c6",
+        "26010d1ee124",
         "28ad15d32a5e",
         "2990a003a89b",
         "2a6cb96a67fb",
@@ -5895,6 +5851,7 @@
         "51714954ca9e",
         "524b73f33d9d",
         "52ec24b44a56",
+        "53057552ab38",
         "55c4a1989d8f",
         "5667969e0060",
         "571f82c89dcc",
@@ -5970,6 +5927,7 @@
         "a1954abe6d55",
         "a1fa784f7869",
         "a2a4bea094ad",
+        "a357cc824e12",
         "a36ff2338633",
         "a56a25733986",
         "a5b13da7fa74",
@@ -6040,7 +5998,7 @@
       ],
       "valid_comments_by_video": {
         "TTKuy8afd8Y": 91,
-        "83aAo_oeNmw": 10,
+        "83aAo_oeNmw": 11,
         "uanVK0q90g0": 16,
         "tnt5SVOJR78": 5,
         "O3kMWrqNpAY": 3,
@@ -6048,10 +6006,11 @@
         "8b0K1BVPyqY": 5,
         "Bo21yk0M-6c": 3,
         "Pq9G0F4j4ZU": 1,
-        "AGfOgMGUy_Q": 6
+        "AGfOgMGUy_Q": 6,
+        "INHSCrDfMbE": 1
       },
-      "last_attempt_at": "2026-12-24T13:01:54Z",
-      "consecutive_failures": 3,
+      "last_attempt_at": "2026-12-24T22:25:05Z",
+      "consecutive_failures": 4,
       "last_error": "youtube=ok;comments=api_error",
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3"
@@ -14890,6 +14849,149 @@
       "window_finalized_at": "2026-12-10T21:44:33Z",
       "window_finalized_reason": "final_sweep",
       "archived_at": "2026-12-24T04:24:15Z",
+      "archive_reason": "acompanhamento_esgotado_14d"
+    },
+    "cemaden_sp_3757": {
+      "codibge": "3552403",
+      "municipio": "Sumaré",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-07T02:06:47Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-10T21:44:33Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Movimentos de Massa",
+      "opened_at": "2026-12-07T02:06:47Z",
+      "last_seen_open_at": "2026-12-08T09:15:33Z",
+      "closed_at": "2026-12-08T22:54:50Z",
+      "transitions": [],
+      "videos_collected": [
+        "Pn8YDK8oCeI",
+        "fNxTXMNQfDU",
+        "k9F63OizVj0"
+      ],
+      "n_videos_aderentes": 3,
+      "n_comments_valid": 2,
+      "videos_with_valid_comments": [
+        "Pn8YDK8oCeI"
+      ],
+      "last_new_data_at": "2026-12-10T21:44:33Z",
+      "last_new_comment_at": "2026-12-08T09:15:33Z",
+      "last_collection_at": "2026-12-10T21:44:33Z",
+      "next_collection_at": "2026-12-11T09:44:33Z",
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "last_attempt_at": "2026-12-10T21:44:33Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "video_evidence": {
+        "Pn8YDK8oCeI": "nenhuma",
+        "k9F63OizVj0": "descricao",
+        "fNxTXMNQfDU": "descricao"
+      },
+      "video_format": {
+        "Pn8YDK8oCeI": "longo",
+        "k9F63OizVj0": "short",
+        "fNxTXMNQfDU": "short"
+      },
+      "valid_comments_by_video": {
+        "Pn8YDK8oCeI": 2
+      },
+      "window_finalized_at": "2026-12-10T21:44:33Z",
+      "window_finalized_reason": "final_sweep",
+      "archived_at": "2026-12-24T22:25:05Z",
+      "archive_reason": "acompanhamento_esgotado_14d"
+    },
+    "cemaden_sp_3767": {
+      "codibge": "3509502",
+      "municipio": "Campinas",
+      "uf": "SP",
+      "nivel_atual": "Moderado",
+      "priority_tier": "moderado",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-07T07:11:00Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-07T18:02:17Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-07T07:11:00Z",
+      "last_seen_open_at": "2026-12-08T22:54:50Z",
+      "closed_at": "2026-12-09T08:53:09Z",
+      "transitions": [],
+      "videos_collected": [
+        "GMr6X9ukzt8",
+        "NjqhvzPHwyQ",
+        "Pn8YDK8oCeI",
+        "hjzSTGdIGgQ",
+        "ip-5iHFpAzg",
+        "wbnu8eQiWY8"
+      ],
+      "n_videos_aderentes": 6,
+      "n_comments_valid": 28,
+      "videos_with_valid_comments": [
+        "Pn8YDK8oCeI",
+        "hjzSTGdIGgQ",
+        "ip-5iHFpAzg",
+        "wbnu8eQiWY8"
+      ],
+      "last_new_data_at": "2026-12-10T21:44:33Z",
+      "last_new_comment_at": "2026-12-10T21:44:33Z",
+      "last_collection_at": "2026-12-10T21:44:33Z",
+      "next_collection_at": "2026-12-11T09:44:33Z",
+      "video_evidence": {
+        "Pn8YDK8oCeI": "titulo+descricao",
+        "ip-5iHFpAzg": "nenhuma",
+        "GMr6X9ukzt8": "descricao",
+        "NjqhvzPHwyQ": "nenhuma",
+        "hjzSTGdIGgQ": "nenhuma",
+        "wbnu8eQiWY8": "nenhuma"
+      },
+      "n_videos_municipais": 2,
+      "n_comments_valid_municipal": 2,
+      "videos_with_valid_comments_municipal": [
+        "Pn8YDK8oCeI"
+      ],
+      "video_format": {
+        "Pn8YDK8oCeI": "longo",
+        "ip-5iHFpAzg": "short",
+        "GMr6X9ukzt8": "longo",
+        "NjqhvzPHwyQ": "short",
+        "hjzSTGdIGgQ": "longo",
+        "wbnu8eQiWY8": "longo"
+      },
+      "last_attempt_at": "2026-12-10T21:44:33Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "valid_comments_by_video": {
+        "Pn8YDK8oCeI": 2,
+        "ip-5iHFpAzg": 2,
+        "hjzSTGdIGgQ": 14,
+        "wbnu8eQiWY8": 10
+      },
+      "window_finalized_at": "2026-12-10T21:44:33Z",
+      "window_finalized_reason": "final_sweep",
+      "archived_at": "2026-12-24T22:25:05Z",
       "archive_reason": "acompanhamento_esgotado_14d"
     }
   }
