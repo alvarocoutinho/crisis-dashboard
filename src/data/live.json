@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:04:19Z",
+  "generated_at": "2026-12-25T12:56:02Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -9,7 +9,7 @@
       "municipio": "Quaraí",
       "uf": "RS",
       "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
+      "nivel": "Alto",
       "data_alerta": "23/12/2026",
       "codibge": "4315305",
       "lat": null,
@@ -97,7 +97,7 @@
       },
       "academic_studies": [],
       "observation_status": "active",
-      "priority_tier": "moderado",
+      "priority_tier": "alto",
       "flag": "acompanhamento",
       "flag_history": [
         {
@@ -114,15 +114,21 @@
       "videos_with_valid_comments": [],
       "alert_opened_at": "2026-12-23T23:42:08Z",
       "alert_closed_at": null,
-      "alert_transitions": [],
+      "alert_transitions": [
+        {
+          "from": "Moderado",
+          "to": "Alto",
+          "at": "2026-12-25T12:55:18Z"
+        }
+      ],
       "collection_health": {
         "status": "silent",
         "silence_type": "videos_without_comments",
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-24T22:25:05Z",
-      "next_collection_at": "2026-12-25T10:25:05Z",
+      "last_collection_at": "2026-12-25T12:55:18Z",
+      "next_collection_at": "2026-12-26T00:55:18Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
@@ -130,6 +136,234 @@
       },
       "n_videos_municipais": 1,
       "n_videos_verificados": 1,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_rs_4069",
+      "municipio": "Dom Pedrito",
+      "uf": "RS",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "25/12/2026",
+      "codibge": "4306601",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-25T08:52:51Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2026-12-25T08:52:51Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2026-12-25T12:55:18Z",
+      "next_collection_at": "2026-12-26T12:55:18Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_rs_4070",
+      "municipio": "Alegrete",
+      "uf": "RS",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "25/12/2026",
+      "codibge": "4300406",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-25T09:51:59Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2026-12-25T09:51:59Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2026-12-25T12:55:18Z",
+      "next_collection_at": "2026-12-26T12:55:18Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
       "n_comments_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
@@ -18572,7 +18806,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 17
+        "consecutive_failures": 18
       },
       "last_collection_at": "2026-12-19T03:23:56Z",
       "next_collection_at": "2026-12-20T22:37:17Z",
@@ -23202,99 +23436,120 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 46,
+      "n_comments": 16,
       "n_videos": 2,
-      "unlabeled": 10,
-      "unlabeled_pct": 21.7,
+      "unlabeled": 5,
+      "unlabeled_pct": 31.2,
       "date_range": [
         "2026-12-22",
-        "2026-12-22"
+        "2026-12-24"
       ],
       "distribution": [
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 6,
-          "pct": 13.0
+          "count": 7,
+          "pct": 43.8
         },
         {
           "key": "ajuda_resgate_doacoes",
           "label": "Ajuda / resgate / doações",
-          "count": 1,
-          "pct": 2.2
+          "count": 2,
+          "pct": 12.5
         },
         {
           "key": "responsabilizacao_governanca",
           "label": "Responsabilização / governança",
-          "count": 19,
-          "pct": 41.3
+          "count": 1,
+          "pct": 6.2
         },
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 1,
-          "pct": 2.2
+          "count": 2,
+          "pct": 12.5
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 5,
-          "pct": 10.9
+          "count": 1,
+          "pct": 6.2
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 2,
-          "pct": 4.3
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
           "count": 0,
           "pct": 0.0
         },
         {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 2,
+          "pct": 12.5
+        },
+        {
           "key": "critica_midia_informacao",
           "label": "Crítica à mídia / informação",
-          "count": 5,
-          "pct": 10.9
+          "count": 2,
+          "pct": 12.5
         }
       ],
       "timeline": [
         {
           "date": "22/12/26",
-          "count": 46
+          "count": 8
+        },
+        {
+          "date": "23/12/26",
+          "count": 7
+        },
+        {
+          "date": "24/12/26",
+          "count": 1
         }
       ],
       "videos": [
         {
-          "video_id": "TTKuy8afd8Y",
-          "n_comments": 46,
-          "total_likes": 173,
+          "video_id": "AGfOgMGUy_Q",
+          "n_comments": 9,
+          "total_likes": 11,
           "first_comment": "22/12/2026",
           "top_categories": [
             {
-              "label": "Responsabilização",
-              "count": 19
-            },
-            {
               "label": "Solidariedade",
-              "count": 6
+              "count": 2
             },
             {
-              "label": "Clima/chuva",
-              "count": 5
+              "label": "Ajuda",
+              "count": 2
+            },
+            {
+              "label": "Responsabilização",
+              "count": 1
             }
           ],
           "municipal_evidence": "nenhuma",
           "formato": "longo"
         },
         {
-          "video_id": "tikggrKdDgA",
-          "n_comments": 0,
-          "total_likes": 0,
-          "first_comment": "",
-          "top_categories": [],
+          "video_id": "nCT9UUS94v0",
+          "n_comments": 7,
+          "total_likes": 6,
+          "first_comment": "23/12/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 5
+            },
+            {
+              "label": "Infraestrutura",
+              "count": 1
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 1
+            }
+          ],
           "municipal_evidence": "nenhuma",
           "formato": "short"
         }
@@ -23302,290 +23557,136 @@
       "all_samples": {
         "solidariedade_oracao_luto": [
           {
-            "text": "😂😂😂😂",
+            "text": "Cobre os rios e constrói ruas por cima cava o pé do barranco e constrói as casas o lixo joga pela janela do carro quando vê tá entupido os esgotos depois vem o jornal revista e TV dizendo que a chuva causa destruição sou eu você que causamos a destruição o leite o trigo o arroz a soja não dá na indústria não dá na terra e terra precisa de água que Deus de mais inteligência ao homem pra não colocar",
+            "likes": 1,
+            "score": 0.986,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
+          },
+          {
+            "text": "Este São Paulo não é lugar de. morar Cruz Credo",
+            "likes": 3,
+            "score": 0.977,
+            "date": "2026-12-22",
+            "video_id": "AGfOgMGUy_Q"
+          },
+          {
+            "text": "🤔",
             "likes": 0,
             "score": 0.974,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "date": "2026-12-24",
+            "video_id": "nCT9UUS94v0"
           },
           {
-            "text": "😮😮😮 🫣🫣🫣🫣",
+            "text": "😮",
             "likes": 1,
-            "score": 0.917,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "score": 0.974,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
           },
           {
-            "text": "Que alívio, não votei no Tarcísio.",
+            "text": "😢😢😢😢😢😢😢",
+            "likes": 1,
+            "score": 0.974,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
+          },
+          {
+            "text": "Paaaai amado 😢😢",
             "likes": 0,
-            "score": 0.891,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "score": 0.874,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
           },
           {
-            "text": "Nossa, São Paulo está insustentável",
-            "likes": 4,
-            "score": 0.824,
+            "text": "Por. Voce",
+            "likes": 1,
+            "score": 0.648,
             "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "São paulo acabou 😱😱😱😱😱😱😱😱😆",
-            "likes": 2,
-            "score": 0.708,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Exatamente",
-            "likes": 5,
-            "score": 0.559,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "video_id": "AGfOgMGUy_Q"
           }
         ],
         "ajuda_resgate_doacoes": [
           {
-            "text": "Pelo menos não tem banheiro trans nas ruas",
-            "likes": 4,
-            "score": 0.538,
+            "text": "Tarcínico fecal pedágio de Souza tá com seu coletinho de Cosplay de defesa cívil?",
+            "likes": 2,
+            "score": 0.876,
             "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "video_id": "AGfOgMGUy_Q"
+          },
+          {
+            "text": "O T continua rindo junto com os bostanaros nos Estados Unidos",
+            "likes": 0,
+            "score": 0.642,
+            "date": "2026-12-22",
+            "video_id": "AGfOgMGUy_Q"
           }
         ],
         "responsabilizacao_governanca": [
           {
-            "text": "@usuario A CULPA É TODOS OS QUE ELEGERAM O PIOR GOVERNADOR QUE SÃO PAULO JÁ TEVE. MERECEM.",
-            "likes": 3,
-            "score": 0.998,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "TADINHO DO TARCÍSIO, NÃO SABE O QUE FAZER 😞😞😞 ELE SERÁ ÓTIMO PRESIDENTE SIM, GALERA. SÓ SABE USAR O BONÉ DO MAGA 🧢🧢🧢 🇺🇸🇺🇸🇺🇸",
-            "likes": 5,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "FEZ POR MERECER AO ELEGER O GOVERNADOR QUE ELEGEU.",
-            "likes": 1,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Nunes denunciado pelo vice prefeito e Tarcísio só sabe instalar pedágio. Dupla de incompetentes. Acabaram com o Estado e a capital.",
-            "likes": 3,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "São Paulo nunca foi tão mal administrada, nunca teve governantes mais despreparados. Tarcínico e Nunes são respectivamente o pior governador e o pior prefeito da história de São Paulo.",
-            "likes": 3,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "ah pelo menos o prefeito e governador não falam todes.",
-            "likes": 7,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Temos que votar em políticos que pensem sobre as mudanças climáticas e as consequências que estamos sofrendo e continuaremos sofrendo.",
-            "likes": 3,
-            "score": 0.996,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Não perguntem ao tarcisio porque ele não sabe como resolver. Quem sabe o governo federal petista de alguma solução.",
-            "likes": 5,
-            "score": 0.996,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Cadê o presidente esse país não tem presidência? Já que fizeram o L vai lá e pede pra ele é muito simples",
+            "text": "Tem prefeito e cidadão essa cidade de São Paulo, além do esgoto Tietê",
             "likes": 0,
-            "score": 0.996,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Zero surpresa de um governo Bolsominion!",
-            "likes": 6,
-            "score": 0.994,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "E o pior governador que São Paulo já teve cortou verbas para as enchentes. OS PAULISTAS MERECEM POR TEREM VOTADO NELE.",
-            "likes": 3,
-            "score": 0.992,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Teu vice, o Alckmin é de direita???",
-            "likes": 2,
-            "score": 0.992,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "@usuario mas SP nao e administrado pelo PT ou partido de esquerda.Esta bom pra vc entao?!",
-            "likes": 0,
-            "score": 0.979,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "A solução vai ser não mostrar, aí ninguém vai reclamar. Onde o PT governa é assim, o povo boia quieto.",
-            "likes": 0,
-            "score": 0.956,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Parabéns aos eleitores da direita... A direita governa São Paulo há décadas",
-            "likes": 14,
-            "score": 0.872,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Confia na competência de gente escolhida pelo Nunes?",
-            "likes": 1,
-            "score": 0.843,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Tarcisio dizia privatiza que melhora 😂😂",
-            "likes": 4,
-            "score": 0.749,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "A gente nem precisa se dar ao trabalho de criticar o Tarcísio e o Nunes, a cidade fala por conta própria",
-            "likes": 22,
-            "score": 0.708,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "E a subprefeitura do Brás? Deveriam tomar providências c caçamba coletora e p descartes!",
-            "likes": 3,
-            "score": 0.647,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "score": 0.988,
+            "date": "2026-12-23",
+            "video_id": "AGfOgMGUy_Q"
           }
         ],
         "infraestrutura_ocupacao_risco": [
           {
-            "text": "E a subprefeitura do Brás? Deveriam tomar providências c caçamba coletora e p descartes!",
-            "likes": 3,
-            "score": 0.846,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "text": "Cobre os rios e constrói ruas por cima cava o pé do barranco e constrói as casas o lixo joga pela janela do carro quando vê tá entupido os esgotos depois vem o jornal revista e TV dizendo que a chuva causa destruição sou eu você que causamos a destruição o leite o trigo o arroz a soja não dá na indústria não dá na terra e terra precisa de água que Deus de mais inteligência ao homem pra não colocar",
+            "likes": 1,
+            "score": 0.998,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
+          },
+          {
+            "text": "Tem prefeito e cidadão essa cidade de São Paulo, além do esgoto Tietê",
+            "likes": 0,
+            "score": 0.98,
+            "date": "2026-12-23",
+            "video_id": "AGfOgMGUy_Q"
           }
         ],
         "clima_chuva_meio_ambiente": [
           {
-            "text": "Após enchentes, alagamentos e feitos da natureza naturalmente vai aparecer a sujeira. É limpar, recolher e seguir.",
+            "text": "Cobre os rios e constrói ruas por cima cava o pé do barranco e constrói as casas o lixo joga pela janela do carro quando vê tá entupido os esgotos depois vem o jornal revista e TV dizendo que a chuva causa destruição sou eu você que causamos a destruição o leite o trigo o arroz a soja não dá na indústria não dá na terra e terra precisa de água que Deus de mais inteligência ao homem pra não colocar",
             "likes": 1,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Tá explicado pq alaga tudo",
-            "likes": 1,
-            "score": 0.996,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Eu fui outro dia que estava chovendo , e fiquei impressionada como este povo é porco , por conta da chuva não tinha os camelôs nas ruas então as ruas estavam transitáveis , mas a sujeira era coisa de outro mundo . Parece que não passa nem caminhão de coleta lá .",
-            "likes": 0,
-            "score": 0.991,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "E o pior governador que São Paulo já teve cortou verbas para as enchentes. OS PAULISTAS MERECEM POR TEREM VOTADO NELE.",
-            "likes": 3,
-            "score": 0.985,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "uma VERGONHA o que estão fazendo com a MAIOR METRÓPOLE DA AMÉRICA LATINA",
-            "likes": 14,
-            "score": 0.982,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "score": 0.981,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
           }
         ],
-        "experiencia_pessoal_local": [
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [
           {
-            "text": "aqui na rua q moro fica desse jeito,os moradores de rua e os cracudo q rasgam os sacos e espalham tudo ai quando chove fica assim.centro de sp só tem cracudo",
-            "likes": 2,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "Eu fui outro dia que estava chovendo , e fiquei impressionada como este povo é porco , por conta da chuva não tinha os camelôs nas ruas então as ruas estavam transitáveis , mas a sujeira era coisa de outro mundo . Parece que não passa nem caminhão de coleta lá .",
-            "likes": 0,
+            "text": "Cobre os rios e constrói ruas por cima cava o pé do barranco e constrói as casas o lixo joga pela janela do carro quando vê tá entupido os esgotos depois vem o jornal revista e TV dizendo que a chuva causa destruição sou eu você que causamos a destruição o leite o trigo o arroz a soja não dá na indústria não dá na terra e terra precisa de água que Deus de mais inteligência ao homem pra não colocar",
+            "likes": 1,
             "score": 0.995,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
+          },
+          {
+            "text": "Tarcínico fecal pedágio de Souza tá com seu coletinho de Cosplay de defesa cívil?",
+            "likes": 2,
+            "score": 0.977,
             "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "video_id": "AGfOgMGUy_Q"
           }
         ],
-        "alerta_prevencao_cobranca": [],
         "critica_midia_informacao": [
           {
-            "text": "@usuario O pior é que e verdade.....",
+            "text": "Novela agora",
             "likes": 1,
-            "score": 0.997,
+            "score": 0.975,
             "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "video_id": "AGfOgMGUy_Q"
           },
           {
-            "text": "Sério? Não sabia dessa. Se for verdade é mais um absurdo.",
+            "text": "Cobre os rios e constrói ruas por cima cava o pé do barranco e constrói as casas o lixo joga pela janela do carro quando vê tá entupido os esgotos depois vem o jornal revista e TV dizendo que a chuva causa destruição sou eu você que causamos a destruição o leite o trigo o arroz a soja não dá na indústria não dá na terra e terra precisa de água que Deus de mais inteligência ao homem pra não colocar",
             "likes": 1,
-            "score": 0.997,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "@usuario Na cara não 😂",
-            "likes": 0,
-            "score": 0.97,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "@usuario tinha esquecido isso... nem paulista ele é...",
-            "likes": 0,
-            "score": 0.922,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
-          },
-          {
-            "text": "@usuario Nem de SP vc é cururu",
-            "likes": 0,
-            "score": 0.79,
-            "date": "2026-12-22",
-            "video_id": "TTKuy8afd8Y"
+            "score": 0.885,
+            "date": "2026-12-23",
+            "video_id": "nCT9UUS94v0"
           }
         ]
       },
@@ -23599,7 +23700,7 @@
           "at": "2026-12-22T16:17:17Z"
         }
       ],
-      "n_comments_valid": 58,
+      "n_comments_valid": 59,
       "videos_with_valid_comments": [
         "83aAo_oeNmw",
         "AGfOgMGUy_Q",
@@ -23611,13 +23712,13 @@
       "alert_closed_at": "2026-12-23T12:57:48Z",
       "alert_transitions": [],
       "collection_health": {
-        "status": "error",
+        "status": "ok",
         "silence_type": null,
-        "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 3
+        "last_error": null,
+        "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-22T22:41:22Z",
-      "next_collection_at": "2026-12-24T12:57:48Z",
+      "last_collection_at": "2026-12-25T12:55:18Z",
+      "next_collection_at": "2026-12-26T12:55:18Z",
       "window_finalized_at": null,
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
@@ -24055,7 +24156,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 3
+        "consecutive_failures": 4
       },
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-24T12:57:48Z",
@@ -24769,17 +24870,19 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 175,
+      "n_comments_valid": 208,
       "videos_with_valid_comments": [
         "83aAo_oeNmw",
         "8b0K1BVPyqY",
         "AGfOgMGUy_Q",
         "Bo21yk0M-6c",
         "INHSCrDfMbE",
+        "Nnp_59cJgfE",
         "O3kMWrqNpAY",
         "Pq9G0F4j4ZU",
         "TTKuy8afd8Y",
         "tnt5SVOJR78",
+        "u2aBnAdVElE",
         "uanVK0q90g0",
         "uzXV29FyUhs"
       ],
@@ -24790,7 +24893,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 5
+        "consecutive_failures": 6
       },
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-23T18:57:48Z",
@@ -24803,13 +24906,14 @@
       "n_videos_municipais": 7,
       "n_videos_verificados": 9,
       "n_comments_municipais": 70,
-      "n_comments_valid_municipal": 162,
+      "n_comments_valid_municipal": 165,
       "videos_with_valid_comments_municipal": [
         "83aAo_oeNmw",
         "Bo21yk0M-6c",
         "O3kMWrqNpAY",
         "TTKuy8afd8Y",
         "tnt5SVOJR78",
+        "u2aBnAdVElE",
         "uanVK0q90g0",
         "uzXV29FyUhs"
       ],
