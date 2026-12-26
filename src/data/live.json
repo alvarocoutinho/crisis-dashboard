@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:23:46Z",
+  "generated_at": "2026-12-26T04:01:53Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -15,13 +15,13 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 1,
+      "n_comments": 2,
+      "n_videos": 3,
       "unlabeled": 0,
       "unlabeled_pct": 0.0,
       "date_range": [
-        "",
-        ""
+        "2026-12-25",
+        "2026-12-25"
       ],
       "distribution": [
         {
@@ -63,8 +63,8 @@
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
+          "count": 2,
+          "pct": 100.0
         },
         {
           "key": "critica_midia_informacao",
@@ -73,8 +73,41 @@
           "pct": 0.0
         }
       ],
-      "timeline": [],
+      "timeline": [
+        {
+          "date": "25/12/26",
+          "count": 2
+        }
+      ],
       "videos": [
+        {
+          "video_id": "4plzyqykC2M",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "25/12/2026",
+          "top_categories": [
+            {
+              "label": "Alerta",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "titulo+descricao",
+          "formato": "short"
+        },
+        {
+          "video_id": "KYzJKnd99Wo",
+          "n_comments": 1,
+          "total_likes": 0,
+          "first_comment": "25/12/2026",
+          "top_categories": [
+            {
+              "label": "Alerta",
+              "count": 1
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
+        },
         {
           "video_id": "x71Q5IG0WsI",
           "n_comments": 0,
@@ -92,7 +125,22 @@
         "infraestrutura_ocupacao_risco": [],
         "clima_chuva_meio_ambiente": [],
         "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
+        "alerta_prevencao_cobranca": [
+          {
+            "text": "Você passou o Natal sem luz aí na sua cidade? Conte nos comentários. Em emergência: 190 e 193.",
+            "likes": 0,
+            "score": 0.999,
+            "date": "2026-12-25",
+            "video_id": "KYzJKnd99Wo"
+          },
+          {
+            "text": "Você passou o Natal sem luz aí na sua cidade? Conte nos comentários. Em emergência: 190 e 193.",
+            "likes": 0,
+            "score": 0.999,
+            "date": "2026-12-25",
+            "video_id": "4plzyqykC2M"
+          }
+        ],
         "critica_midia_informacao": []
       },
       "academic_studies": [],
@@ -110,8 +158,11 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
+      "n_comments_valid": 2,
+      "videos_with_valid_comments": [
+        "4plzyqykC2M",
+        "KYzJKnd99Wo"
+      ],
       "alert_opened_at": "2026-12-23T23:42:08Z",
       "alert_closed_at": null,
       "alert_transitions": [
@@ -122,23 +173,27 @@
         }
       ],
       "collection_health": {
-        "status": "silent",
-        "silence_type": "videos_without_comments",
+        "status": "ok",
+        "silence_type": null,
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2026-12-25T12:55:18Z",
-      "next_collection_at": "2026-12-26T00:55:18Z",
+      "last_collection_at": "2026-12-26T04:01:21Z",
+      "next_collection_at": "2026-12-26T16:01:21Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
-        "short": 1
+        "short": 2,
+        "longo": 1
       },
-      "n_videos_municipais": 1,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
+      "n_videos_municipais": 3,
+      "n_videos_verificados": 3,
+      "n_comments_municipais": 2,
+      "n_comments_valid_municipal": 2,
+      "videos_with_valid_comments_municipal": [
+        "4plzyqykC2M",
+        "KYzJKnd99Wo"
+      ],
       "flag_reassessment": null
     },
     {
@@ -647,7 +702,7 @@
       "last_collection_at": "2026-12-25T22:22:46Z",
       "next_collection_at": "2026-12-26T10:22:46Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
+      "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 1
       },
@@ -1117,7 +1172,7 @@
       "last_collection_at": "2026-12-25T22:22:46Z",
       "next_collection_at": "2026-12-26T10:22:46Z",
       "window_finalized_at": null,
-      "counters_integrity": "ok",
+      "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "short": 5,
         "longo": 1,
@@ -18717,7 +18772,7 @@
       },
       "last_collection_at": "2026-12-19T03:23:56Z",
       "next_collection_at": "2026-12-20T22:37:17Z",
-      "window_finalized_at": null,
+      "window_finalized_at": "2026-12-25T22:22:46Z",
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "longo": 6,
@@ -24282,10 +24337,11 @@
           "at": "2026-12-22T16:17:22Z"
         }
       ],
-      "n_comments_valid": 122,
+      "n_comments_valid": 156,
       "videos_with_valid_comments": [
         "83aAo_oeNmw",
         "AGfOgMGUy_Q",
+        "GkdYBwD0jlk",
         "INHSCrDfMbE",
         "TTKuy8afd8Y",
         "nCT9UUS94v0",
@@ -24298,7 +24354,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 5
+        "consecutive_failures": 6
       },
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-24T12:57:48Z",
@@ -25041,7 +25097,7 @@
       },
       "last_collection_at": "2026-12-22T22:41:22Z",
       "next_collection_at": "2026-12-23T18:57:48Z",
-      "window_finalized_at": null,
+      "window_finalized_at": "2026-12-25T22:22:46Z",
       "counters_integrity": "inflated_pre_v0.3",
       "videos_por_formato": {
         "longo": 4,
@@ -25833,8 +25889,9 @@
           "at": "2026-12-22T18:14:49Z"
         }
       ],
-      "n_comments_valid": 105,
+      "n_comments_valid": 116,
       "videos_with_valid_comments": [
+        "83aAo_oeNmw",
         "AGfOgMGUy_Q",
         "INHSCrDfMbE",
         "TTKuy8afd8Y",
@@ -25847,7 +25904,7 @@
         "status": "error",
         "silence_type": null,
         "last_error": "youtube=ok;comments=api_error",
-        "consecutive_failures": 1
+        "consecutive_failures": 2
       },
       "last_collection_at": "2026-12-24T13:01:54Z",
       "next_collection_at": "2026-12-25T13:01:54Z",
