@@ -1,192 +1,17 @@
 {
   "schema_version": "0.2",
   "pipeline_version": "0.3.3",
-  "last_run_at": "2027-01-01T04:52:03Z",
+  "last_run_at": "2027-01-01T14:18:04Z",
   "last_run_status": "success",
-  "last_run_duration_seconds": 8,
-  "last_cemaden_check_at": "2027-01-01T04:52:03Z",
+  "last_run_duration_seconds": 10,
+  "last_cemaden_check_at": "2027-01-01T14:18:04Z",
   "youtube_quota": {
-    "used_today": 30,
-    "reset_at": "2027-01-01T08:00:00Z",
-    "day": "2026-12-31",
-    "searches_today": 20
+    "used_today": 6,
+    "reset_at": "2027-01-02T08:00:00Z",
+    "day": "2027-01-01",
+    "searches_today": 4
   },
   "active_alerts": {
-    "cemaden_rs_4068": {
-      "codibge": "4315305",
-      "municipio": "Quaraí",
-      "uf": "RS",
-      "nivel_atual": "Alto",
-      "priority_tier": "alto",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-23T23:42:08Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-24T04:24:15Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-23T23:42:08Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [
-        {
-          "from": "Moderado",
-          "to": "Alto",
-          "at": "2026-12-25T12:55:18Z"
-        },
-        {
-          "from": "Alto",
-          "to": "Muito Alto",
-          "at": "2026-12-26T12:14:08Z"
-        },
-        {
-          "from": "Muito Alto",
-          "to": "Alto",
-          "at": "2026-12-28T15:17:26Z"
-        }
-      ],
-      "videos_collected": [
-        "1mmmjZDKrUQ",
-        "3DpjixxEBpY",
-        "4plzyqykC2M",
-        "HPW_mNh-8Fc",
-        "KYzJKnd99Wo",
-        "SMAo55a4GW8",
-        "bucIeqRBZp4",
-        "f1zzJjmf2Ys",
-        "x71Q5IG0WsI"
-      ],
-      "n_videos_aderentes": 9,
-      "n_comments_valid": 8,
-      "videos_with_valid_comments": [
-        "1mmmjZDKrUQ",
-        "4plzyqykC2M",
-        "HPW_mNh-8Fc",
-        "KYzJKnd99Wo",
-        "bucIeqRBZp4",
-        "f1zzJjmf2Ys"
-      ],
-      "last_new_data_at": "2026-12-27T12:27:42Z",
-      "last_new_comment_at": "2026-12-27T12:27:42Z",
-      "last_collection_at": "2026-12-27T12:27:42Z",
-      "next_collection_at": "2026-12-28T00:27:42Z",
-      "video_evidence": {
-        "x71Q5IG0WsI": "descricao",
-        "KYzJKnd99Wo": "descricao",
-        "4plzyqykC2M": "titulo+descricao",
-        "3DpjixxEBpY": "titulo+descricao",
-        "1mmmjZDKrUQ": "titulo+descricao",
-        "bucIeqRBZp4": "titulo+descricao",
-        "f1zzJjmf2Ys": "descricao",
-        "HPW_mNh-8Fc": "descricao",
-        "SMAo55a4GW8": "titulo+descricao"
-      },
-      "n_videos_municipais": 9,
-      "n_comments_valid_municipal": 8,
-      "videos_with_valid_comments_municipal": [
-        "1mmmjZDKrUQ",
-        "4plzyqykC2M",
-        "HPW_mNh-8Fc",
-        "KYzJKnd99Wo",
-        "bucIeqRBZp4",
-        "f1zzJjmf2Ys"
-      ],
-      "video_format": {
-        "x71Q5IG0WsI": "short",
-        "KYzJKnd99Wo": "longo",
-        "4plzyqykC2M": "short",
-        "3DpjixxEBpY": "longo",
-        "1mmmjZDKrUQ": "short",
-        "bucIeqRBZp4": "longo",
-        "f1zzJjmf2Ys": "short",
-        "HPW_mNh-8Fc": "longo",
-        "SMAo55a4GW8": "short"
-      },
-      "last_attempt_at": "2026-12-27T12:27:42Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "valid_comments_by_video": {
-        "KYzJKnd99Wo": 1,
-        "4plzyqykC2M": 2,
-        "1mmmjZDKrUQ": 2,
-        "bucIeqRBZp4": 1,
-        "HPW_mNh-8Fc": 1,
-        "f1zzJjmf2Ys": 1
-      },
-      "window_finalized_at": "2026-12-27T12:27:42Z",
-      "window_finalized_reason": "final_sweep"
-    },
-    "cemaden_rs_4069": {
-      "codibge": "4306601",
-      "municipio": "Dom Pedrito",
-      "uf": "RS",
-      "nivel_atual": "Alto",
-      "priority_tier": "alto",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-25T08:52:51Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-26T21:16:48Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-25T08:52:51Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [
-        {
-          "from": "Moderado",
-          "to": "Alto",
-          "at": "2026-12-26T12:14:08Z"
-        }
-      ],
-      "videos_collected": [
-        "bucIeqRBZp4"
-      ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 1,
-      "videos_with_valid_comments": [
-        "bucIeqRBZp4"
-      ],
-      "last_new_data_at": "2026-12-26T21:16:48Z",
-      "last_new_comment_at": "2026-12-26T21:16:48Z",
-      "last_collection_at": "2026-12-29T01:25:28Z",
-      "next_collection_at": "2026-12-29T13:25:28Z",
-      "n_videos_municipais": 1,
-      "n_comments_valid_municipal": 1,
-      "videos_with_valid_comments_municipal": [
-        "bucIeqRBZp4"
-      ],
-      "last_attempt_at": "2026-12-29T01:25:28Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok",
-      "video_evidence": {
-        "bucIeqRBZp4": "descricao"
-      },
-      "video_format": {
-        "bucIeqRBZp4": "longo"
-      },
-      "valid_comments_by_video": {
-        "bucIeqRBZp4": 1
-      },
-      "window_finalized_at": "2026-12-29T01:25:28Z",
-      "window_finalized_reason": "final_sweep"
-    },
     "cemaden_rs_4070": {
       "codibge": "4300406",
       "municipio": "Alegrete",
@@ -207,7 +32,7 @@
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-25T09:51:59Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [
         {
@@ -265,87 +90,6 @@
       "window_finalized_at": "2026-12-29T01:25:28Z",
       "window_finalized_reason": "final_sweep"
     },
-    "cemaden_rs_4071": {
-      "codibge": "4316402",
-      "municipio": "Rosário do Sul",
-      "uf": "RS",
-      "nivel_atual": "Alto",
-      "priority_tier": "alto",
-      "flag": "acompanhamento",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-25T10:08:25Z"
-        },
-        {
-          "flag": "acompanhamento",
-          "at": "2026-12-25T22:22:46Z",
-          "criterio": "municipal_v0.3.2"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-25T10:08:25Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [
-        {
-          "from": "Moderado",
-          "to": "Alto",
-          "at": "2026-12-26T12:14:08Z"
-        }
-      ],
-      "videos_collected": [
-        "IgjrTrl2Ryg",
-        "T1RkOeUDsyc",
-        "pmfxWoTXn84",
-        "yFbY9t3FIhM"
-      ],
-      "n_videos_aderentes": 4,
-      "n_comments_valid": 15,
-      "videos_with_valid_comments": [
-        "IgjrTrl2Ryg",
-        "T1RkOeUDsyc",
-        "pmfxWoTXn84",
-        "yFbY9t3FIhM"
-      ],
-      "last_new_data_at": "2026-12-29T14:21:06Z",
-      "last_new_comment_at": "2026-12-29T14:21:06Z",
-      "last_collection_at": "2026-12-29T14:21:06Z",
-      "next_collection_at": "2026-12-30T02:21:06Z",
-      "video_evidence": {
-        "T1RkOeUDsyc": "descricao",
-        "pmfxWoTXn84": "descricao",
-        "IgjrTrl2Ryg": "descricao",
-        "yFbY9t3FIhM": "titulo+descricao"
-      },
-      "n_videos_municipais": 4,
-      "n_comments_valid_municipal": 15,
-      "videos_with_valid_comments_municipal": [
-        "IgjrTrl2Ryg",
-        "T1RkOeUDsyc",
-        "pmfxWoTXn84",
-        "yFbY9t3FIhM"
-      ],
-      "video_format": {
-        "T1RkOeUDsyc": "short",
-        "pmfxWoTXn84": "longo",
-        "IgjrTrl2Ryg": "longo",
-        "yFbY9t3FIhM": "longo"
-      },
-      "valid_comments_by_video": {
-        "T1RkOeUDsyc": 3,
-        "pmfxWoTXn84": 3,
-        "IgjrTrl2Ryg": 5,
-        "yFbY9t3FIhM": 4
-      },
-      "last_attempt_at": "2026-12-29T14:21:06Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "inflated_pre_v0.3",
-      "window_finalized_at": "2026-12-29T14:21:06Z",
-      "window_finalized_reason": "final_sweep"
-    },
     "cemaden_sc_4083": {
       "codibge": "4217808",
       "municipio": "Taió",
@@ -361,7 +105,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-27T21:26:09Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -398,7 +142,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-28T11:22:06Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -426,63 +170,87 @@
       "uf": "RS",
       "nivel_atual": "Alto",
       "priority_tier": "alto",
-      "flag": "alerta",
+      "flag": "acompanhamento",
       "flag_history": [
         {
           "flag": "alerta",
           "at": "2026-12-30T01:56:38Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2027-01-01T14:18:04Z",
+          "criterio": "municipal_v0.3.2"
         }
       ],
       "evento": "Risco Hidrológico",
       "opened_at": "2026-12-30T01:56:38Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [
-        "LSqFF0UFF5M"
+        "LSqFF0UFF5M",
+        "QmUVyEbCzwY"
       ],
-      "n_videos_aderentes": 1,
-      "n_comments_valid": 14,
+      "n_videos_aderentes": 2,
+      "n_comments_valid": 25,
       "videos_with_valid_comments": [
-        "LSqFF0UFF5M"
+        "LSqFF0UFF5M",
+        "QmUVyEbCzwY"
       ],
-      "last_new_data_at": "2026-12-31T13:45:21Z",
-      "last_new_comment_at": "2026-12-31T13:45:21Z",
-      "last_collection_at": "2026-12-31T13:45:21Z",
-      "next_collection_at": "2027-01-01T13:45:21Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-31T13:45:21Z",
+      "last_new_data_at": "2027-01-01T14:18:04Z",
+      "last_new_comment_at": "2027-01-01T14:18:04Z",
+      "last_collection_at": "2027-01-01T14:18:04Z",
+      "next_collection_at": "2027-01-02T02:18:04Z",
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 11,
+      "videos_with_valid_comments_municipal": [
+        "QmUVyEbCzwY"
+      ],
+      "last_attempt_at": "2027-01-01T14:18:04Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false,
       "counters_integrity": "ok",
       "video_evidence": {
-        "LSqFF0UFF5M": "nenhuma"
+        "LSqFF0UFF5M": "nenhuma",
+        "QmUVyEbCzwY": "descricao"
       },
       "video_format": {
-        "LSqFF0UFF5M": "longo"
+        "LSqFF0UFF5M": "longo",
+        "QmUVyEbCzwY": "short"
       },
       "seen_comment_hashes": [
         "0fc70ba71298",
         "1cbf15ccb759",
+        "1d99c73e5e4e",
         "2fc654db8db5",
         "38af01bb9353",
+        "39f128efe280",
+        "4e995d1cd0f2",
+        "54c620ad7006",
         "566f029503d7",
         "62f74c53b69e",
+        "6594ab258e30",
         "688ecd625f54",
+        "7aca1eb5154a",
         "814288449226",
+        "8458668f7d4d",
         "8fa63778976c",
+        "93acf9baedc8",
+        "9b2812128576",
+        "a7f4cf4e2595",
         "ae1e7aaa055e",
         "b093b7f627a4",
+        "b0cd16b3ebc3",
         "bb3457f9421c",
         "c3704e12bad1",
+        "cabee32550c2",
         "ff4ffc4c81ff",
         "ff55bc7ba48d"
       ],
       "valid_comments_by_video": {
-        "LSqFF0UFF5M": 14
+        "LSqFF0UFF5M": 14,
+        "QmUVyEbCzwY": 11
       }
     },
     "cemaden_pr_4100": {
@@ -500,7 +268,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-30T19:29:21Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -515,111 +283,6 @@
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
       "last_attempt_at": "2027-01-01T04:52:03Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sc_4101": {
-      "codibge": "4219358",
-      "municipio": "Vitor Meireles",
-      "uf": "SC",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-31T16:27:19Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-31T16:27:19Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-31T23:01:11Z",
-      "next_collection_at": "2027-01-01T23:01:11Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-31T23:01:11Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sc_4102": {
-      "codibge": "4209151",
-      "municipio": "José Boiteux",
-      "uf": "SC",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-31T16:33:43Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-31T16:33:43Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-31T23:01:11Z",
-      "next_collection_at": "2027-01-01T23:01:11Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-31T23:01:11Z",
-      "consecutive_failures": 0,
-      "last_error": null,
-      "legacy_unverified": false,
-      "counters_integrity": "ok"
-    },
-    "cemaden_sc_4103": {
-      "codibge": "4213708",
-      "municipio": "Pouso Redondo",
-      "uf": "SC",
-      "nivel_atual": "Moderado",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2026-12-31T19:02:49Z"
-        }
-      ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-31T19:02:49Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
-      "closed_at": null,
-      "transitions": [],
-      "videos_collected": [],
-      "n_videos_aderentes": 0,
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "last_new_data_at": null,
-      "last_new_comment_at": null,
-      "last_collection_at": "2026-12-31T23:01:11Z",
-      "next_collection_at": "2027-01-01T23:01:11Z",
-      "n_videos_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2026-12-31T23:01:11Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false,
@@ -640,7 +303,7 @@
       ],
       "evento": "Movimentos de Massa",
       "opened_at": "2026-12-31T19:22:46Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -660,9 +323,9 @@
       "legacy_unverified": false,
       "counters_integrity": "ok"
     },
-    "cemaden_sc_4105": {
-      "codibge": "4218608",
-      "municipio": "Trombudo Central",
+    "cemaden_sc_1": {
+      "codibge": "4219358",
+      "municipio": "Vitor Meireles",
       "uf": "SC",
       "nivel_atual": "Moderado",
       "priority_tier": "moderado",
@@ -670,12 +333,12 @@
       "flag_history": [
         {
           "flag": "alerta",
-          "at": "2026-12-31T20:41:25Z"
+          "at": "2027-01-01T10:23:33Z"
         }
       ],
-      "evento": "Risco Hidrológico",
-      "opened_at": "2026-12-31T20:41:25Z",
-      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "evento": "Movimentos de Massa",
+      "opened_at": "2027-01-01T10:23:33Z",
+      "last_seen_open_at": "2027-01-01T14:18:04Z",
       "closed_at": null,
       "transitions": [],
       "videos_collected": [],
@@ -684,12 +347,12 @@
       "videos_with_valid_comments": [],
       "last_new_data_at": null,
       "last_new_comment_at": null,
-      "last_collection_at": "2027-01-01T04:52:03Z",
-      "next_collection_at": "2027-01-02T04:52:03Z",
+      "last_collection_at": "2027-01-01T14:18:04Z",
+      "next_collection_at": "2027-01-02T14:18:04Z",
       "n_videos_municipais": 0,
       "n_comments_valid_municipal": 0,
       "videos_with_valid_comments_municipal": [],
-      "last_attempt_at": "2027-01-01T04:52:03Z",
+      "last_attempt_at": "2027-01-01T14:18:04Z",
       "consecutive_failures": 0,
       "last_error": null,
       "legacy_unverified": false
@@ -5274,6 +4937,262 @@
       "legacy_unverified": false,
       "counters_integrity": "inflated_pre_v0.3",
       "window_finalized_at": "2026-12-31T13:45:21Z",
+      "window_finalized_reason": "final_sweep"
+    },
+    "cemaden_rs_4068": {
+      "codibge": "4315305",
+      "municipio": "Quaraí",
+      "uf": "RS",
+      "nivel_atual": "Alto",
+      "priority_tier": "alto",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-23T23:42:08Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-24T04:24:15Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-23T23:42:08Z",
+      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "closed_at": "2027-01-01T14:18:04Z",
+      "transitions": [
+        {
+          "from": "Moderado",
+          "to": "Alto",
+          "at": "2026-12-25T12:55:18Z"
+        },
+        {
+          "from": "Alto",
+          "to": "Muito Alto",
+          "at": "2026-12-26T12:14:08Z"
+        },
+        {
+          "from": "Muito Alto",
+          "to": "Alto",
+          "at": "2026-12-28T15:17:26Z"
+        }
+      ],
+      "videos_collected": [
+        "1mmmjZDKrUQ",
+        "3DpjixxEBpY",
+        "4plzyqykC2M",
+        "HPW_mNh-8Fc",
+        "KYzJKnd99Wo",
+        "SMAo55a4GW8",
+        "bucIeqRBZp4",
+        "f1zzJjmf2Ys",
+        "x71Q5IG0WsI"
+      ],
+      "n_videos_aderentes": 9,
+      "n_comments_valid": 8,
+      "videos_with_valid_comments": [
+        "1mmmjZDKrUQ",
+        "4plzyqykC2M",
+        "HPW_mNh-8Fc",
+        "KYzJKnd99Wo",
+        "bucIeqRBZp4",
+        "f1zzJjmf2Ys"
+      ],
+      "last_new_data_at": "2026-12-27T12:27:42Z",
+      "last_new_comment_at": "2026-12-27T12:27:42Z",
+      "last_collection_at": "2026-12-27T12:27:42Z",
+      "next_collection_at": "2027-01-02T02:18:04Z",
+      "video_evidence": {
+        "x71Q5IG0WsI": "descricao",
+        "KYzJKnd99Wo": "descricao",
+        "4plzyqykC2M": "titulo+descricao",
+        "3DpjixxEBpY": "titulo+descricao",
+        "1mmmjZDKrUQ": "titulo+descricao",
+        "bucIeqRBZp4": "titulo+descricao",
+        "f1zzJjmf2Ys": "descricao",
+        "HPW_mNh-8Fc": "descricao",
+        "SMAo55a4GW8": "titulo+descricao"
+      },
+      "n_videos_municipais": 9,
+      "n_comments_valid_municipal": 8,
+      "videos_with_valid_comments_municipal": [
+        "1mmmjZDKrUQ",
+        "4plzyqykC2M",
+        "HPW_mNh-8Fc",
+        "KYzJKnd99Wo",
+        "bucIeqRBZp4",
+        "f1zzJjmf2Ys"
+      ],
+      "video_format": {
+        "x71Q5IG0WsI": "short",
+        "KYzJKnd99Wo": "longo",
+        "4plzyqykC2M": "short",
+        "3DpjixxEBpY": "longo",
+        "1mmmjZDKrUQ": "short",
+        "bucIeqRBZp4": "longo",
+        "f1zzJjmf2Ys": "short",
+        "HPW_mNh-8Fc": "longo",
+        "SMAo55a4GW8": "short"
+      },
+      "last_attempt_at": "2026-12-27T12:27:42Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "valid_comments_by_video": {
+        "KYzJKnd99Wo": 1,
+        "4plzyqykC2M": 2,
+        "1mmmjZDKrUQ": 2,
+        "bucIeqRBZp4": 1,
+        "HPW_mNh-8Fc": 1,
+        "f1zzJjmf2Ys": 1
+      },
+      "window_finalized_at": "2026-12-27T12:27:42Z",
+      "window_finalized_reason": "final_sweep"
+    },
+    "cemaden_rs_4069": {
+      "codibge": "4306601",
+      "municipio": "Dom Pedrito",
+      "uf": "RS",
+      "nivel_atual": "Alto",
+      "priority_tier": "alto",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-25T08:52:51Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-26T21:16:48Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-25T08:52:51Z",
+      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "closed_at": "2027-01-01T14:18:04Z",
+      "transitions": [
+        {
+          "from": "Moderado",
+          "to": "Alto",
+          "at": "2026-12-26T12:14:08Z"
+        }
+      ],
+      "videos_collected": [
+        "bucIeqRBZp4"
+      ],
+      "n_videos_aderentes": 1,
+      "n_comments_valid": 1,
+      "videos_with_valid_comments": [
+        "bucIeqRBZp4"
+      ],
+      "last_new_data_at": "2026-12-26T21:16:48Z",
+      "last_new_comment_at": "2026-12-26T21:16:48Z",
+      "last_collection_at": "2026-12-29T01:25:28Z",
+      "next_collection_at": "2027-01-02T02:18:04Z",
+      "n_videos_municipais": 1,
+      "n_comments_valid_municipal": 1,
+      "videos_with_valid_comments_municipal": [
+        "bucIeqRBZp4"
+      ],
+      "last_attempt_at": "2026-12-29T01:25:28Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "ok",
+      "video_evidence": {
+        "bucIeqRBZp4": "descricao"
+      },
+      "video_format": {
+        "bucIeqRBZp4": "longo"
+      },
+      "valid_comments_by_video": {
+        "bucIeqRBZp4": 1
+      },
+      "window_finalized_at": "2026-12-29T01:25:28Z",
+      "window_finalized_reason": "final_sweep"
+    },
+    "cemaden_rs_4071": {
+      "codibge": "4316402",
+      "municipio": "Rosário do Sul",
+      "uf": "RS",
+      "nivel_atual": "Alto",
+      "priority_tier": "alto",
+      "flag": "acompanhamento",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2026-12-25T10:08:25Z"
+        },
+        {
+          "flag": "acompanhamento",
+          "at": "2026-12-25T22:22:46Z",
+          "criterio": "municipal_v0.3.2"
+        }
+      ],
+      "evento": "Risco Hidrológico",
+      "opened_at": "2026-12-25T10:08:25Z",
+      "last_seen_open_at": "2027-01-01T04:52:03Z",
+      "closed_at": "2027-01-01T14:18:04Z",
+      "transitions": [
+        {
+          "from": "Moderado",
+          "to": "Alto",
+          "at": "2026-12-26T12:14:08Z"
+        }
+      ],
+      "videos_collected": [
+        "IgjrTrl2Ryg",
+        "T1RkOeUDsyc",
+        "pmfxWoTXn84",
+        "yFbY9t3FIhM"
+      ],
+      "n_videos_aderentes": 4,
+      "n_comments_valid": 15,
+      "videos_with_valid_comments": [
+        "IgjrTrl2Ryg",
+        "T1RkOeUDsyc",
+        "pmfxWoTXn84",
+        "yFbY9t3FIhM"
+      ],
+      "last_new_data_at": "2026-12-29T14:21:06Z",
+      "last_new_comment_at": "2026-12-29T14:21:06Z",
+      "last_collection_at": "2026-12-29T14:21:06Z",
+      "next_collection_at": "2027-01-02T02:18:04Z",
+      "video_evidence": {
+        "T1RkOeUDsyc": "descricao",
+        "pmfxWoTXn84": "descricao",
+        "IgjrTrl2Ryg": "descricao",
+        "yFbY9t3FIhM": "titulo+descricao"
+      },
+      "n_videos_municipais": 4,
+      "n_comments_valid_municipal": 15,
+      "videos_with_valid_comments_municipal": [
+        "IgjrTrl2Ryg",
+        "T1RkOeUDsyc",
+        "pmfxWoTXn84",
+        "yFbY9t3FIhM"
+      ],
+      "video_format": {
+        "T1RkOeUDsyc": "short",
+        "pmfxWoTXn84": "longo",
+        "IgjrTrl2Ryg": "longo",
+        "yFbY9t3FIhM": "longo"
+      },
+      "valid_comments_by_video": {
+        "T1RkOeUDsyc": 3,
+        "pmfxWoTXn84": 3,
+        "IgjrTrl2Ryg": 5,
+        "yFbY9t3FIhM": 4
+      },
+      "last_attempt_at": "2026-12-29T14:21:06Z",
+      "consecutive_failures": 0,
+      "last_error": null,
+      "legacy_unverified": false,
+      "counters_integrity": "inflated_pre_v0.3",
+      "window_finalized_at": "2026-12-29T14:21:06Z",
       "window_finalized_reason": "final_sweep"
     }
   },
