@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:06:16Z",
+  "generated_at": "2027-01-02T04:20:49Z",
   "pipeline_version": "0.3.3",
   "pilot_mode": true,
   "dry_run": false,
@@ -464,10 +464,10 @@
       "lat": null,
       "lon": null,
       "regime": "prospective_live",
-      "n_comments": 12,
-      "n_videos": 1,
-      "unlabeled": 1,
-      "unlabeled_pct": 8.3,
+      "n_comments": 35,
+      "n_videos": 3,
+      "unlabeled": 4,
+      "unlabeled_pct": 11.4,
       "date_range": [
         "2026-12-31",
         "2027-01-01"
@@ -476,8 +476,8 @@
         {
           "key": "solidariedade_oracao_luto",
           "label": "Solidariedade / oração / luto",
-          "count": 9,
-          "pct": 75.0
+          "count": 19,
+          "pct": 54.3
         },
         {
           "key": "ajuda_resgate_doacoes",
@@ -494,26 +494,26 @@
         {
           "key": "infraestrutura_ocupacao_risco",
           "label": "Infraestrutura / ocupação de risco",
-          "count": 1,
-          "pct": 8.3
+          "count": 4,
+          "pct": 11.4
         },
         {
           "key": "clima_chuva_meio_ambiente",
           "label": "Clima / chuva / meio ambiente",
-          "count": 2,
-          "pct": 16.7
+          "count": 9,
+          "pct": 25.7
         },
         {
           "key": "experiencia_pessoal_local",
           "label": "Experiência pessoal / local",
-          "count": 1,
-          "pct": 8.3
+          "count": 8,
+          "pct": 22.9
         },
         {
           "key": "alerta_prevencao_cobranca",
           "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
+          "count": 1,
+          "pct": 2.9
         },
         {
           "key": "critica_midia_informacao",
@@ -525,18 +525,40 @@
       "timeline": [
         {
           "date": "01/01/27",
-          "count": 4
+          "count": 10
         },
         {
           "date": "31/12/26",
-          "count": 8
+          "count": 25
         }
       ],
       "videos": [
         {
+          "video_id": "L8uA4-8P6zU",
+          "n_comments": 19,
+          "total_likes": 19,
+          "first_comment": "31/12/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 7
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 5
+            },
+            {
+              "label": "Experiência",
+              "count": 5
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
+        },
+        {
           "video_id": "QmUVyEbCzwY",
           "n_comments": 12,
-          "total_likes": 18,
+          "total_likes": 21,
           "first_comment": "31/12/2026",
           "top_categories": [
             {
@@ -554,10 +576,39 @@
           ],
           "municipal_evidence": "descricao",
           "formato": "short"
+        },
+        {
+          "video_id": "4UfnRQhGJis",
+          "n_comments": 4,
+          "total_likes": 1,
+          "first_comment": "31/12/2026",
+          "top_categories": [
+            {
+              "label": "Solidariedade",
+              "count": 3
+            },
+            {
+              "label": "Clima/chuva",
+              "count": 2
+            },
+            {
+              "label": "Experiência",
+              "count": 2
+            }
+          ],
+          "municipal_evidence": "descricao",
+          "formato": "longo"
         }
       ],
       "all_samples": {
         "solidariedade_oracao_luto": [
+          {
+            "text": "@usuario​Faz todo sentido essa leitura. Os sistemas ganham energia perto do Paraguai e do oeste do Paraná porque pegam de frente o corredor de umidade quente (rios voadores) descendo da Amazônia — e é aí que o relevo e o choque com o ar frio definem onde a tempestade descarrega mais força.",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
           {
             "text": "Jesus ! Entramos no shoping e o mundo desabou ! 😮😢",
             "likes": 5,
@@ -566,11 +617,32 @@
             "video_id": "QmUVyEbCzwY"
           },
           {
-            "text": "Meu Deus do céu que Deus nos proteja e tenha misericórdia de nós 😢😢😢😢😢",
+            "text": "Meu Deus,tenha Misericórdia do Povo RS...",
             "likes": 1,
+            "score": 0.995,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Meu Deus do céu que Deus nos proteja e tenha misericórdia de nós 😢😢😢😢😢",
+            "likes": 2,
             "score": 0.994,
             "date": "2026-12-31",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "MEUS SENTIMENTOS.",
+            "likes": 0,
+            "score": 0.993,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Que pena! Ninguém merece!",
+            "likes": 1,
+            "score": 0.991,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
           },
           {
             "text": "amém",
@@ -594,11 +666,32 @@
             "video_id": "QmUVyEbCzwY"
           },
           {
+            "text": "🥱🥱🥱",
+            "likes": 2,
+            "score": 0.974,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
             "text": "😢",
             "likes": 1,
             "score": 0.974,
             "date": "2026-12-31",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "Vento assim não vem do nada! Fiz um vídeo rapidinho aqui no perfil mostrando no mapa de onde veio toda essa força do vento. Alguém da região sentiu o tempo virar do nada?",
+            "likes": 1,
+            "score": 0.971,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
+          },
+          {
+            "text": "@usuario​\"tima análise da dinâmica regional. A bacia do Prata/Sul realmente forma um dos corredores mais propícios a tempestades severas — e o bloqueio atmosférico no Sudeste acaba drenando a força das frentes antes de chegarem ao RJ e a SP. O ponto que mais chama atenção agora é justamente a persistência desses bloqueios: a frente consegue aliviar a capital por alguns dias, mas não tem força para",
+            "likes": 0,
+            "score": 0.968,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
           },
           {
             "text": "Ói 😅😮😊",
@@ -608,11 +701,25 @@
             "video_id": "QmUVyEbCzwY"
           },
           {
+            "text": "Eles estáo mais perto de onde pega força. Foz do Iguaçu levanta os temporais lá no Paraguai mas é em Foz e região, até cascavel que vai derrubando tudo. Rio grande do Sul idem....aqui no nosso litoral muita tempestade se forma, mas geralmente vai pegar ou formar o tornado, nas cidades próximas, não litorâneas.",
+            "likes": 1,
+            "score": 0.962,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
             "text": "Sou do Rio Grande do Sul moro em Porto Alegre rio Grande do Sul que Deus nus proteja dê tudo que ruim",
-            "likes": 2,
+            "likes": 4,
             "score": 0.901,
             "date": "2026-12-31",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "@usuario​O HAARP estuda a ionosfera lá em cima — ele não tem energia para gerar frentes frias ou vendavais aqui embaixo. A força desse temporal vem da física da atmosfera mesmo: choque entre ar quente e frio com umidade vindo da Amazônia. No vídeo rapidinho aqui do perfil mostro esse mapa!",
+            "likes": 0,
+            "score": 0.897,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
           },
           {
             "text": "😂😂😂😂 sofre mais 😂😂😂😂",
@@ -620,20 +727,62 @@
             "score": 0.858,
             "date": "2027-01-01",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "É Harrp",
+            "likes": 0,
+            "score": 0.73,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
           }
         ],
         "ajuda_resgate_doacoes": [],
         "responsabilizacao_governanca": [],
         "infraestrutura_ocupacao_risco": [
           {
+            "text": "... e essas tormentas, só estão devastando no Sul do país. Claro que atinge São Paulo, Minas, Mato Grosso, Goiás e Rio também, mas é incrível, depois de alguns kilómetros ao atravessar o Paraná, elas se dissipam, ficam mais leves e menos destruidoras. A população sulista tem que se adaptar a esta nova realidade climática, provocada pela destruição do mundo pelo produtivismo, principalmente o capit",
+            "likes": 7,
+            "score": 0.997,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
             "text": "Sou do Rio Grande do Sul moro em Porto Alegre rio Grande do Sul que Deus nus proteja dê tudo que ruim",
-            "likes": 2,
+            "likes": 4,
             "score": 0.997,
             "date": "2026-12-31",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "Eles estáo mais perto de onde pega força. Foz do Iguaçu levanta os temporais lá no Paraguai mas é em Foz e região, até cascavel que vai derrubando tudo. Rio grande do Sul idem....aqui no nosso litoral muita tempestade se forma, mas geralmente vai pegar ou formar o tornado, nas cidades próximas, não litorâneas.",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "@usuario​\"tima análise da dinâmica regional. A bacia do Prata/Sul realmente forma um dos corredores mais propícios a tempestades severas — e o bloqueio atmosférico no Sudeste acaba drenando a força das frentes antes de chegarem ao RJ e a SP. O ponto que mais chama atenção agora é justamente a persistência desses bloqueios: a frente consegue aliviar a capital por alguns dias, mas não tem força para",
+            "likes": 0,
+            "score": 0.994,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
           }
         ],
         "clima_chuva_meio_ambiente": [
+          {
+            "text": "E não tem nada a ver com capitalismo, pra deixar bem claro. O clima é o mesmo independente da estrutura governamental, uma coisa não tem nada a ver com a outra.",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "É ESSAS ARVORES PODRES NA BEIRA DA CALÇADA DAAAAAAAA NISSO TRAJEDIAS. TEMMMMMM QUE SER PODADASSSSSSSSSS.,POA RS",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
+          },
           {
             "text": "Não entendo o ser que se diz humano, estar curtindo com fogos e gritaria, quando seus irmãos estão passando por essa tragédia.",
             "likes": 2,
@@ -642,23 +791,115 @@
             "video_id": "QmUVyEbCzwY"
           },
           {
+            "text": "@usuario​O HAARP estuda a ionosfera lá em cima — ele não tem energia para gerar frentes frias ou vendavais aqui embaixo. A força desse temporal vem da física da atmosfera mesmo: choque entre ar quente e frio com umidade vindo da Amazônia. No vídeo rapidinho aqui do perfil mostro esse mapa!",
+            "likes": 0,
+            "score": 0.977,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
+          },
+          {
+            "text": "Sou d Cachoeira do Sul, 😞a morte dessa Sr comoveu a cidade, aqui não é comum temporal com mortes... Deixou 3 meninas ...",
+            "likes": 0,
+            "score": 0.976,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
             "text": "Pq esses temporais e tormentas não acontecem na Bahia mas tem que ser no sul 😢😢😢😢😢nós não fizemos o L",
             "likes": 0,
             "score": 0.959,
             "date": "2027-01-01",
             "video_id": "QmUVyEbCzwY"
+          },
+          {
+            "text": "@usuario Quando a tempestade chegar, ela vai ser bem significativa. A primeira tempestade grande após o fim do bloqueio, geralmente tem potencial pra ser a mais intensa ou a com maior volume de todo o verão.",
+            "likes": 2,
+            "score": 0.879,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Eles estáo mais perto de onde pega força. Foz do Iguaçu levanta os temporais lá no Paraguai mas é em Foz e região, até cascavel que vai derrubando tudo. Rio grande do Sul idem....aqui no nosso litoral muita tempestade se forma, mas geralmente vai pegar ou formar o tornado, nas cidades próximas, não litorâneas.",
+            "likes": 1,
+            "score": 0.611,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Já não aguento mais esses desastres naturais.",
+            "likes": 1,
+            "score": 0.567,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
           }
         ],
         "experiencia_pessoal_local": [
           {
-            "text": "Sou do Rio Grande do Sul moro em Porto Alegre rio Grande do Sul que Deus nus proteja dê tudo que ruim",
+            "text": "​Boa leitura: o Sul concentra cisalhamento e umidade com mais frequência, mas o mesmo tabuleiro de fundo muda o sinal noutras regiões — bloqueio e recordes de calor em SP/RJ e seca severa/reservatórios no Norte e Nordeste. Tenho Shorts curtos aqui no perfil mostrando esse contraste pelo Brasil.",
+            "likes": 0,
+            "score": 0.998,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Amigo. O Sul do País tem uma das combinações atmosféricas mais favoráveis do planeta pra esse tipo de tempestade. Elas literalmente Nascem aí e atingem a sua intensidade máxima aí. Até chegar no sudeste, já estão enfraquecidas. Isso é ciência. Não é a \"Destruição do mundo\", é cíclico, acontece todo ano. Em alguns anos é mais forte e em outros, mais fraco. Sem contar que o RJ teve bloqueio atmosfér",
             "likes": 2,
+            "score": 0.998,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Temperatura alta em dezembro não é só 'verão forte': tem uma tampa de ar seco segurando o calor em cima de SP! Fiz um vídeo rapidinho aqui no perfil mostrando os gráficos do INMET. Como tá a sensação aí hoje?",
+            "likes": 1,
+            "score": 0.996,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "@usuario​O HAARP estuda a ionosfera lá em cima — ele não tem energia para gerar frentes frias ou vendavais aqui embaixo. A força desse temporal vem da física da atmosfera mesmo: choque entre ar quente e frio com umidade vindo da Amazônia. No vídeo rapidinho aqui do perfil mostro esse mapa!",
+            "likes": 0,
+            "score": 0.996,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
+          },
+          {
+            "text": "Eles estáo mais perto de onde pega força. Foz do Iguaçu levanta os temporais lá no Paraguai mas é em Foz e região, até cascavel que vai derrubando tudo. Rio grande do Sul idem....aqui no nosso litoral muita tempestade se forma, mas geralmente vai pegar ou formar o tornado, nas cidades próximas, não litorâneas.",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Vento assim não vem do nada! Fiz um vídeo rapidinho aqui no perfil mostrando no mapa de onde veio toda essa força do vento. Alguém da região sentiu o tempo virar do nada?",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-12-31",
+            "video_id": "4UfnRQhGJis"
+          },
+          {
+            "text": "Sou d Cachoeira do Sul, 😞a morte dessa Sr comoveu a cidade, aqui não é comum temporal com mortes... Deixou 3 meninas ...",
+            "likes": 0,
+            "score": 0.995,
+            "date": "2027-01-01",
+            "video_id": "L8uA4-8P6zU"
+          },
+          {
+            "text": "Sou do Rio Grande do Sul moro em Porto Alegre rio Grande do Sul que Deus nus proteja dê tudo que ruim",
+            "likes": 4,
             "score": 0.992,
             "date": "2026-12-31",
             "video_id": "QmUVyEbCzwY"
           }
         ],
-        "alerta_prevencao_cobranca": [],
+        "alerta_prevencao_cobranca": [
+          {
+            "text": "CLARO QUE FOI TORNADO E DOS GRANDES ,,,E MELHOR ALERTAR PREVINIR DO NAO MODER REMEDIAR DEPOIS .",
+            "likes": 1,
+            "score": 0.995,
+            "date": "2026-12-31",
+            "video_id": "L8uA4-8P6zU"
+          }
+        ],
         "critica_midia_informacao": []
       },
       "academic_studies": [],
@@ -676,8 +917,10 @@
           "criterio": "municipal_v0.3.2"
         }
       ],
-      "n_comments_valid": 25,
+      "n_comments_valid": 45,
       "videos_with_valid_comments": [
+        "4UfnRQhGJis",
+        "L8uA4-8P6zU",
         "LSqFF0UFF5M",
         "QmUVyEbCzwY"
       ],
@@ -690,18 +933,21 @@
         "last_error": null,
         "consecutive_failures": 0
       },
-      "last_collection_at": "2027-01-01T14:18:04Z",
-      "next_collection_at": "2027-01-02T02:18:04Z",
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-02T16:20:27Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {
+        "longo": 2,
         "short": 1
       },
-      "n_videos_municipais": 1,
-      "n_videos_verificados": 1,
-      "n_comments_municipais": 12,
-      "n_comments_valid_municipal": 11,
+      "n_videos_municipais": 3,
+      "n_videos_verificados": 3,
+      "n_comments_municipais": 35,
+      "n_comments_valid_municipal": 31,
       "videos_with_valid_comments_municipal": [
+        "4UfnRQhGJis",
+        "L8uA4-8P6zU",
         "QmUVyEbCzwY"
       ],
       "flag_reassessment": null
@@ -924,120 +1170,6 @@
       },
       "last_collection_at": "2027-01-01T14:18:04Z",
       "next_collection_at": "2027-01-02T14:18:04Z",
-      "window_finalized_at": null,
-      "counters_integrity": "ok",
-      "videos_por_formato": {},
-      "n_videos_municipais": 0,
-      "n_videos_verificados": 0,
-      "n_comments_municipais": 0,
-      "n_comments_valid_municipal": 0,
-      "videos_with_valid_comments_municipal": [],
-      "flag_reassessment": null
-    },
-    {
-      "id": "cemaden_sp_2",
-      "municipio": "Campinas",
-      "uf": "SP",
-      "tipo": "Risco Hidrológico",
-      "nivel": "Moderado",
-      "data_alerta": "01/01/2027",
-      "codibge": "3509502",
-      "lat": null,
-      "lon": null,
-      "regime": "prospective_live",
-      "n_comments": 0,
-      "n_videos": 0,
-      "unlabeled": 0,
-      "unlabeled_pct": 0.0,
-      "date_range": [
-        "",
-        ""
-      ],
-      "distribution": [
-        {
-          "key": "solidariedade_oracao_luto",
-          "label": "Solidariedade / oração / luto",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "ajuda_resgate_doacoes",
-          "label": "Ajuda / resgate / doações",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "responsabilizacao_governanca",
-          "label": "Responsabilização / governança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "infraestrutura_ocupacao_risco",
-          "label": "Infraestrutura / ocupação de risco",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "clima_chuva_meio_ambiente",
-          "label": "Clima / chuva / meio ambiente",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "experiencia_pessoal_local",
-          "label": "Experiência pessoal / local",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "alerta_prevencao_cobranca",
-          "label": "Alerta / prevenção / cobrança",
-          "count": 0,
-          "pct": 0.0
-        },
-        {
-          "key": "critica_midia_informacao",
-          "label": "Crítica à mídia / informação",
-          "count": 0,
-          "pct": 0.0
-        }
-      ],
-      "timeline": [],
-      "videos": [],
-      "all_samples": {
-        "solidariedade_oracao_luto": [],
-        "ajuda_resgate_doacoes": [],
-        "responsabilizacao_governanca": [],
-        "infraestrutura_ocupacao_risco": [],
-        "clima_chuva_meio_ambiente": [],
-        "experiencia_pessoal_local": [],
-        "alerta_prevencao_cobranca": [],
-        "critica_midia_informacao": []
-      },
-      "academic_studies": [],
-      "observation_status": "active",
-      "priority_tier": "moderado",
-      "flag": "alerta",
-      "flag_history": [
-        {
-          "flag": "alerta",
-          "at": "2027-01-01T16:34:50Z"
-        }
-      ],
-      "n_comments_valid": 0,
-      "videos_with_valid_comments": [],
-      "alert_opened_at": "2027-01-01T16:34:50Z",
-      "alert_closed_at": null,
-      "alert_transitions": [],
-      "collection_health": {
-        "status": "silent",
-        "silence_type": "no_videos_found",
-        "last_error": null,
-        "consecutive_failures": 0
-      },
-      "last_collection_at": "2027-01-01T23:05:53Z",
-      "next_collection_at": "2027-01-02T23:05:53Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
@@ -2406,6 +2538,690 @@
       },
       "last_collection_at": "2027-01-01T23:05:53Z",
       "next_collection_at": "2027-01-02T23:05:53Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_pr_15",
+      "municipio": "Jaguariaíva",
+      "uf": "PR",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "4112009",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T20:09:05Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T20:09:05Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_pr_16",
+      "municipio": "Cambará",
+      "uf": "PR",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "4103602",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T22:00:04Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T22:00:04Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_sp_17",
+      "municipio": "Marília",
+      "uf": "SP",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "3529005",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T22:00:14Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T22:00:14Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_ms_18",
+      "municipio": "Dourados",
+      "uf": "MS",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "5003702",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T22:30:47Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T22:30:47Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_sc_19",
+      "municipio": "Luiz Alves",
+      "uf": "SC",
+      "tipo": "Risco Hidrológico",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "4210001",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T23:33:02Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T23:33:02Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
+      "window_finalized_at": null,
+      "counters_integrity": "ok",
+      "videos_por_formato": {},
+      "n_videos_municipais": 0,
+      "n_videos_verificados": 0,
+      "n_comments_municipais": 0,
+      "n_comments_valid_municipal": 0,
+      "videos_with_valid_comments_municipal": [],
+      "flag_reassessment": null
+    },
+    {
+      "id": "cemaden_sc_20",
+      "municipio": "Luiz Alves",
+      "uf": "SC",
+      "tipo": "Movimentos de Massa",
+      "nivel": "Moderado",
+      "data_alerta": "01/01/2027",
+      "codibge": "4210001",
+      "lat": null,
+      "lon": null,
+      "regime": "prospective_live",
+      "n_comments": 0,
+      "n_videos": 0,
+      "unlabeled": 0,
+      "unlabeled_pct": 0.0,
+      "date_range": [
+        "",
+        ""
+      ],
+      "distribution": [
+        {
+          "key": "solidariedade_oracao_luto",
+          "label": "Solidariedade / oração / luto",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "ajuda_resgate_doacoes",
+          "label": "Ajuda / resgate / doações",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "responsabilizacao_governanca",
+          "label": "Responsabilização / governança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "infraestrutura_ocupacao_risco",
+          "label": "Infraestrutura / ocupação de risco",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "clima_chuva_meio_ambiente",
+          "label": "Clima / chuva / meio ambiente",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "experiencia_pessoal_local",
+          "label": "Experiência pessoal / local",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "alerta_prevencao_cobranca",
+          "label": "Alerta / prevenção / cobrança",
+          "count": 0,
+          "pct": 0.0
+        },
+        {
+          "key": "critica_midia_informacao",
+          "label": "Crítica à mídia / informação",
+          "count": 0,
+          "pct": 0.0
+        }
+      ],
+      "timeline": [],
+      "videos": [],
+      "all_samples": {
+        "solidariedade_oracao_luto": [],
+        "ajuda_resgate_doacoes": [],
+        "responsabilizacao_governanca": [],
+        "infraestrutura_ocupacao_risco": [],
+        "clima_chuva_meio_ambiente": [],
+        "experiencia_pessoal_local": [],
+        "alerta_prevencao_cobranca": [],
+        "critica_midia_informacao": []
+      },
+      "academic_studies": [],
+      "observation_status": "active",
+      "priority_tier": "moderado",
+      "flag": "alerta",
+      "flag_history": [
+        {
+          "flag": "alerta",
+          "at": "2027-01-01T23:54:07Z"
+        }
+      ],
+      "n_comments_valid": 0,
+      "videos_with_valid_comments": [],
+      "alert_opened_at": "2027-01-01T23:54:07Z",
+      "alert_closed_at": null,
+      "alert_transitions": [],
+      "collection_health": {
+        "status": "silent",
+        "silence_type": "no_videos_found",
+        "last_error": null,
+        "consecutive_failures": 0
+      },
+      "last_collection_at": "2027-01-02T04:20:27Z",
+      "next_collection_at": "2027-01-03T04:20:27Z",
       "window_finalized_at": null,
       "counters_integrity": "ok",
       "videos_por_formato": {},
